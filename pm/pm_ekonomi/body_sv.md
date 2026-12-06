@@ -161,21 +161,21 @@ Mat till intern grupp ska bokföras på bokföringskontot 7692.
 
 Alkohol till teambuilding ska bokföras på bokföringskontot 7693.
 
-## §6.4 Fördelning och användning av profil- och arbetsklädesbudget
+## §6.4 Subventionering av profil- och arbetskläder
 
-Styrelsen ska arbeta för att budget till profilkläder och arbetskläder ska fördelas på ett rimligt och rättvist sätt. Budget för profilkläder och arbetskläder beslutas av SM med styrelsens underlag som grund. Både profilkläder och arbetskläders utseende ska vara i enlighet med gruppens grafiska profil.
+Kläder som köps in av sektionen delas in i tre grupper: arbetskläder, profilkläder och merch. Arbetskläder definieras som nödvändiga, opersonliga kläder som bör ärvas i den mån som går. Dessa bekostas helt av sektionen. Profilkläder är kläder som är menade att vara igenkänningsbara för gemene sektionsmedlem. Merch är kläder och lösegendom som är frivilliga och nöjsamma, och dessa ska ej subventioneras.
 
-### §6.4.1 Profilklädesbudget
+### §6.4.1 Profilkläder
 
-Profilklädesbudget tilldelas de grupper som har behov av att synas under arbetstillfällen och det förväntas att kläderna används under arbetstillfällena.
+Profilklädesbudget tilldelas de grupper som har behov av att synas inom sektionen eller i anknytning till dess verksamhet.
 
-Profilklädesbudget kan som högst betala för 50% av kostnaden för profilkläder, samt högst 200kr per person. Om profilkläderna är sponsrade reduceras denna gräns med inkomsten från sponsringen.
+Profilkläder får maximalt subventioneras till antingen 50% av inköpspriset eller 200 kr per person, gränsen som nås först är den som begränsar summan. Summan som ska subventioneras med ska budgeteras och kategoriseras som en intern kostnad. Vid sponsringen dras summan först från delen som subventioneras av sektionen.
 
-### §6.4.2 Arbetsklädesbudget
+### §6.4.2 Arbetskläder
 
-Arbetsklädesbudget tilldelas de som har synnerligen starka behov av att synas under arbetstillfällen och det förväntas att kläderna används under arbetstillfällena.
+Arbetsklädesbudget tilldelas de som har synnerligen starka behov av att synas under arbetstillfällen. Grupper som huvudsakligen bedriver verksamhet som involverar servering av alkohol bör inneha arbetskläder. Även skyddskläder räknas som arbetskläder. 
 
-Arbetskläder måste vara enhetliga, vilket betyder att de måste se liknande ut. Detta innebär inte att de måste vara opersonliga utan kan exempelvis fortfarande ha namn, smeknamn eller andra personliga detaljer.
+Arbetskläder subventioneras till 100%.
 
 ## §6.5 Bokföringskonton för profilkläder och arbetskläder
 
