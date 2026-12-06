@@ -372,13 +372,15 @@ Valhandlingarna ska innehålla
 
 * information om valprocessen under SM eller VM
 
-* vilka av valberedningens ledamöter som varit med och anordnat valet
+* vilka av Valberedningens ledamöter som varit med och anordnat valet
 
 * en sammanställning av de poster som väljs
 
 * en lista över samtliga kandidater
 
-* samtliga utlåtanden från de intervjuer valberedningen har hållit
+* samtliga utlåtanden från de intervjuer Valberedningen har hållit
+
+* samtliga till Valberedningen anmälda gemensamma kandidaturer
 
 * samtliga svar från de frågeformulär som kandidaterna har fått svara på.
 
