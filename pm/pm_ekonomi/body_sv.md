@@ -161,6 +161,30 @@ Mat till intern grupp ska bokföras på bokföringskontot 7692.
 
 Alkohol till teambuilding ska bokföras på bokföringskontot 7693.
 
+## §6.4 Subventionering av profil- och arbetskläder
+
+Kläder som köps in av sektionen delas in i tre grupper: arbetskläder, profilkläder och merch. Arbetskläder definieras som nödvändiga, opersonliga kläder som bör ärvas i den mån som går. Dessa bekostas helt av sektionen. Profilkläder är kläder som är menade att vara igenkänningsbara för gemene sektionsmedlem. Merch är kläder och lösegendom som är frivilliga och nöjsamma, och dessa ska ej subventioneras.
+
+### §6.4.1 Profilkläder
+
+Profilklädesbudget tilldelas de grupper som har behov av att synas inom sektionen eller i anknytning till dess verksamhet.
+
+Profilkläder får maximalt subventioneras till antingen 50% av inköpspriset eller 200 kr per person, gränsen som nås först är den som begränsar summan. Summan som ska subventioneras med ska budgeteras och kategoriseras som en intern kostnad. Vid sponsringen dras summan först från delen som subventioneras av sektionen.
+
+### §6.4.2 Arbetskläder
+
+Arbetsklädesbudget tilldelas de som har synnerligen starka behov av att synas under arbetstillfällen. Grupper som huvudsakligen bedriver verksamhet som involverar servering av alkohol bör inneha arbetskläder. Även skyddskläder räknas som arbetskläder. 
+
+Arbetskläder subventioneras till 100%.
+
+## §6.5 Bokföringskonton för profilkläder och arbetskläder
+
+Inköp av profilkläder bokförs under 4043 Inköp profilkläder.
+
+Försäljning av profilkläder bokförs under 3043 Försäljning profilkläder.
+
+Inköp av arbetskläder bokförs under 5480 Arbetskläder och skyddsmaterial.
+
 # §7 Fonder
 
 Datasektionen har utöver de fonder som regleras i stadgarna två andra fonder, lokalfonden och jubileumsfonden. Hur fonderna får användas regleras nedan, övrigt nyttjande av fondernas medel får beslutas av SM.
