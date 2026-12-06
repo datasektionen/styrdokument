@@ -358,7 +358,7 @@ Till varje intervjupost finns en tillhörande valprofil. Valprofiler ska framst�
 
 ### §4.2.3 Sammanställning
 
-I det fall där en kandidat har intervjuats ska valberedningen sammanställa ett utlåtande baserat på material insamlat från intervjun och bestå av en jämförelse av kandidaten gentemot valprofilen. När detta utlåtande är formulerat ska den kandidat som utlåtandet gäller få ta del av utlåtandet och ges tillfälle att påpeka till exempel stavfel, tolkningsfel och missförstånd. Däremot behövs inte kandidatens godkännande för publicering. Om kandidaten drar tillbaka sin kandidatur kommer utlåtandet inte publiceras. Om kandidaten vill ska denne även få ta del av materialet som samlats in under intervjun.
+I det fall där en kandidat har intervjuats ska valberedningen sammanställa ett utlåtande baserat på material insamlat från intervjun och bestå av en jämförelse av kandidaten gentemot valprofilen. När detta utlåtande är formulerat ska den kandidat som utlåtandet gäller få ta del av utlåtandet och ges tillfälle att påpeka till exempel stavfel, tolkningsfel och missförstånd. Däremot behövs inte kandidatens godkännande för publicering. Om kandidaten drar tillbaka sin kandidatur kommer utlåtandet inte publiceras. Om kandidaten vill ska denne även få ta del av materialet som samlats in under intervjun. När utlåtandet för en kandidat är färidgt ska det fastställas enligt samma regler som gäller under fastställningen av valprofiler. 
 
 ## §4.3 Valhandlingar
 
