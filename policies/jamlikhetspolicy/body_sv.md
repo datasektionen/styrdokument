@@ -24,7 +24,7 @@ Mångfald innebär att vi strävar efter att locka till oss en bred samling av i
 
 # §2 Trygghet och tillgänglighet
 
-Konglig Datasektionen ska ha en trygg och tillgänglig fysisk och psykosocial miljö där alla kan utvecklas personligt, utbildnings- och karriärmässigt.  Vi strävar efter att vara välkomnande och att vår verksamhet ska vara tillgänglig för alla som vill delta. 
+Konglig Datasektionen ska ha en trygg och tillgänglig fysisk och psykosocial miljö där alla kan utvecklas personligt, utbildnings- och karriärmässigt. Vi strävar efter att vara välkomnande och att vår verksamhet ska vara tillgänglig såväl för de som deltar i den som för de som engagerar sig i att bedriva den. 
 
 Tillgänglighet omfattar även digital verksamhet. Vi strävar efter att våra digitala verktyg, evenemang och informationskanaler ska vara tillgängliga för alla medlemmar.
 
