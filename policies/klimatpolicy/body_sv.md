@@ -14,7 +14,7 @@ Innan inköp för sektionen görs ska det undersökas om likvärdigt eller ersä
 
 Flergångsartiklar ska, när det är praktiskt och genomförbart, användas istället för engångsartiklar. Vid inköp av engångsartiklar ska plast undvikas. Sektionslokalsgruppen ansvarar för att det ska finnas ett lager där överblivna engångsartiklar kan förvaras. Dessa ska användas i första hand innan nytt köps in.
 
-## §2.2 Bärkassar
+## §2.1 Bärkassar
 
 Sektionen betalar ej för inköp av bärkassar om det inte är särskilt motiverat. Sektionslokalsgruppen ansvarar för att flergångskassar som kan användas istället ska finnas tillgängliga i sektionslokalen.
 
