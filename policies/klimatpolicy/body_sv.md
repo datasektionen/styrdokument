@@ -34,7 +34,7 @@ Vid evenemang utanför sektionslokalen ansvarar arrangören för att alla tänkb
 
 ## §4.1 Val av transportmedel
 
-Gång, cykel eller kollektivtrafik ska användas som transportmedel i största möjliga mån.
+Gång, cykel eller kollektivtrafik ska användas som transportmedel när det är praktiskt och genomförbart.
 
 ## §4.2 Drivmedel
 
