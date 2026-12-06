@@ -34,6 +34,8 @@ Vi strävar efter att alla lokaler som Konglig Datasektionen använder vid sina 
 
 Funktionärer samt styrelse ska sträva efter att ta hänsyn till medlemmarnas arbetsbelastning och vara lyhörda kring potentiellt överarbete, och om sådant uppkommer göra förändringar för att avlasta. Arbetet i sektionen är frivilligt och kan inte förväntas ske på bekostnad av medlemmars hälsa eller studier
 
+De tillställningar som Konglig Datasektionen anordnar ska arbeta för att alla deltagare ska kunna delta under samma villkor, oavsett förutsättningar för enskild deltagare.
+
 ## §2.1 Personlig utveckling
 
 Vi strävar efter att skapa möjligheter för alla våra medlemmar att förvärva ny kunskap och utveckla nya färdigheter. Personlig utveckling är något vi värdesätter på flera nivåer, alltifrån social utveckling till att få nya meriter som kan gynna våra medlemmar i framtiden. 
