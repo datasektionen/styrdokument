@@ -36,14 +36,6 @@ Funktionärer samt styrelse ska sträva efter att ta hänsyn till medlemmarnas a
 
 De tillställningar som Konglig Datasektionen anordnar ska arbeta för att alla deltagare ska kunna delta under samma villkor, oavsett förutsättningar för enskild deltagare.
 
-# §3 Likabehandling och lika villkor
-
-Inom Konglig Datasektionen ska alla behandlas på lika villkor och ha samma möjlighet att ta del av Konglig Datasektionens verksamhet och organisation. 
-
-De tillställningar som Konglig Datasektionen anordnar ska arbeta för att alla deltagare ska kunna delta under samma villkor, oavsett förutsättningar för enskild deltagare.
-
-Förtursbiljetter till evenemang ska enbart tillämpas enligt [PM för informationsspridning](../pm/pm_informationsspridning).
-
 # §4 Diskriminering och trakasserier
 
 Konglig Datasektionen har nolltolerans mot diskriminering och trakasserier.
