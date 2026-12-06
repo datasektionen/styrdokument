@@ -28,6 +28,8 @@ Konglig Datasektionen ska ha en trygg och tillgänglig fysisk och psykosocial mi
 
 Tillgänglighet omfattar även digital verksamhet. Vi strävar efter att våra digitala verktyg, evenemang och informationskanaler ska vara tillgängliga för alla medlemmar.
 
+Konglig Datasektionen ska vara en transparent organisation som kommunicerar på ett tillgängligt och tydligt sätt.
+
 Vi strävar efter att alla lokaler som Konglig Datasektionen använder vid sina tillställningar ska vara tillgängliga fysiskt för alla potentiella deltagare. 
 
 Funktionärer samt styrelse ska sträva efter att ta hänsyn till medlemmarnas arbetsbelastning och vara lyhörda kring potentiellt överarbete, och om sådant uppkommer göra förändringar för att avlasta. 
