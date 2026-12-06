@@ -320,7 +320,7 @@ Vidare reglering av fyllnadsval vid varje valtillfälle kan ske i enlighet med �
 
 ## §5.6 Kandidatur under valtillfället
 
-Då ingen kandidat finns till en post under ett valtillfälle vartill val till posten lysts, kan valtillfället besluta att öppna för fri kandidatur. För val av kandidat vid fri kandidatur krävs ett beslut med 3/4-majoritet.
+Då ingen kandidat finns till en post under ett valtillfälle vartill val till posten lysts öppnas posten upp för fri kandidatur. För val av kandidat vid fri kandidatur krävs ett beslut med 3/4-majoritet.
 
 # §6 Styrelsen
 
