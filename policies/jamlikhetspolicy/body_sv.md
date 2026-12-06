@@ -36,12 +36,6 @@ Funktionärer samt styrelse ska sträva efter att ta hänsyn till medlemmarnas a
 
 De tillställningar som Konglig Datasektionen anordnar ska arbeta för att alla deltagare ska kunna delta under samma villkor, oavsett förutsättningar för enskild deltagare.
 
-## §2.1 Personlig utveckling
-
-Vi strävar efter att skapa möjligheter för alla våra medlemmar att förvärva ny kunskap och utveckla nya färdigheter. Personlig utveckling är något vi värdesätter på flera nivåer, alltifrån social utveckling till att få nya meriter som kan gynna våra medlemmar i framtiden. 
-
-Dessa möjligheter tillhandahålls genom ett varierat utbud av evenemang och engagemang, däribland möjligheten att ta på sig ansvarskrävande roller. Samtidigt måste deltagande ske på ett hållbart sätt. Det vill säga att arbetet i sektionen är frivilligt och inte kan förväntas ske på bekostnad av medlemmars hälsa eller studier.
-
 # §3 Likabehandling och lika villkor
 
 Inom Konglig Datasektionen ska alla behandlas på lika villkor och ha samma möjlighet att ta del av Konglig Datasektionens verksamhet och organisation. 
