@@ -400,7 +400,9 @@ Allt intervjumaterial, exempelvis anteckningarna från dessa, samt de interna di
 
 ## §4.5 Gemensam kandidatur
 
-När flera personer önskar kandidera gemensamt till samma funktionärspost skall detta anmälas till valberedningen innan acceptansstopp för den aktuella posten. Under valberedningsprocessen ska kandidaterna till valberedningen individuellt motivera sitt val att kandidera tillsammans samt redogöra för de fördelar de anser att den gemensamma kandidaturen medför.
+När flera personer önskar kandidera gemensamt till samma funktionärspost skall detta anmälas till valberedningen under valberedningsprocessen för den aktuella posten. Under processen ska kandidaterna till valberedningen individuellt motivera sitt val att kandidera tillsammans samt redogöra för de fördelar de anser att den gemensamma kandidaturen medför.
+
+Varje kandidat i en gemensam kandidatur kan välja att dra sig ur den gemensamma kandidaturen.
 
 # §5 Nämnder
 
