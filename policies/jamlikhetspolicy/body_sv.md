@@ -46,14 +46,6 @@ Det ska finnas resurser för att jobba med JML på sektionens hemsida och alla f
 
 Vi uppmuntrar att eventuella händelser anmäls till rätt instans och sektionen arbetar aktivt med att förhindra liknande händelser i fortsättningen.
 
-# §5 Normkritik och självgranskning
-
-Konglig Datasektionen ska vara aktivt normkritisk och självgranskande.
-
-Vid varje inval ska en självutvärdering göras av ansvarig funktionär för att se så att inga bias påverkat beslutet som specificerat i [Rekryteringspolicyn](../policies/rekryteringspolicy).
-
-Förtroendevalda ska utföra kontinuerliga självutvärderingar under hela förloppet av sina mandatperioder.
-
 # §6 Transparens
 
 Konglig Datasektionen ska vara en transparent organisation som kommunicerar på ett tillgängligt sätt.
