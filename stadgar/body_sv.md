@@ -364,9 +364,9 @@ Det åligger D-rektoratet att
 
 * sköta sektionens löpande förvaltning
 
-* verkställa av SM fattade beslut
+* verkställa av SM och VM fattade beslut
 
-* efter skriftlig begäran från en av SM vald funktionär entlediga densamme
+* efter skriftlig begäran från en av SM eller VM vald funktionär entlediga densamme
 
 * vid behov och efter majoritetsbeslut vid DM tillförordna intresserad sektionsmedlem till vakant post inom sektionen. D-rektoratet får dock ej tillförordna D-rektoratsledamot, sektionsrevisor, ledamot eller suppleant i kårfullmäktige eller Valberedare
 
