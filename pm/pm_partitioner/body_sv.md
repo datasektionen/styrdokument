@@ -34,8 +34,9 @@ Bakverket leds av partitionsledare för Bakverket, benämnd Bakis.
 
 Bakverkets verksamhet består av att
 
-- anordna event där sektionens medlemmar får baka
-- baka temaenligt fika inför SM.
+* anordna event där sektionens medlemmar får baka
+
+* baka temaenligt fika inför SM.
 
 ## §4.2 Blodgruppen
 
@@ -51,7 +52,7 @@ Blodgruppen leds av partitionsledare för Blodgruppen, benämnd dRacula.
 
 Blodgruppens verksamhet består av att
 
-- organisera regelbundna besök till blodcentraler och blodbussar.
+* organisera regelbundna besök till blodcentraler och blodbussar.
 
 ## §4.3 dRådet
 
@@ -67,10 +68,13 @@ dRådet leds av partitionsledare för dRådet, benämnd dRådgivaren.
 
 dRådets verksamhet består av att
 
-- anordna återkommande diskussioner för sektionsmedlemmar
-- samla in och sammanställa förslag och synpunkter från sektionsmedlemmar
-- vid behov bidra med underlag eller återkoppling till styrelsen och/eller SM
-- främja transparens, delaktighet och engagemang i sektionens utveckling.
+* anordna återkommande diskussioner för sektionsmedlemmar
+
+* samla in och sammanställa förslag och synpunkter från sektionsmedlemmar
+
+* vid behov bidra med underlag eller återkoppling till styrelsen och/eller SM
+
+* främja transparens, delaktighet och engagemang i sektionens utveckling.
 
 ## §4.4 Game Theory
 
@@ -88,8 +92,9 @@ Resterande medlemmar utses av DLC, övriga får delta på alla publika event.
 
 Game Theorys verksamhet består av att
 
-- hålla och utföra Game Jams
-- utveckla spel för sektionen.
+* hålla och utföra Game Jams
+
+* utveckla spel för sektionen.
 
 ## §4.5 METAcraft
 
@@ -107,8 +112,9 @@ METAcraft leds av partitionsledare för METAcraft, benämnd Herobrine.
 
 METAcrafts verksamhet består av att
 
-- driva sektionens Minecraftserver METAcraft
-- anordna event och turneringar inom Minecraft.
+* driva sektionens Minecraftserver METAcraft
+
+* anordna event och turneringar inom Minecraft.
 
 ## §4.6 Närstridskommittén
 
@@ -124,8 +130,9 @@ Närstridskommittén leds av partitionsledare för Närstridskommittén, benämn
 
 Närstridskommitténs verksamhet består av att
 
-- anordna turneringar och spelkvällar för fightingspel
-- samordna gemensamt deltagande på externa fightingspelsevent.
+* anordna turneringar och spelkvällar för fightingspel
+
+* samordna gemensamt deltagande på externa fightingspelsevent.
 
 ## §4.7 Tech-i-taka
 
@@ -143,7 +150,8 @@ Huvudtruppen utses av Geten, övriga ska få möjlighet att delta på träningar
 
 Tech-i-takas verksamhet består av att
 
-- arrangera fotbollsträningar
-- delta på korpenmatcher både inom och utanför KTH.
+* arrangera fotbollsträningar
+
+* delta på korpenmatcher både inom och utanför KTH.
 
 [1]: #1-uppstart
