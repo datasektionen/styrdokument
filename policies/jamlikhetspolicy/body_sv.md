@@ -36,7 +36,7 @@ Funktionärer samt styrelse ska sträva efter att ta hänsyn till medlemmarnas a
 
 De tillställningar som Konglig Datasektionen anordnar ska arbeta för att alla deltagare ska kunna delta under samma villkor, oavsett förutsättningar för enskild deltagare.
 
-# §4 Diskriminering och trakasserier
+# §3 Diskriminering och trakasserier
 
 Konglig Datasektionen har nolltolerans mot diskriminering och trakasserier.
 
