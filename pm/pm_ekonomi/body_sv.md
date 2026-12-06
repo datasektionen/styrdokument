@@ -161,6 +161,30 @@ Mat till intern grupp ska bokföras på bokföringskontot 7692.
 
 Alkohol till teambuilding ska bokföras på bokföringskontot 7693.
 
+## §6.4 Fördelning och användning av profil- och arbetsklädesbudget
+
+Styrelsen ska arbeta för att budget till profilkläder och arbetskläder ska fördelas på ett rimligt och rättvist sätt. Budget för profilkläder och arbetskläder beslutas av SM med styrelsens underlag som grund. Både profilkläder och arbetskläders utseende ska vara i enlighet med gruppens grafiska profil.
+
+### §6.4.1 Profilklädesbudget
+
+Profilklädesbudget tilldelas de grupper som har behov av att synas under arbetstillfällen och det förväntas att kläderna används under arbetstillfällena.
+
+Profilklädesbudget kan som högst betala för 50% av kostnaden för profilkläder, samt högst 200kr per person. Om profilkläderna är sponsrade reduceras denna gräns med inkomsten från sponsringen.
+
+### §6.4.2 Arbetsklädesbudget
+
+Arbetsklädesbudget tilldelas de som har synnerligen starka behov av att synas under arbetstillfällen och det förväntas att kläderna används under arbetstillfällena.
+
+Arbetskläder måste vara enhetliga, vilket betyder att de måste se liknande ut. Detta innebär inte att de måste vara opersonliga utan kan exempelvis fortfarande ha namn, smeknamn eller andra personliga detaljer.
+
+## §6.5 Bokföringskonton för profilkläder och arbetskläder
+
+Inköp av profilkläder bokförs under 4043 Inköp profilkläder.
+
+Försäljning av profilkläder bokförs under 3043 Försäljning profilkläder.
+
+Inköp av arbetskläder bokförs under 5480 Arbetskläder och skyddsmaterial.
+
 # §7 Fonder
 
 Datasektionen har utöver de fonder som regleras i stadgarna två andra fonder, lokalfonden och jubileumsfonden. Hur fonderna får användas regleras nedan, övrigt nyttjande av fondernas medel får beslutas av SM.
