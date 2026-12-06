@@ -10,7 +10,7 @@ Mer information och definitioner av viktiga begrepp finns på https://datasektio
 
 # §1 Inkludering och mångfald
 
-Konglig Datasektionens organisation och verksamhet ska ha en öppen och inkluderande kultur samt genomsyras av mångfald. 
+Konglig Datasektionens organisation och verksamhet ska ha en öppen och inkluderande kultur samt aktivt arbeta för att alla typer av mångfald ska prägla sektionen.
 
 Vi strävar efter att ha stor mångfald i sektionens nämnder och projekt. Vid rekrytering bör det uppnås genom att ta hänsyn, inte bara till hur väl anpassade individer är för rollen man söker, utan till hela gruppens potentiella dynamik och vad varje individ kan bidra med till gruppen.
 
