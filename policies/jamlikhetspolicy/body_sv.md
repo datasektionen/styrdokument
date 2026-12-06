@@ -32,7 +32,7 @@ Konglig Datasektionen ska vara en transparent organisation som kommunicerar på 
 
 Vi strävar efter att alla lokaler som Konglig Datasektionen använder vid sina tillställningar ska vara tillgängliga fysiskt för alla potentiella deltagare. 
 
-Funktionärer samt styrelse ska sträva efter att ta hänsyn till medlemmarnas arbetsbelastning och vara lyhörda kring potentiellt överarbete, och om sådant uppkommer göra förändringar för att avlasta. 
+Funktionärer samt styrelse ska sträva efter att ta hänsyn till medlemmarnas arbetsbelastning och vara lyhörda kring potentiellt överarbete, och om sådant uppkommer göra förändringar för att avlasta. Arbetet i sektionen är frivilligt och kan inte förväntas ske på bekostnad av medlemmars hälsa eller studier
 
 ## §2.1 Personlig utveckling
 
