@@ -163,7 +163,7 @@ Alkohol till teambuilding ska bokföras på bokföringskontot 7693.
 
 ## §6.4 Subventionering av profil- och arbetskläder
 
-Kläder som köps in av sektionen delas in i tre grupper: arbetskläder, profilkläder och merch. Arbetskläder definieras som nödvändiga, opersonliga kläder som bör ärvas i den mån som går. Dessa bekostas helt av sektionen. Profilkläder är kläder som är menade att vara igenkänningsbara för gemene sektionsmedlem. Merch är kläder och lösegendom som är frivilliga och nöjsamma, och dessa ska ej subventioneras.
+Kläder som köps in av sektionen delas in i tre grupper: arbetskläder, profilkläder och merch. Arbetskläder definieras som kläder som ska användas under arbetspass, när det finns ett starkt behov av att synas eller skyddas. Dessa bekostas helt av sektionen. Profilkläder är kläder som är menade att vara igenkänningsbara för gemene sektionsmedlem. Merch är kläder och lösegendom som är frivilliga och nöjsamma, och dessa ska ej subventioneras.
 
 ### §6.4.1 Profilkläder
 
