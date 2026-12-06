@@ -406,7 +406,7 @@ D-rektoratet må, om det så önskar, utfärda D-rektiv, vilka utgöra rekommend
 
 ## §7.1 Revisorer
 
-SM ska utse två revisorer.
+Sektionen ska utse två revisorer.
 
 ### §7.1.1 Befogenheter
 
