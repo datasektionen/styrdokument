@@ -104,7 +104,7 @@ Ordinarie sektionsmedlem är medlem i THS som enligt THS föreskrifter eller bes
 
 Ordinarie sektionsmedlem har rätt att
 
-* delta med närvaro-, yttrande-, yrkande- och rösträtt på SM
+* delta med närvaro-, yttrande-, yrkande- och rösträtt på SM och VM
 
 * få motion eller interpellation behandlad av SM
 
@@ -118,7 +118,7 @@ Sektionen kan utse till hedersmedlem sådan person som synnerligen främjat sekt
 
 Hedersmedlem har rätt att
 
-* delta med närvaro- och yttranderätt på SM.
+* delta med närvaro- och yttranderätt på SM och VM.
 
 ## §2.3 Alumnimedlem
 
@@ -126,7 +126,7 @@ Alumnimedlem är medlem som har anknytning till sektionen och antingen under sam
 
 Alumnimedlem har rätt att
 
-* delta med närvaro-, yttrande- och yrkanderätt på SM
+* delta med närvaro-, yttrande- och yrkanderätt på SM och VM
 
 * kandidera till samtliga förtroendeuppdrag inom sektionen
 
@@ -138,7 +138,7 @@ Endast för nyligen antagen till datateknikprogrammet eller nyligen antagen inte
 
 Juniormedlem har rätt att
 
-* delta med närvaro- och yttranderätt på SM.
+* delta med närvaro- och yttranderätt på SM och VM.
 
 ## §2.5 Gästmedlemskap
 
@@ -146,7 +146,7 @@ Gästmedlemskap kan tilldelas personer som är medlemmar i THS och som vill enga
 
 Gästmedlemmar har rätt att
 
-* delta med närvaro- och yttrande-rätt på SM
+* delta med närvaro- och yttrande-rätt på SM och VM
 
 * närvara på DM såvida det inte beslutats om lyckta dörrar
 
