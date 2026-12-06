@@ -14,14 +14,6 @@ Innan inköp för sektionen görs ska det undersökas om likvärdigt eller ersä
 
 Flergångsartiklar ska, i största möjliga mån, användas istället för engångsartiklar. Vid inköp av engångsartiklar ska plast undvikas. Sektionslokalsgruppen ansvarar för att det ska finnas ett lager där överblivna engångsartiklar kan förvaras. Dessa ska användas i första hand innan nytt köps in.
 
-## §2.1 Flergångsservis
-
-Sektionslokalsgruppen ansvarar för att en komplett flergångsservis finns i sektionslokalen. Servisen ska vara lämplig för pubar och fulsittningar samt ha en kapacitet på minst 60 kuvert.
-
-Vid evenemang med högst 30 deltagare ska flergångsservisen användas istället för engångsartiklar.
-
-Under pubar ska flergångsservisen användas i första hand.
-
 ## §2.2 Bärkassar
 
 Sektionen betalar ej för inköp av bärkassar om det inte är särskilt motiverat. Sektionslokalsgruppen ansvarar för att flergångskassar som kan användas istället ska finnas tillgängliga i sektionslokalen.
