@@ -69,3 +69,7 @@ Rött kött får endast bekostas vid följande specifika undantag:
 ## §5.2 Aktivt val
 
 Icke-vegetariska alternativ får endast erbjudas om det för deltagaren är ett aktivt val. Vid anmälan till evenemang där sådana alternativ erbjuds ska detta framgå tydligt, och valet ska anges separat, inte via fältet för specialkost.
+
+# §6 Miljöinsatser
+
+Datasektionen ska årligen avsätta 5% av prisbasbeloppet till konkreta miljöinsatser i syfte att främja ekologisk hållbarhet.
