@@ -45,13 +45,3 @@ Alla förtroendevalda får utbildning i JML och vet hur de ska agera om någon k
 Det ska finnas resurser för att jobba med JML på sektionens hemsida och alla förväntas jobba aktivt med det inom sin nämnd eller projekt.
 
 Vi uppmuntrar att eventuella händelser anmäls till rätt instans och sektionen arbetar aktivt med att förhindra liknande händelser i fortsättningen.
-
-# §6 Transparens
-
-Konglig Datasektionen ska vara en transparent organisation som kommunicerar på ett tillgängligt sätt.
-
-Inval ska vara transparent och presenteras som specificerat i §6 av [Rekryteringspolicyn](../policies/rekryteringspolicy).
-
-Material ska göras tillgängligt på de språk och i den utsträckning som specificerat i [PM för informationsspridning](../pm/pm_informationsspridning).
-
-Slutligen åtar vi oss att agera för att göra sektionen transparent genom att tillhandahålla och kommunicera information på ett tydligt sätt.
