@@ -211,14 +211,6 @@ Avsättningar till Jubileumsfonden bör vara av sådan storlek så att fonden up
 
 Källarfondens syfte är att möjliggöra för sektionen att införskaffa oss en lokal avskilt från campus, likt Osqvik. Där sektionen ska kunna anordna event. Dessa pengar ska investeras i fonder eller liknande, vilket enbart får göras efter styrelsebeslut. Om sektionen står i kris kan pengarna genom SM beslut användas för att fortsätta driva grundläggande verksamhet. Sektionen bör avsätta minst 3 prisbasbelopp till denna fond varje verksamhetsår.
 
-# §8 Subventionering av profilkläder
-
-Kläder som tillfaller medlemmen, t.ex. hoodies med personligt tryck eller mottagningströjorna, delas in i tre grupper: arbetskläder, profilkläder, och merch. Arbetskläder definieras som nödvändiga, opersonliga kläder som bör ärvas i den mån som går. Dessa bekostas helt av sektionen. Profilkläder är kläder som är menade att vara igenkänningsbara för gemene sektionsmedlem. Merch är kläder och lösegendom som är frivilliga och nöjsamma, och dessa ska ej subventioneras.
-
-Profilkläder får maximalt subventioneras till antingen 50% av inköpspriset eller 200 kr per person, gränsen som nås först är den som begränsar summan. Summan som ska subventioneras med ska budgeteras och kategoriseras som en intern kostnad.
-
-Vid sponsringen dras summan först från delen som subventioneras av sektionen.
-
 # $9 Delade licenser
 
 Sektionen innehar centraliserade licenser som får användas vid sektionsverksamhet. Ytterligare licenser av samma typ som de centraliserade licenserna bekostas ej av sektionen. Inköp av temporära licenser av samma typ som de centraliserade kan godkännas av styrelsen på DM.
