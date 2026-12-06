@@ -30,7 +30,7 @@ Sektionens näringslivsgrupper och projekt ska främja ansvarstagande och hållb
 
 * satsningsspel, inklusive lotterier och kasinon
 
-* vapenindustri, exklusive de företag som är reglerade av den svenska staten.
+* vapenindustri, exklusive de företag som bedriver sin verksamhet med tillstånd och under tillsyn av svensk myndighet.
 
 ## §2.2 Startups
 
