@@ -10,13 +10,13 @@ Nya partitioner startas genom DM-beslut. Förslaget för att starta en ny partit
 
 # §2 Löpande verksamhet
 
-Aktiva partitioner bedrivs utan tidsgräns. Inför varje ordinarie sektionsmöte förväntas varje partiledare lämna in en skriftlig rapport till D-rektoratet. Rapporten ska behandla hur partitionen har fört sin verksamhet sedan det senaste ordinarie sektionsmötet. D-rektoratet har som plikt att inför varje sektionsmöte berätta för partiledarna hur de vill få rapporten inlämnad.
+Aktiva partitioner bedrivs utan tidsgräns. Inför varje ordinarie sektionsmöte förväntas varje partitionsledare lämna in en skriftlig rapport till D-rektoratet. Rapporten ska behandla hur partitionen har fört sin verksamhet sedan det senaste ordinarie sektionsmötet. D-rektoratet har som plikt att inför varje sektionsmöte berätta för partiledarna hur de vill få rapporten inlämnad.
 
-Om en partiledare inte lämnat in en rapport inför sektionsmötet kan de istället föra rapporten under mötet.
+Om en partitionsledare inte lämnat in en rapport inför sektionsmötet kan de istället föra rapporten under mötet.
 
 # §3 Stängning
 
-Om en partition saknar partiledare, rapporterar utebliven verksamhet eller underlåter att rapportera vid två på varandra följande SM kan D-rektoratet stänga partitionen. Den klassas då som inaktiv och förs in i en offentlig [förteckning över inaktiva partitioner](https://dsekt.se/inaktivapartitioner). En inaktiv partition kan återstartas genom samma process som beskrivs i §[1].
+Om en partition saknar partitionsledare, rapporterar utebliven verksamhet eller underlåter att rapportera vid två på varandra följande SM kan D-rektoratet stänga partitionen. Den klassas då som inaktiv och förs in i en offentlig [förteckning över inaktiva partitioner](https://dsekt.se/inaktivapartitioner). En inaktiv partition kan återstartas genom samma process som beskrivs i §[1].
 
 # §4 Aktiva partitioner
 
@@ -28,14 +28,15 @@ Bakverkets syfte är att främja och samla intresset för bakning inom sektionen
 
 ### §4.1.2 Organisation
 
-Bakverket leds av partiledare för Bakverket, benämnd Bakis.
+Bakverket leds av partitionsledare för Bakverket, benämnd Bakis.
 
 ### §4.1.3 Verksamhet
 
 Bakverkets verksamhet består av att
 
-- anordna event där sektionens medlemmar får baka
-- baka temaenligt fika inför SM.
+* anordna event där sektionens medlemmar får baka
+
+* baka temaenligt fika inför SM.
 
 ## §4.2 Blodgruppen
 
@@ -45,13 +46,13 @@ Blodgruppens syfte är att öka medvetandet om blodgivning och motivera sektione
 
 ### §4.2.2 Organisation
 
-Blodgruppen leds av partiledare för Blodgruppen, benämnd dRacula.
+Blodgruppen leds av partitionsledare för Blodgruppen, benämnd dRacula.
 
 ### §4.2.3 Verksamhet
 
 Blodgruppens verksamhet består av att
 
-- organisera regelbundna besök till blodcentraler och blodbussar.
+* organisera regelbundna besök till blodcentraler och blodbussar.
 
 ## §4.3 dRådet
 
@@ -61,16 +62,19 @@ dRådets syfte är att skapa ett öppet och kontinuerligt forum där sektionsmed
 
 ### §4.3.2 Organisation
 
-dRådet leds av partiledare för dRådet, benämnd dRådgivaren.
+dRådet leds av partitionsledare för dRådet, benämnd dRådgivaren.
 
 ### §4.3.3 Verksamhet
 
 dRådets verksamhet består av att
 
-- anordna återkommande diskussioner för sektionsmedlemmar
-- samla in och sammanställa förslag och synpunkter från sektionsmedlemmar
-- vid behov bidra med underlag eller återkoppling till styrelsen och/eller SM
-- främja transparens, delaktighet och engagemang i sektionens utveckling.
+* anordna återkommande diskussioner för sektionsmedlemmar
+
+* samla in och sammanställa förslag och synpunkter från sektionsmedlemmar
+
+* vid behov bidra med underlag eller återkoppling till styrelsen och/eller SM
+
+* främja transparens, delaktighet och engagemang i sektionens utveckling.
 
 ## §4.4 Game Theory
 
@@ -80,7 +84,7 @@ Game Theorys syfte är att samla intresse för spelutveckling samt uppmuntra spe
 
 ### §4.4.2 Organisation
 
-Game Theory leds av partiledare för Game Theory, benämnd Datas lata CEO (DLC). 
+Game Theory leds av partitionsledare för Game Theory, benämnd Datas lata CEO (DLC). 
 
 Resterande medlemmar utses av DLC, övriga får delta på alla publika event.
 
@@ -88,8 +92,9 @@ Resterande medlemmar utses av DLC, övriga får delta på alla publika event.
 
 Game Theorys verksamhet består av att
 
-- hålla och utföra Game Jams
-- utveckla spel för sektionen.
+* hålla och utföra Game Jams
+
+* utveckla spel för sektionen.
 
 ## §4.5 METAcraft
 
@@ -99,7 +104,7 @@ METAcrafts syfte är att driva och underhålla sektionens Minecraftserver.
 
 ### §4.5.2 Organisation
 
-METAcraft leds av partiledare för METAcraft, benämnd Herobrine.
+METAcraft leds av partitionsledare för METAcraft, benämnd Herobrine.
 
 Övriga medlemmar utses av Herobrine.
 
@@ -107,8 +112,9 @@ METAcraft leds av partiledare för METAcraft, benämnd Herobrine.
 
 METAcrafts verksamhet består av att
 
-- driva sektionens Minecraftserver METAcraft
-- anordna event och turneringar inom Minecraft.
+* driva sektionens Minecraftserver METAcraft
+
+* anordna event och turneringar inom Minecraft.
 
 ## §4.6 Närstridskommittén
 
@@ -118,14 +124,15 @@ Närstridskommitténs syfte är att väcka och samla intresse för fightingspel.
 
 ### §4.6.2 Organisation
 
-Närstridskommittén leds av partiledare för Närstridskommittén, benämnd Professorn.
+Närstridskommittén leds av partitionsledare för Närstridskommittén, benämnd Professorn.
 
 ### §4.6.3 Verksamhet
 
 Närstridskommitténs verksamhet består av att
 
-- anordna turneringar och spelkvällar för fightingspel
-- samordna gemensamt deltagande på externa fightingspelsevent.
+* anordna turneringar och spelkvällar för fightingspel
+
+* samordna gemensamt deltagande på externa fightingspelsevent.
 
 ## §4.7 Tech-i-taka
 
@@ -135,7 +142,7 @@ Tech-i-takas syfte är att samla intresse för fotboll och stärka sammanhållni
 
 ### §4.7.2 Organisation
 
-Tech-i-taka leds av partiledare för Tech-i-taka, benämnd Geten.
+Tech-i-taka leds av partitionsledare för Tech-i-taka, benämnd Geten.
 
 Huvudtruppen utses av Geten, övriga ska få möjlighet att delta på träningar.
 
@@ -143,7 +150,8 @@ Huvudtruppen utses av Geten, övriga ska få möjlighet att delta på träningar
 
 Tech-i-takas verksamhet består av att
 
-- arrangera fotbollsträningar
-- delta på korpenmatcher både inom och utanför KTH.
+* arrangera fotbollsträningar
+
+* delta på korpenmatcher både inom och utanför KTH.
 
 [1]: #1-uppstart

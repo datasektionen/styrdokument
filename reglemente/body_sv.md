@@ -456,9 +456,9 @@ En partition är en sammanslutning inom sektionen som bedriver verksamhet utifr�
 
 Sektionens partitioner defineras i PM för partitioner.
 
-## §7.1 Partiledare
+## §7.1 Partitionsledare
 
-För varje aktiv partition ska det finnas en partiledare. Partiledare utses av D-rektoratet på DM.
+För varje aktiv partition ska det finnas en partitionsledare. Partitionsledare utses av D-rektoratet på DM.
 
 ## §7.2 Ekonomi
 
