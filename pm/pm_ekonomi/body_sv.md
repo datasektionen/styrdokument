@@ -12,7 +12,7 @@ Bokföringspliktiga nämnder, samt vissa projekt, sköter sin egen bokföring. B
 
 Följande nämnder är bokföringspliktiga:
 
-* Sektionslokalgruppen
+* Sektionslokalsgruppen
 * DKM
 * Näringslivsgruppen
 * Medias Klubbmästeri
@@ -161,6 +161,30 @@ Mat till intern grupp ska bokföras på bokföringskontot 7692.
 
 Alkohol till teambuilding ska bokföras på bokföringskontot 7693.
 
+## §6.4 Subventionering av profil- och arbetskläder
+
+Kläder som köps in av sektionen delas in i tre grupper: arbetskläder, profilkläder och merch. Arbetskläder definieras som kläder som ska användas under arbetspass, när det finns ett starkt behov av att synas eller skyddas. Dessa bekostas helt av sektionen. Profilkläder är kläder som är menade att vara igenkänningsbara för gemene sektionsmedlem. Merch är kläder och lösegendom som är frivilliga och nöjsamma, och dessa ska ej subventioneras.
+
+### §6.4.1 Profilkläder
+
+Profilklädesbudget tilldelas de grupper som har behov av att synas inom sektionen eller i anknytning till dess verksamhet.
+
+Profilkläder får maximalt subventioneras till antingen 50% av inköpspriset eller 200 kr per person, gränsen som nås först är den som begränsar summan. Summan som ska subventioneras med ska budgeteras och kategoriseras som en intern kostnad. Vid sponsringen dras summan först från delen som subventioneras av sektionen.
+
+### §6.4.2 Arbetskläder
+
+Arbetsklädesbudget tilldelas de som har synnerligen starka behov av att synas under arbetstillfällen. Grupper som huvudsakligen bedriver verksamhet som involverar servering av alkohol bör inneha arbetskläder. Även skyddskläder räknas som arbetskläder. 
+
+Arbetskläder subventioneras till 100%.
+
+## §6.5 Bokföringskonton för profilkläder och arbetskläder
+
+Inköp av profilkläder bokförs under 4043 Inköp profilkläder.
+
+Försäljning av profilkläder bokförs under 3043 Försäljning profilkläder.
+
+Inköp av arbetskläder bokförs under 5480 Arbetskläder och skyddsmaterial.
+
 # §7 Fonder
 
 Datasektionen har utöver de fonder som regleras i stadgarna två andra fonder, lokalfonden och jubileumsfonden. Hur fonderna får användas regleras nedan, övrigt nyttjande av fondernas medel får beslutas av SM.
@@ -187,19 +211,11 @@ Avsättningar till Jubileumsfonden bör vara av sådan storlek så att fonden up
 
 Källarfondens syfte är att möjliggöra för sektionen att införskaffa oss en lokal avskilt från campus, likt Osqvik. Där sektionen ska kunna anordna event. Dessa pengar ska investeras i fonder eller liknande, vilket enbart får göras efter styrelsebeslut. Om sektionen står i kris kan pengarna genom SM beslut användas för att fortsätta driva grundläggande verksamhet. Sektionen bör avsätta minst 3 prisbasbelopp till denna fond varje verksamhetsår.
 
-# §8 Subventionering av profilkläder
-
-Kläder som tillfaller medlemmen, t.ex. hoodies med personligt tryck eller mottagningströjorna, delas in i tre grupper: arbetskläder, profilkläder, och merch. Arbetskläder definieras som nödvändiga, opersonliga kläder som bör ärvas i den mån som går. Dessa bekostas helt av sektionen. Profilkläder är kläder som är menade att vara igenkänningsbara för gemene sektionsmedlem. Merch är kläder och lösegendom som är frivilliga och nöjsamma, och dessa ska ej subventioneras.
-
-Profilkläder får maximalt subventioneras till antingen 50% av inköpspriset eller 200 kr per person, gränsen som nås först är den som begränsar summan. Summan som ska subventioneras med ska budgeteras och kategoriseras som en intern kostnad.
-
-Vid sponsringen dras summan först från delen som subventioneras av sektionen.
-
-# $9 Delade licenser
+# $8 Delade licenser
 
 Sektionen innehar centraliserade licenser som får användas vid sektionsverksamhet. Ytterligare licenser av samma typ som de centraliserade licenserna bekostas ej av sektionen. Inköp av temporära licenser av samma typ som de centraliserade kan godkännas av styrelsen på DM.
 
-# §10 Accesser
+# §9 Accesser
 
 Firmatecknare och Vice kassör har läs- och hanteringsaccess i banken. Revisorer har läsaccess i banken och i bokföringssystemet.
 
@@ -209,7 +225,7 @@ Nämndordförande och projektledare ska ha attesträtt för sin nämnd eller pro
 
 Firmatecknare äger även rätten att dra in personers accesser, det ska därefter prövas på nästföljande DM.
 
-# §11 Attest
+# §10 Attest
 
 Alla utgifter ska attesteras. De som äger rätten att attestera/avslå en utgift för nämnder eller projekt är i stigande ordning nämndordförande/projektledare, Vice kassör och firmatecknare. Nämndordförande/projektledare äger endast rätten att attestera utlägg som belastar budgeten de är ansvariga för. Beslut kan överklagas enligt ordningen i §[A]. Man får dock inte attestera några utlägg där man själv lagt ut pengar eller starkt gagnas av utläggets natur (t.ex. fika till en själv).
 
@@ -219,17 +235,17 @@ Ifall det inte finns någon person som får attestera ett utlägg ska Ordförand
 
 Utlägg och fakturor attesteras genom sektionens system för det syftet, Cashflow.
 
-# §12 Avtal
+# §11 Avtal
 
 Avtal kan enligt svensk lag endast undertecknas av firmatecknare eller innehavare av fullmakt. Den som önskar skriva på ett avtal i sektionens namn ska så snabbt som möjligt kontakta firmatecknare för att utreda möjligheten till att göra det. Avtal eller utfärdande av fullmakt beslutas om att skrivas under antingen genom DM, med stöd i styrdokument eller med standardavtal. Avtal kan i undantagsfall skrivas under retroaktivt. Den som med fullmakt skriver under ett avtal i sektionens namn ansvarar för att original omgående kommer firmatecknare tillhanda. Firmatecknare ansvarar för att förvara sektionens alla gällande avtal ordnat och samlat.
 
-# §13 Investeringsregler
+# §12 Investeringsregler
 
-## §13.1 Beslut av köp
+## §12.1 Beslut av köp
 
 Investeringar i olika börsnoterade tillgångar får enbart ske efter styrelsebeslut.
 
-## §13.2 Risk
+## §12.2 Risk
 
 För att risken inte ska bli för hög ska investeringar enbart ske i börsnoterade tillgångar i form av:
 
