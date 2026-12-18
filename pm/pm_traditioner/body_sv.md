@@ -16,7 +16,9 @@ Sektionens traditioner, vanor, och livsregler lyder:
 
 * På gasquer ämnade för medlemmar av Konglig Datasektionen så ska varmrätten sjungas in med Datas bordsvisa
 
-* Konglig Datasektionens frackband skall alltid sitta högst på fracken, precis över kårband. Eventuellt annat frackband bärs under dessa två. Om sektionsmedlem ej bär Konglig Datasektionens frackband överst bör de inte bära Konglig Datasektionens frackband alls.
+* Konglig Datasektionens frackband skall alltid sitta högst på fracken, precis över kårband. Eventuellt annat frackband bärs under dessa två
+
+    * Om sektionsmedlem ej bär Konglig Datasektionens frackband överst bör de inte bära Konglig Datasektionens frackband alls
 
 * Konglig Datasektionens sittningar avslutas alltid med En liten blå förgätmigej
 
