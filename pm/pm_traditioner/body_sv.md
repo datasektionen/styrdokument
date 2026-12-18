@@ -52,6 +52,14 @@ Sektionens traditioner, vanor, och livsregler lyder:
 
 * DM-låten ska spelas i samband med DM:s högtidliga öppnande
 
+* I PM detaljstyr man
+
+* "Vet du vad? Vi ses på DM"
+
+* Vi snackar aldrig om Klimatpolicyn igen
+
+* På evenemang arrangerade av Konglig Datasektionen får man bära hur mycket medaljer man själv vill
+
 ## §1.2 D-rektiv
 
 ### 2004/2005 - Frej Naimi-Akbar
