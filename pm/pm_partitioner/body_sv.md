@@ -54,19 +54,19 @@ Blodgruppens verksamhet består av att
 
 * organisera regelbundna besök till blodcentraler och blodbussar.
 
-## §4.4 Game Theory
+## §4.3 Game Theory
 
-### §4.4.1 Ändamål
+### §4.3.1 Ändamål
 
 Game Theorys syfte är att samla intresse för spelutveckling samt uppmuntra spelutveckling inom sektionen.
 
-### §4.4.2 Organisation
+### §4.3.2 Organisation
 
 Game Theory leds av partitionsledare för Game Theory, benämnd Datas lata CEO (DLC). 
 
 Resterande medlemmar utses av DLC, övriga får delta på alla publika event.
 
-### §4.4.3 Verksamhet
+### §4.3.3 Verksamhet
 
 Game Theorys verksamhet består av att
 
@@ -74,19 +74,19 @@ Game Theorys verksamhet består av att
 
 * utveckla spel för sektionen.
 
-## §4.5 METAcraft
+## §4.4 METAcraft
 
-### §4.5.1 Ändamål
+### §4.4.1 Ändamål
 
 METAcrafts syfte är att driva och underhålla sektionens Minecraftserver.
 
-### §4.5.2 Organisation
+### §4.4.2 Organisation
 
 METAcraft leds av partitionsledare för METAcraft, benämnd Herobrine.
 
 Övriga medlemmar utses av Herobrine.
 
-### §4.5.3 Verksamhet
+### §4.4.3 Verksamhet
 
 METAcrafts verksamhet består av att
 
@@ -94,17 +94,17 @@ METAcrafts verksamhet består av att
 
 * anordna event och turneringar inom Minecraft.
 
-## §4.6 Närstridskommittén
+## §4.5 Närstridskommittén
 
-### §4.6.1 Ändamål
+### §4.5.1 Ändamål
 
 Närstridskommitténs syfte är att väcka och samla intresse för fightingspel.
 
-### §4.6.2 Organisation
+### §4.5.2 Organisation
 
 Närstridskommittén leds av partitionsledare för Närstridskommittén, benämnd Professorn.
 
-### §4.6.3 Verksamhet
+### §4.5.3 Verksamhet
 
 Närstridskommitténs verksamhet består av att
 
@@ -112,19 +112,19 @@ Närstridskommitténs verksamhet består av att
 
 * samordna gemensamt deltagande på externa fightingspelsevent.
 
-## §4.7 Tech-i-taka
+## §4.6 Tech-i-taka
 
-### §4.7.1 Ändamål
+### §4.6.1 Ändamål
 
 Tech-i-takas syfte är att samla intresse för fotboll och stärka sammanhållningen i sektionen genom att spöa andra sektioner.
 
-### §4.7.2 Organisation
+### §4.6.2 Organisation
 
 Tech-i-taka leds av partitionsledare för Tech-i-taka, benämnd Geten.
 
 Huvudtruppen utses av Geten, övriga ska få möjlighet att delta på träningar.
 
-### §4.7.3 Verksamhet
+### §4.6.3 Verksamhet
 
 Tech-i-takas verksamhet består av att
 
