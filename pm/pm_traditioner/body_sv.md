@@ -1,5 +1,7 @@
 <!-- Konglig Datasektionens PM för Traditioner, vanor, och livsregler -->
 
+# Syfte
+
 # §1 Traditioner, vanor, och livsregler
 
 Detta PM benämner de traditioner, vanor, och livsregler som Konglig Datasektionen anser ytterst viktiga. Varje D-rektorat åläggs att verklighetsförankra dokumentet det sista D-rektoratmötet under sitt verksamhetsår genom att lägga till de nya traditioner, vanor, och livsregler som de anser har dykt upp under deras mandat. 
