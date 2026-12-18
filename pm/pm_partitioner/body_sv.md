@@ -54,28 +54,6 @@ Blodgruppens verksamhet består av att
 
 * organisera regelbundna besök till blodcentraler och blodbussar.
 
-## §4.3 dRådet
-
-### §4.3.1 Ändamål
-
-dRådets syfte är att skapa ett öppet och kontinuerligt forum där sektionsmedlemmar kan diskutera sektionsrelaterade frågor, framföra förbättringsförslag och utbyta idéer kring sektionens verksamhet.
-
-### §4.3.2 Organisation
-
-dRådet leds av partitionsledare för dRådet, benämnd dRådgivaren.
-
-### §4.3.3 Verksamhet
-
-dRådets verksamhet består av att
-
-* anordna återkommande diskussioner för sektionsmedlemmar
-
-* samla in och sammanställa förslag och synpunkter från sektionsmedlemmar
-
-* vid behov bidra med underlag eller återkoppling till styrelsen och/eller SM
-
-* främja transparens, delaktighet och engagemang i sektionens utveckling.
-
 ## §4.4 Game Theory
 
 ### §4.4.1 Ändamål
