@@ -746,9 +746,7 @@ Qulturnämnden ska:
 
 * anordna regelbundna aktiviteter som höjer den qulturella nivån på sektionen, såsom spelkvällar, filmvisningar och andra qulturella aktiviteter
 
-* ansvara för inköp och underhåll av qultur i sektionslokalen och digitalt
-
-* årligen utse och Q-märka en person, ett ting, en företeelse eller något annat som man anser är ett gott exempel på god qultur. Q-märkningen ska lämpligen förevigas i form av ett tygmärke.
+* ansvara för inköp och underhåll av qultur i sektionslokalen och digitalt.
 
 ## §2.18 Redaqtionen
 
