@@ -844,9 +844,7 @@ Masterrepresentanter ska dokumentera synpunkter och kritik för uppföljning på
 
 #### §2.20.2.3 Kursnämndsrepresentant
 
-På varje kurs som ingår i sektionens utbildning ska det finnas en eller flera kursnämndsrepresentanter. En kursnämndsrepresentant är en student som går kursen och väljs för en kursomgång i samband med kursstart av Kursansvarig. Om inga kursnämndrepresentanter tillsätts är det Årskursrepresentantens alternativt Masterrepresentantens ansvar att se till att kursnämndsrepresentanter blir tillsatta.
-
-Kursnämndsrepresentanten ska fungera som kontakten mellan Årskursrepresentanter, Kursansvarig och studenterna som läser kursen och därigenom framföra synpunkter och lösa problem som kan dyka upp under kursens gång.
+På varje kurs som ingår i sektionens utbildning ska det finnas en eller flera kursnämndsrepresentanter. De tillsätts i samband med kursstart av kursansvarig. Om kursnämndsrepresentanter saknas ansvarar Studienämnden för att sådana tillsätts. Deras uppgift är att framföra synpunkter och lösa problem som kan dyka upp under kursens gång.
 
 ### §2.20.3 Verksamhet
 
