@@ -106,6 +106,10 @@ Minst 2 personer måste förväntas närvara för att man ska kunna spendera tea
 
 Det ska dokumenteras vad som gjordes under ett TB-tillfälle, vilka som var där samt hur mycket pengar som spenderades.
 
+#### $6.2.1.1 Mat intern grupp
+
+Mat till en interngrupp får endast köpas som del av teambuilding eller i samband med utbildning.
+
 ### $6.2.2 Fikabudget
 
 Fikabudget ska gå till inköp av fika på möten eller andra aktiviteter. Det är inte nödvändigt att erbjuda fika på alla möten eller aktiviteter, men i de fall då fika erbjuds ska den vara tillgänglig för samtliga deltagare på mötet eller aktiviteten. Minst två personer ska förväntas närvara på ett möte eller en aktivitet för att fikabudget ska spenderas.
@@ -143,10 +147,6 @@ Budgeten för personalvård får endast spenderas på de som jobbar under
 arbetstillfället.
 
 Med personalvård avses enklare förtäring av mindre värde som ej ersätter måltid. Personalvårdsbudget får ej bekosta alkohol
-
-#### $6.2.2.4 Mat intern grupp
-
-Mat till en interngrupp får endast köpas som del av teambuilding eller i samband med utbildning.
 
 ## $6.3 Bokföringskonton för teambuilding, personalvård och fika
 
