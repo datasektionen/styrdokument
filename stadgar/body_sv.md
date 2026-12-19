@@ -104,7 +104,7 @@ Ordinarie sektionsmedlem är medlem i THS som enligt THS föreskrifter eller bes
 
 Ordinarie sektionsmedlem har rätt att
 
-* delta med närvaro-, yttrande-, yrkande- och rösträtt på SM
+* delta med närvaro-, yttrande-, yrkande- och rösträtt på SM och VM
 
 * få motion eller interpellation behandlad av SM
 
@@ -118,7 +118,7 @@ Sektionen kan utse till hedersmedlem sådan person som synnerligen främjat sekt
 
 Hedersmedlem har rätt att
 
-* delta med närvaro- och yttranderätt på SM.
+* delta med närvaro- och yttranderätt på SM och VM.
 
 ## §2.3 Alumnimedlem
 
@@ -126,7 +126,7 @@ Alumnimedlem är medlem som har anknytning till sektionen och antingen under sam
 
 Alumnimedlem har rätt att
 
-* delta med närvaro-, yttrande- och yrkanderätt på SM
+* delta med närvaro-, yttrande- och yrkanderätt på SM och VM
 
 * kandidera till samtliga förtroendeuppdrag inom sektionen
 
@@ -138,7 +138,7 @@ Endast för nyligen antagen till datateknikprogrammet eller nyligen antagen inte
 
 Juniormedlem har rätt att
 
-* delta med närvaro- och yttranderätt på SM.
+* delta med närvaro- och yttranderätt på SM och VM.
 
 ## §2.5 Gästmedlemskap
 
@@ -146,7 +146,7 @@ Gästmedlemskap kan tilldelas personer som är medlemmar i THS och som vill enga
 
 Gästmedlemmar har rätt att
 
-* delta med närvaro- och yttrande-rätt på SM
+* delta med närvaro- och yttrande-rätt på SM och VM
 
 * närvara på DM såvida det inte beslutats om lyckta dörrar
 
@@ -320,7 +320,7 @@ Vidare reglering av fyllnadsval vid varje valtillfälle kan ske i enlighet med �
 
 ## §5.6 Kandidatur under valtillfället
 
-Då ingen kandidat finns till en post under ett valtillfälle vartill val till posten lysts, kan valtillfället besluta att öppna för fri kandidatur. För val av kandidat vid fri kandidatur krävs ett beslut med 3/4-majoritet.
+Då ingen kandidat finns till en post under ett valtillfälle vartill val till posten lysts öppnas posten upp för fri kandidatur. För val av kandidat vid fri kandidatur krävs ett beslut med 3/4-majoritet.
 
 # §6 Styrelsen
 
@@ -364,9 +364,9 @@ Det åligger D-rektoratet att
 
 * sköta sektionens löpande förvaltning
 
-* verkställa av SM fattade beslut
+* verkställa av SM och VM fattade beslut
 
-* efter skriftlig begäran från en av SM vald funktionär entlediga densamme
+* efter skriftlig begäran från en av SM eller VM vald funktionär entlediga densamme
 
 * vid behov och efter majoritetsbeslut vid DM tillförordna intresserad sektionsmedlem till vakant post inom sektionen. D-rektoratet får dock ej tillförordna D-rektoratsledamot, sektionsrevisor, ledamot eller suppleant i kårfullmäktige eller Valberedare
 
@@ -406,7 +406,7 @@ D-rektoratet må, om det så önskar, utfärda D-rektiv, vilka utgöra rekommend
 
 ## §7.1 Revisorer
 
-SM ska utse två revisorer.
+Sektionen ska utse två revisorer.
 
 ### §7.1.1 Befogenheter
 
