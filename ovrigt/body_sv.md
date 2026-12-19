@@ -18,6 +18,6 @@ Gällande budget för Datasektionen hittas på [budgetsidan](https://budget.data
 
 Partitioner som slutar vara aktiva förs in i en förteckning över inaktiva partitioner. Den hittas [här](https://dsekt.se/inaktivapartitioner).
 
-# THS styrdokument
+# KTHS styrdokument
 
-Konglig Datasektionen är en underorganisation till THS (Tekniska Högskolans Studentkår). Utöver sektionens egna styrdokument så behöver vi därför även förhålla oss till deras styrdokument, som går att finna [här](https://dsekt.se/thsstyrdokument).
+Konglig Datasektionen är en underorganisation till KTHS (Tekniska Högskolans Studentkår). Utöver sektionens egna styrdokument så behöver vi därför även förhålla oss till deras styrdokument, som går att finna [här](https://dsekt.se/thsstyrdokument).

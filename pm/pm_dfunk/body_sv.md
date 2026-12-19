@@ -42,7 +42,7 @@ Varje termin anordnas en funktionärsutbildning och en JML-workshop. Varje funkt
 
 ## §1.9 Råd och möten
 
-THS och D-rektoratets ledamöter kan anordna ämnesspecifika råd. Det är en funktionärs skyldighet att i största möjliga mån delta i de råd som D-rektoratet anser att de ska ingå i. Samma princip gäller för möten med andra funktionär och med D-rektoratet.
+KTHS och D-rektoratets ledamöter kan anordna ämnesspecifika råd. Det är en funktionärs skyldighet att i största möjliga mån delta i de råd som D-rektoratet anser att de ska ingå i. Samma princip gäller för möten med andra funktionär och med D-rektoratet.
 
 ## §1.10 Representant
 

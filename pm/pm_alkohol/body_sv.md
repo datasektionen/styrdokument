@@ -2,9 +2,9 @@
 
 # Syfte
 
-THS har en alkohol- och drogpolicy som fastställs av Kårfullmäktige och gäller inom hela THS organisation, Datasektionen inkluderad. Detta dokument ska ses som ett tillägg till THS alkohol- och drogpolicy.
+KTHS har en alkohol- och drogpolicy som fastställs av Kårfullmäktige och gäller inom hela KTHS organisation, Datasektionen inkluderad. Detta dokument ska ses som ett tillägg till KTHS alkohol- och drogpolicy.
 
-I de fall detta dokument står i konflikt med Sveriges rikes lag, THS alkohol- och drogpolicy, eller andra av KTH eller THS uppsatta regler är detta dokument underordnat.
+I de fall detta dokument står i konflikt med Sveriges rikes lag, KTHS alkohol- och drogpolicy, eller andra av KTH eller KTHS uppsatta regler är detta dokument underordnat.
 
 # §1 Omfattning
 

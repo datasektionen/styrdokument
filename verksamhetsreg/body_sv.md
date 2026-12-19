@@ -178,7 +178,7 @@ Ordförande är ställföreträdande Vice fanbärare. Vid arrangemang med begrä
 
 Fanbärare ska:
 
-* närvara på så många som möjligt av de tillställningar till vilka de inbjuds av THS eller SSCO, samt i andra sammanhang efter beslut av D-rektoratet
+* närvara på så många som möjligt av de tillställningar till vilka de inbjuds av KTHS eller SSCO, samt i andra sammanhang efter beslut av D-rektoratet
 
 * hålla sektionens fana i gott skick
 
@@ -206,7 +206,7 @@ Jämlikhets-, mångfalds- och likabehandlingsansvarig ska
 
 * arbeta för att öka jämlikheten och mångfalden på sektionen, i dess verksamhet och bland dess funktionärer
 
-* agera informationskanal mellan sektionsmedlemmarna och THS i frågor gällande psykosocial studiemiljö
+* agera informationskanal mellan sektionsmedlemmarna och KTHS i frågor gällande psykosocial studiemiljö
 
 * närvara på skyddsronder i lokaler där sektionsmedlemmarna ofta vistas
 
@@ -218,7 +218,7 @@ Jämlikhets-, mångfalds- och likabehandlingsansvarig ska
 
 * anordna minst en JML-utbildning per termin för sektionens funktionärer
 
-* ha löpande samarbete med KTH, EECS och THS om JML-arbeten
+* ha löpande samarbete med KTH, EECS och KTHS om JML-arbeten
 
 * synliggöra sitt arbete för resten av sektionen
 
@@ -232,15 +232,15 @@ Väljs i period 4. Har läsår som mandatperiod.
 
 #### §1.2.4.1 Ändamål
 
-Kårfullmäktigeledamöterna och -suppleanterna representerar sektionens medlemmar i THS Kårfullmäktige. Såväl ledamöter som suppleanter är valda på personligt mandat.
+Kårfullmäktigeledamöterna och -suppleanterna representerar sektionens medlemmar i KTHS Kårfullmäktige. Såväl ledamöter som suppleanter är valda på personligt mandat.
 
 #### §1.2.4.2 Organisation
 
-Sektionen ska välja ett antal kårfullmäktigeledamöter samt suppleanter enligt THS styrdokument. Valet ska ske genom rangordning av samtliga kandidater, där de som rangordnas högst i den sammanställda rangordningen blir kårfullmäktigeledamöter, och de som rankas högst efter de tidigare valda blir kårfullmäktigesuppleanter. Om flera kandidater skulle vara lika rangordnade avgörs deras ordning genom slump.
+Sektionen ska välja ett antal kårfullmäktigeledamöter samt suppleanter enligt KTHS styrdokument. Valet ska ske genom rangordning av samtliga kandidater, där de som rangordnas högst i den sammanställda rangordningen blir kårfullmäktigeledamöter, och de som rankas högst efter de tidigare valda blir kårfullmäktigesuppleanter. Om flera kandidater skulle vara lika rangordnade avgörs deras ordning genom slump.
 
 #### §1.2.4.3 Verksamhet
 
-Såväl Kårfullmäktigeledamöter som -suppleanter skall delta på så många sammanträden av THS Kårfullmäktige som möjligt. De är solidariskt ansvariga för att sektionen är fulltalig vid samtliga Kårfullmäktigesammanträden. En ledamot, suppleant eller injusterad har inget ansvar att följa samma linje utan röstar som de personligen finner lämpligast. I egenskap av funktionärer har dessa även ett ansvar att förmedla information från THS Kårfullmäktige till sektionens medlemmar.
+Såväl Kårfullmäktigeledamöter som -suppleanter skall delta på så många sammanträden av KTHS Kårfullmäktige som möjligt. De är solidariskt ansvariga för att sektionen är fulltalig vid samtliga Kårfullmäktigesammanträden. En ledamot, suppleant eller injusterad har inget ansvar att följa samma linje utan röstar som de personligen finner lämpligast. I egenskap av funktionärer har dessa även ett ansvar att förmedla information från KTHS Kårfullmäktige till sektionens medlemmar.
 
 #### §1.2.4.4 Mandatperiod
 
@@ -332,7 +332,7 @@ Studiemiljöansvarig ska
 
 * ta emot och behandla anmälningar rörande studiemiljön för sektionsmedlemmar
 
-* agera som informationskanal mellan sektionsmedlemmarna och KTH samt THS i arbetsmiljöfrågor
+* agera som informationskanal mellan sektionsmedlemmarna och KTH samt KTHS i arbetsmiljöfrågor
 
 * närvara på skyddsronder i lokaler där sektionsmedlemmarna ofta vistas
 
@@ -370,7 +370,7 @@ Ada ska:
 
 * anordna flertalet event av olika slag där möjlighet till nätverkande finns. Exempel på sådana är sittningar, middagar eller myskvällar
 
-* arbeta för att synliggöra behovet av nämnden och liknande satsningar inom sektionen, inom THS och på ingenjörsutbildningar över lag.
+* arbeta för att synliggöra behovet av nämnden och liknande satsningar inom sektionen, inom KTHS och på ingenjörsutbildningar över lag.
 
 ## §2.2 Data Et Medias OrquesterNämnd
 
@@ -556,7 +556,7 @@ Idrottsnämnden ska:
 
 * anordna olika typer av idrottsaktiviteter för sektionens medlemmar
 
-* sammanställa information för och ansöka om THS friskvårdsbidrag.
+* sammanställa information för och ansöka om KTHS friskvårdsbidrag.
 
 ## §2.10 Internationella nämnden
 
@@ -576,7 +576,7 @@ Internationella nämnden ska:
 
 * samordna sektionens internationella verksamhet
 
-* hålla kontakten med huvudansvarig för sociala och internationella relationer på THS och de ansvariga för utbytesstudier på EECS:s kansli och institutionerna
+* hålla kontakten med huvudansvarig för sociala och internationella relationer på KTHS och de ansvariga för utbytesstudier på EECS:s kansli och institutionerna
 
 * hålla sektionsmedlemmarna informerade om den internationella verksamheten på sektionerna
 
@@ -584,7 +584,7 @@ Internationella nämnden ska:
 
 * fungera som kontaktpersoner för utländska studenter på sektionerna
 
-* genomföra minst två event per termin speciellt för internationella studenter, varav ett ska vara ett välkomstevent direkt efter THS internationella mottagning
+* genomföra minst två event per termin speciellt för internationella studenter, varav ett ska vara ett välkomstevent direkt efter KTHS internationella mottagning
 
 * främja informationsspridning på engelska inom sektionen
 
@@ -824,7 +824,7 @@ Studienämnden leds av Studienämndens ordförande.
 
 * Kursnämndsrepresentanter för alla aktuella kurser
 
-* övriga intresserade THS-medlemmar.
+* övriga intresserade KTHS-medlemmar.
 
 I det fall att posten Studienämndens ordförande är vakantsatt är styrelsens Ledamot för utbildningsfrågor ställföreträdande nämndordförande.
 
@@ -848,7 +848,7 @@ På varje kurs som ingår i sektionens utbildning ska det finnas en eller flera 
 
 ### §2.20.3 Verksamhet
 
-Studienämnden ska hålla möte minst en gång per månad under terminstid. Mötena ska vara öppna för alla THS-medlemmar. Den huvudsakliga verksamheten ska vara att
+Studienämnden ska hålla möte minst en gång per månad under terminstid. Mötena ska vara öppna för alla KTHS-medlemmar. Den huvudsakliga verksamheten ska vara att
 
 * både proaktivt och reaktivt inhämta studenternas åsikter om studiesituationen och med dessa som utgångspunkt arbeta för att förbättra kvaliteten på utbildningen
 
@@ -1018,7 +1018,7 @@ Projekttitel för respektive årgång är Project Pride <år>, där <år> är de
 
 ### §3.5.1 Ändamål
 
-Mottagningen har som syfte att ta hand om och roa de nyantagna till sektionens tillhörande program, främst på grundnivå men i tillämplig utsträckning även på avancerad nivå, och få dem att lära känna varandra och äldre sektionsmedlemmar. Vidare syftar Mottagningen till att lära nØllan hur KTH, THS och sektionen fungerar och är uppbyggda utifrån ett studentperspektiv. Mottagningen ska även sträva efter att ge nØllan bästa möjliga introduktion till deras studier, till sektionen och till studentliv i allmänhet.
+Mottagningen har som syfte att ta hand om och roa de nyantagna till sektionens tillhörande program, främst på grundnivå men i tillämplig utsträckning även på avancerad nivå, och få dem att lära känna varandra och äldre sektionsmedlemmar. Vidare syftar Mottagningen till att lära nØllan hur KTH, KTHS och sektionen fungerar och är uppbyggda utifrån ett studentperspektiv. Mottagningen ska även sträva efter att ge nØllan bästa möjliga introduktion till deras studier, till sektionen och till studentliv i allmänhet.
 
 ### §3.5.2 Organisation
 
@@ -1048,9 +1048,9 @@ Mottagningen ska:
 
 ### §3.5.4 Ordförandes roll
 
-Sektionens ordförande är genom KTH:s och THS regler för Mottagningen ytterst ansvarig för denna. Presidiet ska därför löpande hålla Ordförande informerad om verksamheten och samråda med denne i frågor av principiell vikt. Ordförande ska å sin sida fungera som stöd åt Presidiet och bistå dem i deras ledningsfunktion.
+Sektionens ordförande är genom KTH:s och KTHS regler för Mottagningen ytterst ansvarig för denna. Presidiet ska därför löpande hålla Ordförande informerad om verksamheten och samråda med denne i frågor av principiell vikt. Ordförande ska å sin sida fungera som stöd åt Presidiet och bistå dem i deras ledningsfunktion.
 
-Ordförande äger alltid rätt att fatta de beslut och vidta de åtgärder som denne finner vara nödvändiga för att KTH:s och THS regler för Mottagningen ska upprätthållas. I den mån det är möjligt ska dock samråd alltid ske med Presidiet inför ett sådant beslut eller åtgärd.
+Ordförande äger alltid rätt att fatta de beslut och vidta de åtgärder som denne finner vara nödvändiga för att KTH:s och KTHS regler för Mottagningen ska upprätthållas. I den mån det är möjligt ska dock samråd alltid ske med Presidiet inför ett sådant beslut eller åtgärd.
 
 I det fall att båda posterna Storasyskon och Konglig Öfverdrif är vakantsatta är sektionens Ordförande ställföreträdande nämndordförande för Mottagningen.
 

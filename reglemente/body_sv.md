@@ -76,7 +76,7 @@ D-rektoratets ledamöter har ett gemensamt ansvar att
 
 * se till att samtliga utav sektionens funktionärer har en kontaktperson i styrelsen och att de blir informerade om vem deras kontaktperson är
 
-* upplysa en vald funktionär om vilka råd inom THS som berör den
+* upplysa en vald funktionär om vilka råd inom KTHS som berör den
 
 * efter ett DM publicera ett beslutsprotokoll inom 48 timmar från mötets avslutande
 
@@ -216,7 +216,7 @@ Har det övergripande ansvaret för alla frågor kopplade till den fysiska och p
 
 #### §3.2.2.1 Ändamål
 
-Valberedningen har till uppgift att opartiskt administrera och bereda de val som genomförs vid sektionen samt göra bedömningar av kandidaters lämplighet. Valberedningens ordförande ansvarar för att valberedningens uppdrag utförs i enlighet med sektionens och THS stadgar samt reglemente.
+Valberedningen har till uppgift att opartiskt administrera och bereda de val som genomförs vid sektionen samt göra bedömningar av kandidaters lämplighet. Valberedningens ordförande ansvarar för att valberedningens uppdrag utförs i enlighet med sektionens och KTHS stadgar samt reglemente.
 
 #### §3.2.2.2 Organisation
 
@@ -274,7 +274,7 @@ Revisorernas uppgift är att övervaka D-rektoratet och övriga sektionens arbet
 
 #### §3.2.4.2 Organisation
 
-Revisorerna ska vara skiljemän vid tvister inom sektionen där parterna inte behöver använda sig av SM eller THS styrelse, revisorsgrupp eller Kårfullmäktige.
+Revisorerna ska vara skiljemän vid tvister inom sektionen där parterna inte behöver använda sig av SM eller KTHS styrelse, revisorsgrupp eller Kårfullmäktige.
 
 Tvister där sektionens revisorer inte kan vara skiljemän inkluderar, men är inte begränsat till, tvister där revisorerna kan anses jäviga.
 
@@ -556,7 +556,7 @@ Stora deltat utdelas till de sektionsmedlemmar som ideellt begått en stor bragd
 
 Hedersugglan utgörs av en nål eller motsvarande med ett cerise delta inramat av en guldig Hornuggla.
 
-Hedersugglan utdelas varje år till de sektionsmedlemmar som synnerligen förtjänstfullt verkat för datateknikprogrammet på KTHs studiebevakning.
+Hedersugglan utdelas varje år till de sektionsmedlemmar som synnerligen förtjänstfullt verkat för datateknikprogrammet på KTH:s studiebevakning.
 
 # §12 Övrigt
 
