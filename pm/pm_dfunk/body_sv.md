@@ -8,7 +8,7 @@ Detta dokument beskriver vad som allmänt gäller för sektionens förtroendeval
 
 ## §1.1 Mail
 
-Varje funktionär får en mailadress som är kopplat till dennes mandat. Det är en funktionärs ansvar att bevaka sin funktionärsmail och hantera det som kommer in åtminstone var tredje dag.
+Varje funktionär får en mailadress som är kopplad till dennes mandat. Det är en funktionärs ansvar att bevaka sin funktionärsmail och hantera det som kommer in åtminstone var tredje dag.
 
 ## §1.2 Överlämning
 
@@ -26,7 +26,7 @@ Samtliga funktionärer, förutom projektledare för icke-återkommande projekt, 
 
 Inför varje ordinarie Sektionsmöte förväntas varje funktionär lämna in en skriftlig rapport till D-rektoratet. Rapporten ska behandla hur funktionären, samt den eventuella nämnden som funktionären är ordförande för har fört sin verksamhet, sedan det senaste ordinarie Sektionsmötet. D-rektoratet har som plikt att inför varje SM berätta för funktionärerna hur de vill få rapporten inlämnad.
 
-Om en funktionär inte lämnat in en rapport inför Sektionsmötet så kan de istället föra rapporten under mötet.
+Om en funktionär inte lämnat in en rapport inför sektionsmötet så kan de istället avge rapporten under mötet.
 
 ## §1.6 Verksamhetsberättelse
 
@@ -34,15 +34,17 @@ Funktionärer som är nämndordförande är skyldiga att i slutet av varje halvt
 
 ## §1.7 Information på officiella informationskanaler
 
-Funktionärer som är nämndordförande eller projektledare för återkommande projekt ansvarar för att aktuell information om deras nämnd eller projekt ska finnas tillgänglig på sektionens hemsida. Övriga funktionärer som inte är projektledare ansvarar för att aktuell information om deras arbete, som är relevant för gemene sektionsmedlem, finns tillgänglig på sektionens hemsida.
+Funktionärer som är nämndordförande eller projektledare för återkommande projekt ansvarar för att aktuell information om deras nämnd eller projekt finns tillgänglig på sektionens hemsida. Övriga funktionärer som inte är projektledare ansvarar för att aktuell information om deras arbete, som är relevant för gemene sektionsmedlem, finns tillgänglig på sektionens hemsida.
 
 ## §1.8 Utbildningar
 
-Varje termin anordnas en funktionärsutbildning och en JML-workshop. Varje funktionär som inte redan gått på en funktionärsutbildning under en av sina tidigare mandatperioder är skyldig att göra det någon gång under sin nuvarande mandatperiod. D-rektoratet har alltid rätt att begära att en funktionär går på en funktionärsutbildning under sin nuvarande mandatperiod. Funktionärer är skyldiga delta på en JML-workshop under varje mandatperiod. Styrelsen har rätt att låta funktionärer tillgodoräkna likvärdiga utbildningsmoment.
+Varje termin anordnas en funktionärsutbildning och en JML-workshop. Varje funktionär som inte redan gått på en funktionärsutbildning under en av sina tidigare mandatperioder är skyldig att göra det någon gång under sin nuvarande mandatperiod. D-rektoratet har alltid rätt att begära att en funktionär går på en funktionärsutbildning under sin nuvarande mandatperiod. 
+
+Funktionärer är skyldiga att delta på en JML-workshop under varje mandatperiod. Styrelsen har rätt att låta funktionärer tillgodoräkna likvärdiga utbildningsmoment.
 
 ## §1.9 Råd och möten
 
-THS och D-rektoratets ledamöter kan anordna ämnesspecifika råd. Det är en funktionärs skyldighet att i största möjliga mån delta i de råd som D-rektoratet anser att de ska ingå i. Samma princip gäller för möten med andra funktionär och med D-rektoratet.
+THS och D-rektoratets ledamöter kan anordna ämnesspecifika råd. Det är en funktionärs skyldighet att i största möjliga mån delta i de råd som D-rektoratet anser att de ska ingå i. Samma princip gäller för möten med andra funktionärer och med D-rektoratet.
 
 ## §1.10 Representant
 
@@ -63,7 +65,7 @@ Två gånger per år, en gång på hösten och en gång på våren, ska D-fester
 
 ## §2.2 Teambuilding
 
-Flera gånger per år ska D-festeriet å D-rektoratet vägnar bjuda alla funktionärer på ett teambuildingtillfälle. Det är starkt rekommenderat att gå på dessa då de är både roliga och givande.
+Flera gånger per år ska D-festeriet å D-rektoratets vägnar bjuda alla funktionärer på ett teambuildingtillfälle. Det är starkt rekommenderat att gå på dessa då de är både roliga och givande.
 
 ## §2.3 Medaljer
 

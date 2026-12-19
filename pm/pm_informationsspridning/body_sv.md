@@ -12,7 +12,7 @@ Sådan information som kan presenteras väl i storbildsformat bör även publice
 
 # §2 Inofficiella informationskanaler
 
-Alla kanaler där informatörer sprider information som anses intressant för sektionens medlemmar i stort, utöver de officiella, klassas som inofficiella informationskanaler. I sådana informationskanaler ska KTHs uppförandekod, EECS Hederskodex, sektionens uppförandepolicy och sektionens jämlikhetspolicy följas. Informationskanalen ska modereras kontinuerligt enligt dessa dokument.
+Alla kanaler där informatörer sprider information som anses intressant för sektionens medlemmar i stort, utöver de officiella, klassas som inofficiella informationskanaler. I sådana informationskanaler ska KTHs uppförandekod, EECS Hederskodex, sektionens uppförandepolicy och sektionens jämlikhetspolicy följas. Informationskanaler ska modereras kontinuerligt enligt dessa dokument.
 
 Om dessa regler inte följs i ett forum kan D-rektoratet besluta om att forumet ska upphöra att användas som informationskanal. Informatörer har en skyldighet att inte bedriva sektionsverksamhet, exempelvis rekrytering eller marknadsföring, i de kanaler som bedömts olämpliga.
 
@@ -32,7 +32,7 @@ Arrangemang som riktas till sektionens medlemmar ska säkerställa att alla som 
 
 Anmälan ska öppnas samtidigt för samtliga sektionsmedlemmar.
 
-Arrangemang som är riktade till sektionens medlemmar i stort skall annonseras minst 3 dagar innan arrangemangsdatumet.
+Arrangemang som är riktade till sektionens medlemmar i stort ska annonseras minst 3 dagar innan arrangemangsdatumet.
 
 Arrangemang får inte kräva inloggning i någon extern tjänst för tillgång till anmälan eller information om arrangemanget. Inloggning med KTH-konto eller i sektionens egna system är dock tillåtet.
 
@@ -46,7 +46,7 @@ Alla som anmäler sig inom angiven tidsram ska ha samma chans att få en plats t
 
 Platstilldelning baserad på exempelvis först till kvarn får endast tillämpas för anmälningar som görs efter den aktuella tidsramen (dvs. efter de första 5 minuterna eller efter 3 dagar, beroende på vilket som gäller).
 
-Undantag från förbudet av först till kvarn kan göras om arrangemanganordnare bedömer att ingen som anmält sig inom tidsramen kommer bli utan biljett. Om minst en person inte får biljett trots att denne anmält sig inom tidsramen skall tilldelningen av biljetter göras om via lottning för de som anmält sig inom tidsramen.
+Undantag från förbudet av först till kvarn kan göras om arrangemanganordnare bedömer att ingen som anmält sig inom tidsramen kommer bli utan biljett. Om minst en person inte får biljett trots att denne anmält sig inom tidsramen ska tilldelningen av biljetter göras om via lottning för de som anmält sig inom tidsramen.
 
 ## §4.3 Reservplatser
 
@@ -66,10 +66,10 @@ Personliga uppgifter och handlingar som kan anses känsliga för enskilda indivi
 
 # §6 Närvaro i informationskanaler
 
-Sektionens informatörer bör vara medvetna om sin närvaro som representanter i officiella och inofficiella sammanhang - exempelvis på Datasektionens hemsida såväl som i kommentarsfält och mailinglistor. Alla medlemmar bör också uppmärksamma att våra digitala forum ska följa KTHs uppförandekod, EECS Hederskodex, sektionens uppförandepolicy och sektionens jämlikhetspolicy samt att grovt opassande beteende i dessa vid behov kan följas upp med tillfällig avstängning från dem. Vid beslut om avstängning av medlem från informationskanal måste revisorerna alltid meddelas.
+Sektionens informatörer bör vara medvetna om sin närvaro som representanter i officiella och inofficiella sammanhang - exempelvis på Datasektionens hemsida såväl som i kommentarsfält och mailinglistor. Alla medlemmar bör också uppmärksamma att våra digitala forum ska följa KTH:s uppförandekod, EECS Hederskodex, sektionens uppförandepolicy och sektionens jämlikhetspolicy samt att grovt opassande beteende i dessa vid behov kan följas upp med tillfällig avstängning från dem. Vid beslut om avstängning av medlem från informationskanal måste revisorerna alltid meddelas.
 
 # §7 Användning av generativ AI
 
 Informatörer ska inte använda bilder eller videor framtagna av generativ AI för informationsspridning eller marknadsföring av sektionsverksamhet. Detta inkluderar, men är inte begränsat till, inlägg på sociala medier, META-TV, märken och affischer.
 
-Undantag till detta görs i fall där ett företag har tillhandagett oss AI-genererat material i syfte att marknadsföra samarbeten mellan sektionen och företaget.
+Undantag till detta görs i fall där ett företag har tillhandagett sektionen AI-genererat material i syfte att marknadsföra samarbeten mellan sektionen och företaget.

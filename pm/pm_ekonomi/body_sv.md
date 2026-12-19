@@ -15,7 +15,7 @@ Följande nämnder är bokföringspliktiga:
 * Sektionslokalsgruppen
 * DKM
 * Näringslivsgruppen
-* Medias Klubbmästeri
+* Medias klubbmästeri
 
 ## $1.2 Bokföringsplikt för projekt
 
@@ -42,15 +42,15 @@ Utlägg som inte attesterats eller saknar nödvändig information och inte utbet
 
 ## $2.1 Kvittostopp
 
-Kassör har rätt att i samband med verksamhetsårets slut utlysa kvittostopp, inför vilket samtliga utlägg skall vara registrerade. Utlägg som inte attesterats eller som saknar nödvändig information kan raderas som tidigast 7 dagar efter utlyst datum för kvittostopp.
+Kassör har rätt att i samband med verksamhetsårets slut utlysa kvittostopp, inför vilket samtliga utlägg ska vara registrerade. Utlägg som inte attesterats eller som saknar nödvändig information kan raderas som tidigast 7 dagar efter utlyst datum för kvittostopp.
 
-Planerad verksamhet skall tas i beaktning vid val av datum för kvittostopp. Det valda datumet får vara som tidigast 14 dagar innan verksamhetsårets slut och skal lysas åtminstone 10 dagar innan.
+Planerad verksamhet ska tas i beaktning vid val av datum för kvittostopp. Det valda datumet får vara som tidigast 14 dagar innan verksamhetsårets slut och ska lysas åtminstone 10 dagar innan.
 
 # $3 Lager
 
 ## $3.1 Förvaltning av dryckeslager
 
-DKM och MKM förvaltar var sitt dryckeslager, utom under mottagningsperioden då Mottagningen tar över DKM:s dryckeslager. Det innebär att det i huvudsak är de som fyller på lagren och bokför påfyllning. Sprit, vin, cider och öl som serveras vid pub-, klubb- och sittningsverksamhet ska lagerföras
+DKM och MKM förvaltar var sitt dryckeslager, utom under mottagningsperioden då Mottagningen tar över DKM:s dryckeslager. Det innebär att det i huvudsak är de som fyller på lagren och bokför påfyllning. Sprit, vin, cider och öl som serveras vid pub-, klubb- och sittningsverksamhet ska lagerföras.
 
 Dryckeslagren ska inventeras minst en gång per period samt innan och efter mottagningsperioden. Bokföringens lagervärden ska korrigeras efter genomförd inventering. Schablonbeloppen nämnda i $[3.2] ska anpassas med hänsyn till att minimera differenserna i lagerföringen.
 
@@ -60,7 +60,7 @@ När en nämnd eller ett projekt har fest och använder sektionens dryckeslager 
 
 ## $3.3 Andra lager
 
-Andra lager av betydande värde (till exempel ovvelager) ska inventeras minst en gång per år. Sådan inventering ska komma Kassör till handa så snart som möjligt efter att den skett.
+Andra lager av betydande värde (till exempel ovvelager) ska inventeras minst en gång per år. Sådan inventering ska komma Kassör tillhanda så snart som möjligt efter att den skett.
 
 # $4 Kvitton
 
@@ -96,7 +96,7 @@ Styrelsen ska arbeta för att fika till interna grupper, fika till event, teambu
 
 ### $6.2.1 Teambuildingbudget
 
-Teambuldingbudget ska gå till inköp inför eller under interna gruppers teambuildingaktiviteter. Inköpen ska ha en klar koppling till teambuildingen.
+Teambuildingbudget ska gå till inköp inför eller under interna gruppers teambuildingaktiviteter. Inköpen ska ha en klar koppling till teambuildingen.
 
 Teambuildingbudget ska i största möjliga mån fördelas jämnt mellan medlemmarna i nämnden eller projektet.
 
@@ -140,13 +140,11 @@ För att spendera budgeten för eventfika måste det närvara andra personer än
 
 Personalvård ska vara tydligt kopplat till ett tillfälle och ett arbetspass.
 
-Budgeten för personalvård ska i största möjliga mån fördelas jämnt mellan de som
-deltar under passet och alla som arbetar ska ha möjlighet att ta del av personalvården.
+Budgeten för personalvård ska i största möjliga mån fördelas jämnt mellan de som deltar under passet och alla som arbetar ska ha möjlighet att ta del av personalvården.
 
-Budgeten för personalvård får endast spenderas på de som jobbar under
-arbetstillfället.
+Budgeten för personalvård får endast spenderas på de som jobbar under arbetstillfället.
 
-Med personalvård avses enklare förtäring av mindre värde som ej ersätter måltid. Personalvårdsbudget får ej bekosta alkohol
+Med personalvård avses enklare förtäring av mindre värde som ej ersätter måltid. Personalvårdsbudget får ej bekosta alkohol.
 
 ## $6.3 Bokföringskonton för teambuilding, personalvård och fika
 
@@ -198,7 +196,7 @@ Lokalfonden bör vara av sådan storlek att sektionen kan bekosta en lokalflytt 
 
 ## $7.2 Jubileumsfonden
 
-Jubileumsfondens syfte är undvika att ett enskilt års budget belastas onödigt hårt de år då Datasektionen firar ett jubileum. Dessa pengar får tas i anspråk till jubileumsfirande efter Styrelsebeslut. Då fondens pengar inte är ämnade att användas varje år är det lämpligt att pengarna placeras med detta i åtanke.
+Jubileumsfondens syfte är att undvika att ett enskilt års budget belastas onödigt hårt de år då Datasektionen firar ett jubileum. Dessa pengar får tas i anspråk till jubileumsfirande efter Styrelsebeslut. Då fondens pengar inte är ämnade att användas varje år är det lämpligt att pengarna placeras med detta i åtanke.
 
 Avsättningar till Jubileumsfonden bör vara av sådan storlek så att fonden uppnår en summa på 10 prisbasbelopp när ett jubileum infaller.
 
