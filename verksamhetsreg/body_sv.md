@@ -989,7 +989,7 @@ Projekttitel för respektive årgång är Vårbalen <år>, där <år> är det å
 
 ### §3.4.1 Ändamål
 
-Project Pride är ett återkommande projekt som ämnar organisera deltagande i Stockholm Pride Parade, samt planera event under våren. Project Pride verkar för att uppmärksamma och främja HBTQIA+.
+Project Pride ska organisera deltagande i Stockholm Pride Parade, samt planera event under våren. Project Pride verkar för att uppmärksamma och främja HBTQIA+.
 
 ### §3.4.2 Organisation
 
