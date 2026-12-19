@@ -100,8 +100,6 @@ Arbetsleder D-rektoratet och företräder organisationen utåt. Är firmatecknar
 
 * ha en god överblick av sektionens ekonomi.
 
-Väljs i period 2. Har kalenderår som mandatperiod.
-
 #### §3.2.1.2 Vice ordförande
 
 Fungerar som stöd för resterande styrelseledamöter och arbetar speciellt nära Ordförande. Dessa ansvarsområden inkluderar att
@@ -118,8 +116,6 @@ Fungerar som stöd för resterande styrelseledamöter och arbetar speciellt när
 
 * verka för goda överlämningsrutiner i sektionens verksamhet.
 
-Väljs i period 2. Har kalenderår som mandatperiod.
-
 #### §3.2.1.3 Sekreterare
 
 Sekreteraren arbetar med formalia och styrdokument som huvudsakliga ansvarsområden. I detta ingår även arbete med kommunikation och kunskapsbevarande gällande dessa gentemot alla sektionens medlemmar. Dessa ansvarsområden inkluderar att
@@ -133,8 +129,6 @@ Sekreteraren arbetar med formalia och styrdokument som huvudsakliga ansvarsområ
 * tidigt vara med i arbetet att ta fram utkast till verksamhetsplan och verksamhetsberättelse för sektionen
 
 * efter ett SM, VM eller DM publicera ett beslutsprotokoll inom 48 timmar från mötets avslutande.
-
-Väljs i period 2. Har kalenderår som mandatperiod.
 
 #### §3.2.1.4 Kassör
 
@@ -158,8 +152,6 @@ Väljs i period 2. Har kalenderår som mandatperiod.
 
 * ha ett nära samarbete med Vice kassör.
 
-Väljs i period 2. Har kalenderår som mandatperiod.
-
 #### §3.2.1.5 Vice kassör
 
 Är tillsammans med Kassör ansvarig för sektionens ekonomi. Vice kassör ansvarar för det operativa arbetet med sektionens ekonomi. Detta innebär ansvar för den löpande bokföringen samt ut* och inbetalningar. Dessa ansvarsområden inkluderar även att
@@ -174,8 +166,6 @@ Väljs i period 2. Har kalenderår som mandatperiod.
 
 * ha ett nära samarbete med Kassör.
 
-Väljs i period 2. Har kalenderår som mandatperiod.
-
 #### §3.2.1.6 Ledamot för näringsliv och kommunikation
 
 Arbetar med och för i styrelsen de frågor som rör näringsliv och kommunikation, samt är kontaktperson för sektionens verksamhet som avser dessa områden. Dessa ansvarsområden inkluderar att
@@ -188,8 +178,6 @@ Arbetar med och för i styrelsen de frågor som rör näringsliv och kommunikati
 
 * bistå i samordnandet av näringslivsfrågor på sektionen.
 
-Väljs i period 2. Har kalenderår som mandatperiod.
-
 #### §3.2.1.7 Ledamot för studiesociala frågor
 
 Har frågor som rör medlemmarnas rekreationella sektionsaktivitet som ansvar. Arbetar med att utveckla medlemmarnas studentliv. Dessa ansvarsområden inkluderar att
@@ -199,8 +187,6 @@ Har frågor som rör medlemmarnas rekreationella sektionsaktivitet som ansvar. A
 * verka för att möjliggöra rekreation utanför skoltid
 
 * verka för en god sammanhållning mellan sektionens engagerade medlemmar.
-
-Väljs i period 2. Har kalenderår som mandatperiod.
 
 #### §3.2.1.8 Ledamot för utbildningsfrågor
 
@@ -214,8 +200,6 @@ Har det övergripande ansvaret för sektionens studentinflytande gentemot EECS o
 
 * från styrelsen samordna sektionen i frågor som rör utbildningspåverkan.
 
-Väljs i period 2. Har kalenderår som mandatperiod.
-
 #### §3.2.1.9 Ledamot för studiemiljö och likabehandling
 
 Har det övergripande ansvaret för alla frågor kopplade till den fysiska och psykiska studiemiljön. Är styrelsens kontakt för frågor som rör dessa områden. Dessa ansvarsområden inkluderar att
@@ -227,8 +211,6 @@ Har det övergripande ansvaret för alla frågor kopplade till den fysiska och p
 * hantera JML-incidenter och leda kontakten med externa resurser
 
 * från styrelsen arbeta med frågor som berör jämlikhet, mångfald, likabehandling, miljö och hållbarhet på sektionen.
-
-Väljs i period 2. Har kalenderår som mandatperiod.
 
 ### §3.2.2 Valberedningen
 
