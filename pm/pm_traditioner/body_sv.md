@@ -1,10 +1,12 @@
 <!-- Konglig Datasektionens PM för Traditioner, vanor, och livsregler -->
 
+# Syfte
+
 # §1 Traditioner, vanor, och livsregler
 
-Detta PM benämner de traditioner, vanor, och livsregler som Konglig Datasektionen anser ytterst viktiga. Varje D-rektorat åläggs att verklighetsförankra dokumentet det sista D-rektoratmötet under sitt verksamhetsår genom att lägga till de nya traditioner, vanor, och livsregler som de anser har dykt upp under deras mandat. 
+Detta PM benämner de traditioner, vanor, och livsregler som Konglig Datasektionen anser ytterst viktiga. Varje D-rektorat åläggs att verklighetsförankra dokumentet det sista D-rektoratsmötet under sitt verksamhetsår genom att lägga till de nya traditioner, vanor, och livsregler som de anser har dykt upp under deras mandat. 
 
-Sektionsmedlemar kan önska att D-rektoratet skall lägga till traditioner, vanor, eller livsregler i dokumentet, men D-rektoratet uppmanas att ignorera dessa önskemål om de icke anses nödvändiga. 
+Sektionsmedlemmar kan önska att D-rektoratet skall lägga till traditioner, vanor, eller livsregler i dokumentet, men D-rektoratet uppmanas att ignorera dessa önskemål om de icke anses nödvändiga. 
 
 ## §1.1 Allmänt
 
@@ -16,7 +18,9 @@ Sektionens traditioner, vanor, och livsregler lyder:
 
 * På gasquer ämnade för medlemmar av Konglig Datasektionen så ska varmrätten sjungas in med Datas bordsvisa
 
-* Konglig Datasektionens frackband skall alltid sitta högst på fracken, precis över kårband. Eventuellt annat frackband bärs under dessa två. Om sektionsmedlem ej bär Konglig Datasektionens frackband överst bör de inte bära Konglig Datasektionens frackband alls.
+* Konglig Datasektionens frackband skall alltid sitta högst på fracken, precis över kårband. Eventuellt annat frackband bärs under dessa två
+
+    * Om sektionsmedlem ej bär Konglig Datasektionens frackband överst bör de inte bära Konglig Datasektionens frackband alls
 
 * Konglig Datasektionens sittningar avslutas alltid med En liten blå förgätmigej
 
@@ -24,17 +28,17 @@ Sektionens traditioner, vanor, och livsregler lyder:
 
     * Ingredienserna till denna skall finnas i dryckesinventariet för alla av Konglig Datasektionen arrangerade evenemang
 
-* Konglig Datasektionen firar dJubileum var 5:e år efter sektionens födelse den 7 oktober 1983
+* Konglig Datasektionen firar dJubileum var femte år efter sektionens födelse den 7 oktober 1983
 
-* De som tidigare varit förtoendevalda funktionärer eller projektledare på Konglig Datasektionen benämns dFunkt
+* De som tidigare varit förtroendevalda funktionärer eller projektledare på Konglig Datasektionen benämns dFunkt
 
 * På Glögg-SM så bjuder man på glögg
 
 * På Budget-SM ska fikat vara gyllene
 
-* På den årliga dJulmiddagen ska den nyvalda ordförande hålla ett tal som rimmar för att sätta tonen för det kommande året
+* På den årliga dJulmiddagen ska den nyvalda ordföranden hålla ett tal som rimmar för att sätta tonen för det kommande året
 
-* Om Konglig Datasektionen ej delar sektionslokal med en annan sektion så ska deras lokal heta ESCapen och dess adress ska bytas till Osquars Backe 27
+* Om Konglig Datasektionen ej delar sektionslokal med en annan sektion så ska sektionens lokal heta ESCapen och dess adress ska bytas till Osquars Backe 27
 
 * Konglig Datasektionens pubar och efterkör avslutas med Closing Time
 
@@ -47,6 +51,14 @@ Sektionens traditioner, vanor, och livsregler lyder:
 * Partitioner är klubbar
 
 * DM-låten ska spelas i samband med DM:s högtidliga öppnande
+
+* I PM detaljstyr man
+
+* "Vet du vad? Vi ses på DM"
+
+* Vi snackar aldrig om Klimatpolicyn igen
+
+* På evenemang arrangerade av Konglig Datasektionen får man bära hur mycket medaljer man själv vill
 
 ## §1.2 D-rektiv
 
