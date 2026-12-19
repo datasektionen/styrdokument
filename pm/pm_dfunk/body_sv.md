@@ -2,7 +2,7 @@
 
 # Syfte
 
-Detta dokument beskriver vad som allmänt gäller för sektionens förtroendevalda funktionärer. Varje funktionärspost regleras individuellt i Verksamhetsregistret.
+Detta dokument beskriver vad som allmänt gäller för sektionens förtroendevalda funktionärer. Funktionärsposter regleras i [reglementet](https://styrdokument.datasektionen.se/reglemente) och [Verksamhetsregistret](https://styrdokument.datasektionen.se/verksamhetsreg).
 
 # §1 Skyldigheter
 
