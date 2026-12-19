@@ -975,7 +975,7 @@ Vårbalsgeneral ansvarar för att rekrytera samt leda Vårbalens projektgrupp.
 
 * Att anordna en finsittning med tillhörande efterkör under våren.
 
-* Att bjuda in externa representanter från exempelvis andra sektioner inom THS till Vårbalen.
+* Att bjuda in externa representanter till Vårbalen.
 
 * Att bjuda in Ordförande Emeriti till Vårbalen.
 
