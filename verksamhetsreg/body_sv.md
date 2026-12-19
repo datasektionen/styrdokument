@@ -146,11 +146,7 @@ Väljs i period 2. Har kalenderår som mandatperiod.
 
 Ansvarar för sektionens grafiska utveckling och arbete.
 
-#### §1.2.1.2 Organisation
-
-Tillhör Informationsorganet.
-
-#### §1.2.1.3 Verksamhet
+#### §1.2.1.2 Verksamhet
 
 Datas Art Director ska:
 
@@ -162,7 +158,7 @@ Datas Art Director ska:
 
 * administrera över sektionens video- och fotoutrustning.
 
-#### §1.2.1.4 Mandatperiod
+#### §1.2.1.3 Mandatperiod
 
 Väljs i period 4. Har läsår som mandatperiod.
 
@@ -201,8 +197,6 @@ Fanbärare och Vice fanbärare väljs i period 2 och har kalenderår som mandatp
 #### §1.2.3.2 Organisation
 
 I det fall att posten är vakantsatt är Ledamot för studiemiljö och likabehandling ställföreträdande Jämlikhets-, mångfalds- och likabehandlingsansvarig.
-
-Tillhör Påverkansorganet.
 
 #### §1.2.3.3 Verksamhet
 
@@ -258,11 +252,7 @@ Alla mandat tilldelade sektionen väljs i period 4 och har läsår som mandatper
 
 Ljud- och ljusansvarig har till uppgift att underhålla sektionens ljud- och ljusutrustning.
 
-#### §1.2.5.2 Organisation
-
-Tillhör Förvaltningsorganet.
-
-#### §1.2.5.3 Verksamhet
+#### §1.2.5.2 Verksamhet
 
 Ljud- och ljusansvarig ska
 
@@ -270,7 +260,7 @@ Ljud- och ljusansvarig ska
 
 * administrera bokningar av sektionens ljud- och ljusutrustning.
 
-#### §1.2.5.4 Mandatperiod
+#### §1.2.5.3 Mandatperiod
 
 Väljs i period 2. Har kalenderår som mandatperiod.
 
@@ -280,11 +270,7 @@ Väljs i period 2. Har kalenderår som mandatperiod.
 
 Mulle/Mullerina Schmeck har till uppgift att underhålla sektionens fordon samt administrera över bokningar av dessa.
 
-#### §1.2.6.2 Organisation
-
-Tillhör Förvaltningsorganet.
-
-#### §1.2.6.3 Verksamhet
+#### §1.2.6.2 Verksamhet
 
 Mulle/Mullerina Schmeck ska
 
@@ -296,7 +282,7 @@ Mulle/Mullerina Schmeck ska
 
 * arbeta för att en körjournal används.
 
-#### §1.2.6.4 Mandatperiod
+#### §1.2.6.3 Mandatperiod
 
 Väljs i Period 2. Har kalenderår som mandatperiod.
 
@@ -309,8 +295,6 @@ Programansvarig student ansvarar för sektionens utbildningspåverkan på progra
 #### §1.2.7.2 Organisation
 
 I det fall att posten är vakantsatt är Ledamot för utbildningsfrågor ställföreträdande Programansvarig student.
-
-Tillhör Påverkansorganet.
 
 #### §1.2.7.3 Verksamhet
 
@@ -341,8 +325,6 @@ Ska pro- och reaktivt verka för att sektionsmedlemmarnas studiemiljö är så b
 #### §1.2.8.2 Organisation
 
 I det fall att posten är vakantsatt är Ledamot för studiemiljö och likabehandling ställföreträdande Studiemiljöansvarig.
-
-Tillhör Påverkansorganet.
 
 #### §1.2.8.3 Verksamhet
 
@@ -380,8 +362,6 @@ Ada leds av Adas ordförande.
 
 Övriga medlemmar utses av Adas ordförande.
 
-Tillhör Eventorganet.
-
 ### §2.1.3 Verksamhet
 
 Ada ska:
@@ -403,8 +383,6 @@ Data Et Medias OrquesterNämnd, DEMON, har som syfte att främja musikintresset 
 DEMON leds av Ärkedemon tillsammans med motsvarande funktionär på Sektionen för Medieteknik.
 
 Övriga medlemmar utses av Ärkedemon och motsvarande funktionär på Sektionen för Medieteknik.
-
-Tillhör Studiesociala organet.
 
 ### §2.2.3 Verksamhet
 
@@ -428,8 +406,6 @@ DESC leds av DESCtop.
 
 Övriga medlemmar utses av DESCtop.
 
-Tillhör Studiesociala organet.
-
 ### §2.3.3 Verksamhet
 
 DESC ska:
@@ -449,8 +425,6 @@ D-festeriet arbetar för att stärka gemenskapen som samtliga sektionsmedlemmar 
 D-festeriet leds av D-fest.
 
 Övriga medlemmar utses av D-fest.
-
-Tillhör Eventorganet.
 
 ### §2.4.3 Verksamhet
 
@@ -475,8 +449,6 @@ Dive har som syfte att på lång sikt främja mångfald och jämlikhet på sekti
 Dive leds av Dives ordförande.
 
 Övriga medlemmar utses av Dives ordförande.
-
-Tillhör Påverkansorganet.
 
 ### §2.5.3 Verksamhet
 
@@ -506,8 +478,6 @@ dJulkalendern leds av Tomtemor/-far.
 
 Övriga medlemmar utses av Tomtemor/-far.
 
-Tillhör Informationsorganet.
-
 ### §2.6.3 Verksamhet
 
 dJulkalendern ska:
@@ -527,8 +497,6 @@ Grodas syfte att bistå sektionen och dess medlemmar med arbetet kring ekologisk
 Groda leds av Grodförande.
 
 Övriga medlemmar utses av Grodförande.
-
-Tillhör Påverkansorganet.
 
 ### §2.7.3 Verksamhet
 
@@ -553,8 +521,6 @@ Historiegruppen, GUDAR, har till uppgift att se till att sektionens ärorika his
 GUDAR leds av Sektionshistoriker.
 
 Övriga medlemmar utses av Sektionshistoriker.
-
-Tillhör Informationsorganet.
 
 ### §2.8.3 Verksamhet
 
@@ -584,8 +550,6 @@ Idrottsnämnden leds av Sektionsidrottsledaren.
 
 Övriga medlemmar väljs av Sektionsidrottsledare.
 
-Tillhör Studiesociala organet.
-
 ### §2.9.3 Verksamhet
 
 Idrottsnämnden ska:
@@ -605,8 +569,6 @@ Internationella nämnden är en delad nämnd mellan Datasektionen och Sektionen 
 Internationella nämnden leds tillsammans av Internationell studentkoordinator och motsvarande på Sektionen för Medieteknik.
 
 Övriga medlemmar utses av Internationell studentkoordinator och motsvarande funktionär på Sektionen för Medieteknik i samråd.
-
-Tillhör Eventorganet.
 
 ### §2.10.3 Verksamhet
 
@@ -640,8 +602,6 @@ Jämlikhetsnämnden leds av Jämlikhetsnämndens ordförande. Ledamot för studi
 
 Övriga medlemmar utses av Jämlikhetsnämndens ordförande.
 
-Tillhör Påverkansorganet.
-
 ### §2.11.3 Verksamhet
 
 Jämlikhetsnämnden ska:
@@ -670,8 +630,6 @@ DKM leds av Klubbmästare.
 
 Övriga medlemmar utses av Klubbmästare.
 
-Tillhör Eventorganet.
-
 ### §2.12.3 Verksamhet
 
 Datas klubbmästeri (DKM) ska:
@@ -695,8 +653,6 @@ Kommunikationsgruppen ska ansvara för sektionens kommunikation utåt och inåt.
 Kommunikationsgruppen leds av Kommunikatör. 
 
 Övriga medlemmar utses av Kommunikatör.
-
-Tillhör Informationsorganet.
 
 ### §2.13.3 Verksamhet
 
@@ -726,8 +682,6 @@ Näringslivsgruppen leds av Näringslivsansvarig.
 
 Medlemmar utses av Näringslivsansvarig.
 
-Tillhör Näringslivsorganet.
-
 ### §2.15.3 Verksamhet
 
 Näringslivsgruppen ska:
@@ -753,8 +707,6 @@ Prylmångleriets ändamål är att förse sektionens medlemmar med balla prylar,
 Prylmångleriet leds av Prylmånglaren.
 
 Övriga medlemmar utses av Prylmånglaren.
-
-Tillhör Studiesociala organet.
 
 ### §2.16.3 Verksamhet
 
@@ -786,8 +738,6 @@ Qulturnämnden leds av Qulturattaché tillsammans med motsvarande ansvarig funkt
 
 Övriga medlemmar utses av Qulturattaché och motsvarande ansvarig funktionär från Sektionen för Medieteknik.
 
-Tillhör Studiesociala organet.
-
 ### §2.17.3 Verksmahet
 
 Qulturnämnden ska:
@@ -809,8 +759,6 @@ Redaqtionen ansvarar för att ge ut sektionstidningen dbuggen.
 Redaqtionen leds av Chefredaqtören, internt benämnd Chefred. 
 
 Övriga medlemmar utses av Chefredaqtören.
-
-Tillhör Informationsorganet.
 
 ### §2.18.3 Verksamhet
 
@@ -835,8 +783,6 @@ Sektionslokalsgruppen leds av Konglig Lokalchef tillsammans med motsvarande ansv
 Övriga medlemmar utses av nämndansvariga efter ansökningar samt efter att de ansökande en gång har lagat middag åt nämndens medlemmar, sig själva inkluderade. Ljud- och ljusansvarig tilldeles medlemskap i sektionslokalgruppen och arbetar med sektionslokalgruppen för att säkerställa koordinering mellan tekniken och resten av lokalen.
 
 I det fall att Konglig Lokalchef är vakantsatt är styrelsens Ledamot för studiemiljö och likabehandling ställföreträdande nämndordförande.
-
-Tillhör Förvaltningsorganet.
 
 ### §2.19.3 Verksamhet
 
@@ -881,8 +827,6 @@ Studienämnden leds av Studienämndens ordförande.
 * övriga intresserade THS-medlemmar.
 
 I det fall att posten Studienämndens ordförande är vakantsatt är styrelsens Ledamot för utbildningsfrågor ställföreträdande nämndordförande.
-
-Tillhör Påverkansorganet.
 
 #### §2.20.2.1 Årskursrepresentant
 
@@ -932,8 +876,6 @@ Ordförande för STUDS är STUDS-ansvarig.
 
 Övriga medlemmar utses av STUDS-ansvarig.
 
-Tillhör Näringslivsorganet.
-
 ### §2.21.3 Verksamhet
 
 STUDS ska:
@@ -955,8 +897,6 @@ Systemgruppen ska ansvara för sektionens datasystem och drift av dessa.
 Systemgruppen leds av Systemansvarig och kallas Crash & Bränn.
 
 Övriga medlemmar utses av Systemansvarig.
-
-Tillhör Informationsorganet.
 
 ### §2.22.3 Verksamhet
 
@@ -1091,8 +1031,6 @@ Presidiet väljer ut resten av mottagningens ledningsgrupp, Titel. Presidiet är
 
 Mottagningens sammansättning beslutas gemensamt av hela Titel.
 
-Tillhör Mottagningsorganet.
-
 ### §3.5.3 Verksamhet
 
 Mottagningen ska:
@@ -1136,8 +1074,6 @@ D-Dagen har till uppgift att informera näringslivet om sektionen och datateknik
 ### §3.6.2 Organisation
 
 D-Dagen leds av D-Dagenansvarig. D-Dagens medlemmar utses av D-Dagenansvarig.
-
-Tillhör Näringslivsorganet.
 
 ### §3.6.3 Verksamhet
 
