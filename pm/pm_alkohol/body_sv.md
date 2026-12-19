@@ -28,11 +28,11 @@ Personal som arbetar på sektionens arrangemang ska alltid vara nykter, oavsett 
 
 # §6 Alkohol under sittningar
 
-Vid sittningar som nyttjar sektionens alkoholtillstånd ansvarar serveringsansvarig för att notera och rapportera serverad sittningsdricka enligt de rutiner som anvisas av Kassör.
+Vid sittningar som nyttjar sektionens serveringstillstånd ansvarar serveringsansvarig för att notera och rapportera serverad sittningsdricka enligt de rutiner som anvisas av Kassör.
 
 # §7 Arrangemang utanför det permanenta serveringstillståndet
 
-Vid arrangemang utanför sektionens permanenta serveringstillstånd ska nödvändiga tillstånd skaffas. Om tillfälligt alkoholtillstånd ej erhållits ska alkoholservering likväl endast ske i enlighet med alkohollagen. Detta innebär exempelvis att alkoholförsäljning på Osqvik endast får ske om tillstånd erhållits. All alkohol som serveras utanför sektionens alkoholtillstånd måste köpas från Systembolaget och får inte tas från sektionens alkohollager.
+Vid arrangemang utanför sektionens permanenta serveringstillstånd ska nödvändiga tillstånd skaffas. Om tillfälligt serveringstillstånd ej erhållits ska alkoholservering likväl endast ske i enlighet med alkohollagen. Detta innebär exempelvis att alkoholförsäljning på Osqvik endast får ske om tillstånd erhållits. All alkohol som serveras utanför sektionens serveringstillstånd måste köpas från Systembolaget och får inte tas från sektionens alkohollager.
 
 # §8 Alkohol bakom bardisk
 
