@@ -8,7 +8,7 @@ Detta dokument beskriver vad som allmänt gäller för sektionens förtroendeval
 
 ## §1.1 Mail
 
-Varje funktionär får en personlig datasektionenmailadress som är kopplat till dennes mandat. Det är en funktionärs ansvar att bevaka sin funktionärsmail och hantera det som kommer in åtminstone var tredje dag.
+Varje funktionär får en mailadress som är kopplat till dennes mandat. Det är en funktionärs ansvar att bevaka sin funktionärsmail och hantera det som kommer in åtminstone var tredje dag.
 
 ## §1.2 Överlämning
 
