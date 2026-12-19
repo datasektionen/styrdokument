@@ -408,7 +408,7 @@ Nya projekt startas genom SM-beslut. I förslag till beslut ska projektnamn, syf
 
 ## §6.2 Återkommande projekt
 
-Återkommande projekt är projekt som öppnas årligen under bestämt datum.
+Återkommande projekt är projekt som öppnas enligt en fastställd periodicitet.
 
 Projektledare för återkommande projekt väljs på samma sätt som övriga projektledare nästkommande SM eller VM efter projektets öppnande.
 
