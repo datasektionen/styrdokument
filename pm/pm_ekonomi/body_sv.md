@@ -192,9 +192,7 @@ Datasektionen har utöver de fonder som regleras i övriga styrdokument fyra and
 
 ## $7.1 Lokalfonden
 
-Lokalfondens medel är avsedda för att köpa in större inventarier till lokalen och att se till att sektionen har en buffert utifall att vi plötsligt skulle behöva flytta.
-
-Ianspråktagande av lokalfondens medel beslutas av D-rektoratet på DM. Fondens medel får endast användas för att bekosta inventarier och ombyggnationer i sektionslokalen.
+Lokalfonden är avsedd för att köpa in större inventarier eller bekosta ombyggnationer till sektionslokalen.
 
 Lokalfonden bör vara av sådan storlek att sektionen kan bekosta en lokalflytt med fondens medel.
 
