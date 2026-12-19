@@ -46,7 +46,7 @@ Ingen får sälja eller servera alkohol till sig själv.
 
 Högst 1/3 av pengarna spenderade på förtäring per person får vid ett tillfälle med en intern grupp användas för att bekosta alkohol. Det är inte tillåtet att ge personer som dricker alkohol större budget än de som inte gör det för att kunna bekosta mer alkohol.
 
-Alkohol ska bara köpas poster tydligt avsett för detta. Dessa inkluderar Teambuilding och Inköp Dryck men inte Mat, Ingrediens eller liknande. 
+Alkohol ska enbart bekostas genom budgetposter tydligt avsedda för detta. Dessa inkluderar Teambuilding och Inköp Dryck men inte Mat, Ingrediens eller liknande. 
 
 # §11 Serveringstillstånd
 
