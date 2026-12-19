@@ -1180,37 +1180,3 @@ Jubileumsmarskalk ansvarar för att rekrytera samt leda dJubileets projektgrupp.
 Nya dJubileum-projekt öppnas på sektionens födelsedag, den 7 oktober, varje år y där y + 2 ≡ 1983 (mod 5) och bör bedriva verksamhet fram till dess att allt arbete som är kopplat till firandet har slutförts.
 
 Projekttitel för respektive årgång är dJubileet <år>, där <år> är det år då jubileumet som firas sker.
-
-# §4 Organ
-
-Ett organ är en samling av funktionärer, nämnder och projekt som har ett delat ansvar för en snarlik verksamhet inom sektionen.
-
-## §4.1 Organ i sektionen
-
-### §4.1.1 Mottagningsorganet
-
-Ansvarar för mottagningen av nya studenter.
-
-### §4.1.2 Informationsorganet
-
-Ansvarar för sektionens kommunikation inåt och utåt.
-
-### §4.1.3 Studiesociala organet
-
-Ansvarar för all öppen studiesocial verksamhet.
-
-### §4.1.4 Eventorganet
-
-Ansvarar för all studiesocial verksamhet i formen av större evenemang.
-
-### §4.1.5 Näringslivsorganet
-
-Ansvarar för att samordna sektionens näringslivsverksamhet.
-
-### §4.1.6 Förvaltningsorganet
-
-Ansvarar för att förvalta och utveckla sektionens faciliteter.
-
-### §4.1.7 Påverkansorganet
-
-Ansvarar för sektionens påverkansarbete inom studiefrågor gentemot THS och KTH.
