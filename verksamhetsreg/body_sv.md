@@ -963,7 +963,7 @@ Projekttitel för respektive årgång är dÅre <år>, där <år> är det år d�
 
 ### §3.3.1 Ändamål
 
-Vårbalen är ett återkommande projekt med syfte att anordna en finsittning under våren.
+Vårbalen ska anordna en finsittning under våren.
 
 ### §3.3.2 Organisation
 
