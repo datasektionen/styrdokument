@@ -838,11 +838,9 @@ De agerar som representanter för sin årskurs och ansvarar för att det finns m
 
 #### §2.20.2.2 Masterrepresentant
 
-Masterrepresentanter väljs av Studienämndens ordförande för varje årsgång av masterprogrammet.
+Masterrepresentanter väljs av Studienämndens ordförande för varje årgång av masterprogrammen kopplade till datateknikprogrammet.
 
-Masterrepresentanterna är masterprogrammets representanter och kontakter för deras specifika årsgång i Studienämnden. Masterrepresentanterna ansvarar för att det finns Kursnämndsrepresentanter för kurserna deras årsgång i masterprogrammet läser och ska samordna och stötta dem i sitt arbete.
-
-Masterrepresentanterna ska dokumentera synpunkter och kritik för uppföljning på Masterlänkmöten och framtida kursomgångar samt bilda sig en uppfattning om hur kursen sett ut tidigare och uppfölja om eventuell tidigare kritik på kursen åtgärdats.
+Masterrepresentanter ska dokumentera synpunkter och kritik för uppföljning på masterlänkmöten och framtida kursomgångar samt bilda sig en uppfattning om huruvida tidigare kritik har åtgärdats.
 
 #### §2.20.2.3 Kursnämndsrepresentant
 
