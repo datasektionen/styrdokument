@@ -432,7 +432,7 @@ D-festeriet ska:
 
 * anordna gasquer och andra evenemang för sektionsmedlemmar
 
-* anordna teambuilding samt Skiftes för funktionärer en gång per termin där D-rektoratet ska bistå med arbetskraft vid behov
+* anordna teambuilding samt Skiftes för funktionärer en gång per termin
 
 * anordna evenemang i samarbete med andra studentföreningar
 
