@@ -38,7 +38,7 @@ Sektionen har sitt säte i Stockholm.
 
 ## §1.5 Kårtillhörighet
 
-Sektionen tillhör Tekniska Högskolans Studentkår, THS.
+Sektionen tillhör Tekniska Högskolans Studentkår, KTHS.
 
 ## §1.6 Verksamhetsår
 
@@ -52,11 +52,11 @@ Gällande stadgar och andra styrdokument ska finnas tillgängliga för samtliga 
 
 ### §1.7.2 Tolkning
 
-Vid tveksamhet eller konflikt tolkas sektionens stadgar och övriga styrdokument i stigande ordning av D-rektoratet, sektionens revisorer, THS kårstyrelse, THS sakrevisorer och THS stadgetolkningsnämnd. Vid konflikt ska tolkningar presenteras på nästkommande SM.
+Vid tveksamhet eller konflikt tolkas sektionens stadgar och övriga styrdokument i stigande ordning av D-rektoratet, sektionens revisorer, KTHS kårstyrelse, KTHS sakrevisorer och KTHS stadgetolkningsnämnd. Vid konflikt ska tolkningar presenteras på nästkommande SM.
 
 ### §1.7.3 Konflikt
 
-Vid konflikt mellan dessa stadgar eller andra av sektionens styrdokument och THS stadgar eller andra styrdokument ska THS föreskrifter äga företräde. Om sådan konflikt uppmärksammas åligger det D-rektoratet att snarast inkomma till SM med proposition om nödvändiga ändringar.
+Vid konflikt mellan dessa stadgar eller andra av sektionens styrdokument och KTHS stadgar eller andra styrdokument ska KTHS föreskrifter äga företräde. Om sådan konflikt uppmärksammas åligger det D-rektoratet att snarast inkomma till SM med proposition om nödvändiga ändringar.
 
 ### §1.7.4 Stadgeändring
 
@@ -100,7 +100,7 @@ Sektionsmedlem är
 
 ## §2.1 Ordinarie sektionsmedlem
 
-Ordinarie sektionsmedlem är medlem i THS som enligt THS föreskrifter eller beslut tillhör sektionen.
+Ordinarie sektionsmedlem är medlem i KTHS som enligt KTHS föreskrifter eller beslut tillhör sektionen.
 
 Ordinarie sektionsmedlem har rätt att
 
@@ -122,7 +122,7 @@ Hedersmedlem har rätt att
 
 ## §2.3 Alumnimedlem
 
-Alumnimedlem är medlem som har anknytning till sektionen och antingen under samma period är stödmedlem hos THS eller av annan anledning är alumnimedlem i sektionen.
+Alumnimedlem är medlem som har anknytning till sektionen och antingen under samma period är stödmedlem hos KTHS eller av annan anledning är alumnimedlem i sektionen.
 
 Alumnimedlem har rätt att
 
@@ -142,7 +142,7 @@ Juniormedlem har rätt att
 
 ## §2.5 Gästmedlemskap
 
-Gästmedlemskap kan tilldelas personer som är medlemmar i THS och som vill engagera sig i sektionens verksamhet. Gästmedlemskap tilldelas genom beslut av D-rektoratet, där medlemsskapets period samt omfång i sektionens verksamhet är del av beslutet.
+Gästmedlemskap kan tilldelas personer som är medlemmar i KTHS och som vill engagera sig i sektionens verksamhet. Gästmedlemskap tilldelas genom beslut av D-rektoratet, där medlemsskapets period samt omfång i sektionens verksamhet är del av beslutet.
 
 Gästmedlemmar har rätt att
 
@@ -154,7 +154,7 @@ Gästmedlemmar har rätt att
 
 ## §2.6 Medlemsavgift
 
-Medlemsavgift för ordinarie medlemmar och alumnimedlemmar fastställs av THS centralt. Hedersmedlemmar är befriade från medlemsavgift. Eventuella undantag till medlemsavgift föreskrivs i reglementet.
+Medlemsavgift för ordinarie medlemmar och alumnimedlemmar fastställs av KTHS centralt. Hedersmedlemmar är befriade från medlemsavgift. Eventuella undantag till medlemsavgift föreskrivs i reglementet.
 
 # §3 Sektionsmötet
 
@@ -162,7 +162,7 @@ Sektionsmötet, SM, är sektionens högsta beslutande organ.
 
 ## §3.1 Sammansättning
 
-Medlemmars rättigheter på sektionsmötet definieras under §[2] Medlemskap. Ledamöter i THS styrelse, THS revisorer, medlemmar i THS kårledning och medlemmar i Sektionen för Medieteknik har närvaro- och yttranderätt. Dessutom kan SM adjungera utomstående med närvarorätt och eventuellt även yttranderätt.
+Medlemmars rättigheter på sektionsmötet definieras under §[2] Medlemskap. Ledamöter i KTHS styrelse, KTHS revisorer, medlemmar i KTHS kårledning och medlemmar i Sektionen för Medieteknik har närvaro- och yttranderätt. Dessutom kan SM adjungera utomstående med närvarorätt och eventuellt även yttranderätt.
 
 ## §3.2 Uppgifter
 
@@ -184,13 +184,13 @@ Det åligger SM att
 
 D-rektoratet kallar till ordinarie och extra SM.
 
-Kallelse till ordinarie SM ska anslås enligt sektionens informationsspridningspolicy samt tillsändas THS styrelse, THS sakrevisorer och skolans kansli senast 35 dagar före mötet för att mötet ska anses vara behörigt utlyst.
+Kallelse till ordinarie SM ska anslås enligt sektionens informationsspridningspolicy samt tillsändas KTHS styrelse, KTHS sakrevisorer och skolans kansli senast 35 dagar före mötet för att mötet ska anses vara behörigt utlyst.
 
-Kallelse till extra SM ska anslås enligt sektionens informationsspridningspolicy samt tillsändas THS styrelse och THS sakrevisorer senast 11 dagar före mötet för att mötet ska anses vara behörigt utlyst.
+Kallelse till extra SM ska anslås enligt sektionens informationsspridningspolicy samt tillsändas KTHS styrelse och KTHS sakrevisorer senast 11 dagar före mötet för att mötet ska anses vara behörigt utlyst.
 
 Föredragningslista och övriga handlingar ska anslås jämte kallelse senast 7 dagar före mötet. Föredragningslistan och övriga handlingar kan kompletteras för att lägga till sent inkomna ärenden eller ändra ordningen av föredragningslistan. Kompletterande handlingar ska anslås jämte kallelsen senast 3 dagar före mötet.
 
-Om minst 30 sektionsmedlemmar, sektionsrevisor enligt §[7.1] eller THS styrelse så begär hos D-rektoratet, ska extra SM hållas inom 28 dagar.
+Om minst 30 sektionsmedlemmar, sektionsrevisor enligt §[7.1] eller KTHS styrelse så begär hos D-rektoratet, ska extra SM hållas inom 28 dagar.
 
 Kallelse ska innehålla tid och lokal för mötet samt även information om en reservtid där mötet återupptas om ajournering beslutas enligt §[3.12]. Reservtiden ska vara senast 7 dagar efter den ordinarie tiden för mötet. Om sektionsmötet ajourneras till reservtiden så ska en lokal för mötets reservtid utses. Ifall lokalen för mötet av någon anledning skulle vara otillgänglig vid tiden för mötet kan en ny lokal utses. Information om ändrad lokal och/eller lokal för reservtid ska anslås enligt sektionens informationsspridningspolicy, samt tillsändas samma instanser som kallelsen senast vid mötets starttid respektive återupptagande.
 
@@ -211,7 +211,7 @@ Varje röstberättigad deltagare på SM kan reservera sig mot fattat beslut. Res
 ## §3.7 Protokoll
 
 Vid SM ska diskussionsprotokoll föras av mötessekreterare och justeras av mötesordföranden jämte två av mötet utsedda justerare. Protokoll ska i justerat skick anslås enligt sektionens informationsspridningspolicy inom 14 dagar, samt på begäran
-tillsändas THS styrelse.
+tillsändas KTHS styrelse.
 
 ## §3.8 Interpellation, motion och proposition
 
@@ -248,7 +248,7 @@ Valmötet, VM, är en form av möte som existerar specifikt för val av funktion
 
 Vid VM har samtliga ordinarie sektionsmedlemmar närvarorätt, yttranderätt, yrkanderätt och rösträtt.
 
-Hedersmedlemmar, alumnimedlemmar, ledamöter i THS styrelse, THS revisorer, medlemmar i THS kårledning och medlemmar i Sektionen för Medieteknik har närvaro- och yttranderätt. Dessutom kan VM adjungera utomstående med närvarorätt och eventuellt även yttranderätt.
+Hedersmedlemmar, alumnimedlemmar, ledamöter i KTHS styrelse, KTHS revisorer, medlemmar i KTHS kårledning och medlemmar i Sektionen för Medieteknik har närvaro- och yttranderätt. Dessutom kan VM adjungera utomstående med närvarorätt och eventuellt även yttranderätt.
 
 ## §4.2 Kallelse
 
