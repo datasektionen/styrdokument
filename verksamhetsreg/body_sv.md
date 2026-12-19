@@ -939,7 +939,7 @@ Projekttitel för respektive årgång är METAspexet <år>, där <år> är det �
 
 ### §3.2.1 Ändamål
 
-dÅre är ett återkommande projekt som syftar att främja idrottsengagemanget inom sektionen samt främja gemenskap mellan studenter från olika årgångar genom att organisera en skidsemester.
+dÅre ska främja idrottsengagemanget inom sektionen genom att organisera en skidsemester.
 
 ### §3.2.2 Organisation
 
