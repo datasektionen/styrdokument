@@ -34,7 +34,7 @@ Inköp av alkohol ska alltid bokföras så det är tydligt hur mycket som spende
 
 # $2 Skulder till engagerade
 
-Utlägg för inköp åt sektionen ska senast registreras 30 dagar efter att inköpet gjordes för att skulden ska betalas tillbaka, därefter kan de nekas. Skulder ska betalas tillbaka till engagerade inom 5 veckor (ej under ferie) under förutsättning att utlägget är giltigt.
+Utlägg för inköp åt sektionen ska senast registreras 30 dagar efter att inköpet gjordes för att skulden ska betalas tillbaka, därefter kan de nekas. Skulder ska betalas tillbaka till engagerade inom 5 veckor (ej under ferie) under förutsättning att utlägget är giltigt och att den engagerade inte står i skuld till sektionen.
 
 Ett utlägg är inte giltigt om det överskrider budgeten, strider mot något av sektionens styrdokument eller inte innehåller ett komplett kvitto.
 
