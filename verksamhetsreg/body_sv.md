@@ -368,7 +368,7 @@ Ada ska:
 
 * verka för att ge tjejer och icke-binära på Datasektionen en möjlighet att nätverka med varandra
 
-* anordna flertalet event av olika slag där möjlighet till nätverkande finns. Minst två gånger per läsår ska event anordnas som endast är ämnade för tjejer och icke-binära. Exempel på sådana är sittningar, middagar eller myskvällar
+* anordna flertalet event av olika slag där möjlighet till nätverkande finns. Exempel på sådana är sittningar, middagar eller myskvällar
 
 * arbeta för att synliggöra behovet av nämnden och liknande satsningar inom sektionen, inom THS och på ingenjörsutbildningar över lag.
 
