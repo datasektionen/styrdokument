@@ -918,8 +918,7 @@ METAspexet skall verka för att ge sektionsmedlemmar av Konglig Datasektionen oc
 
 ### §3.1.2 Organisation
 
-METAspexet leds av projektledare, benämnd Direqteur, för Konglig Datasektionen samt motsvarande nämndordförande för Sektionen för Medieteknik. Dessa projektledare och nämndordförande benämns METAspexets direqteurer. 
-
+METAspexet leds av projektledare, benämnd Direqteur, för Konglig Datasektionen samt motsvarande nämndordförande för Sektionen för Medieteknik.
 METAspexets direqteurer ansvarar för att rekrytera samt leda METAspexets projektgrupp.
 
 ### §3.1.3 Verksamhet
