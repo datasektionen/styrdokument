@@ -756,7 +756,7 @@ Redaqtionen ansvarar för att ge ut sektionstidningen dbuggen.
 
 ### §2.18.2 Organisation
 
-Redaqtionen leds av Chefredaqtören, internt benämnd Chefred. 
+Redaqtionen leds av Chefredaqtören. 
 
 Övriga medlemmar utses av Chefredaqtören.
 
