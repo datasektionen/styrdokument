@@ -912,7 +912,7 @@ Systemgruppen ska:
 
 ### §3.1.1 Ändamål
 
-METAspexet är ett återkommande projekt som har delad verksamhet med motsvarande nämnd på Sektionen för Medieteknik.
+METAspexet är har delad verksamhet med motsvarande nämnd på Sektionen för Medieteknik.
 
 METAspexet skall verka för att ge sektionsmedlemmar av Konglig Datasektionen och Sektionen för Medieteknik chans att utveckla flertalet färdigheter relaterad till teaterproduktion samt för att förstärka relationen mellan Konglig Datasektionen och Sektionen för Medieteknik.
 
