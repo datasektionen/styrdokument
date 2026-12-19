@@ -59,7 +59,7 @@ D-rektoratet är skyldiga att göra för att visa sin uppskattning.
 
 ## §2.1 Skiftes
 
-Två gånger per år, en gång på hösten och en gång på våren, ska D-festeriet å D-rektoratets vägnar anordna en skiftesgasque som alla avgående och nyvalda funktionärer kommer att bli bjudna till. D-rektoratet ska assistera D-festeriet med detta arbete och utföra skiftesgasquen på egen hand om det inte finns en D-festeriet.
+Två gånger per år, en gång på hösten och en gång på våren, ska D-festeriet å D-rektoratets vägnar anordna en skiftesgasque som alla avgående och nyvalda funktionärer kommer att bli bjudna till. D-rektoratet ska utföra skiftesgasquen på egen hand om D-Festeriet inte finns. Sittande funktionärer får biljetter subventionerade.
 
 ## §2.2 Teambuilding
 
