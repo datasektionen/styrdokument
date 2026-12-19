@@ -154,7 +154,7 @@ Sekreteraren arbetar med formalia och styrdokument som huvudsakliga ansvarsområ
 
 #### §3.2.1.5 Vice kassör
 
-Är tillsammans med Kassör ansvarig för sektionens ekonomi. Vice kassör ansvarar för det operativa arbetet med sektionens ekonomi. Detta innebär ansvar för den löpande bokföringen samt ut* och inbetalningar. Dessa ansvarsområden inkluderar även att
+Är tillsammans med Kassör ansvarig för sektionens ekonomi. Vice kassör ansvarar för det operativa arbetet med sektionens ekonomi. Detta innebär ansvar för den löpande bokföringen samt ut- och inbetalningar. Dessa ansvarsområden inkluderar även att
 
 * arbetsleda nämnder och projekt i bokföringsarbetet
 
@@ -194,7 +194,7 @@ Har det övergripande ansvaret för sektionens studentinflytande gentemot EECS o
 
 * verka för att upprätthålla en god kontakt med ansvariga på andra sektioner om hur dessa arbetar med studentinflytande och utbildningspåverkan
 
-* ha en samordnade roll för de som arbetar med studentinflytande gentemot EECS på sektionen
+* ha en samordnande roll för de som arbetar med studentinflytande gentemot EECS på sektionen
 
 * strategiskt arbeta med utvecklingen av sektionens utbildningspåverkan
 
@@ -206,7 +206,7 @@ Har det övergripande ansvaret för alla frågor kopplade till den fysiska och p
 
 * verka för en god studiemiljö
 
-* ha en samordnade roll för de som arbetar med studiemiljöfrågor gentemot EECS på sektionen
+* ha en samordnande roll för de som arbetar med studiemiljöfrågor gentemot EECS på sektionen
 
 * hantera JML-incidenter och leda kontakten med externa resurser
 
@@ -438,7 +438,7 @@ Projektledare för aktivt projekt anses vara funktionär. D-rektoratet äger rä
 
 En partition är en sammanslutning inom sektionen som bedriver verksamhet utifrån ett gemensamt intresseområde. Partitioner kan antingen benämnas som aktiva eller som inaktiva.
 
-Sektionens partitioner defineras i PM för partitioner.
+Sektionens partitioner definieras i PM för partitioner.
 
 ## §7.1 Uppstart
 
@@ -464,7 +464,7 @@ DM tilldelar en partition medel ur sektionens partitionfond upp till 2000 kronor
 
 # §8 Delad verksamhet
 
-Delad verksamhet är ett samlingsord för alla nämnder och projekt som delar verksamhet med en annan organisation. De som är ansvariga för delad verksamhet ska ta ansvar för att respektera och följa de interna regler och praxis som finns i andra parters organisation i den mån som är möjlig. Detta kan exempelvis innebära att inte publicera bilder eller information som anses vara hemliga för den andra organisationer, att respektera traditioner vid tillställningar eller att följa regler vid lån av utrustning från en av parterna.
+Delad verksamhet är ett samlingsord för alla nämnder och projekt som delar verksamhet med en annan organisation. De som är ansvariga för delad verksamhet ska ta ansvar för att respektera och följa de interna regler och praxis som finns i andra parters organisation i den mån som är möjlig. Detta kan exempelvis innebära att inte publicera bilder eller information som anses vara hemliga för den andra organisationen, att respektera traditioner vid tillställningar eller att följa regler vid lån av utrustning från en av parterna.
 
 För all delad verksamhet ska det finnas ett avtal som avgör hur verksamheten ska fungera. Detta dokument ska specificera hur eventuella konflikter i styrdokument ska hanteras, hur rekrytering ska gå till och hur ekonomin ska hanteras.
 

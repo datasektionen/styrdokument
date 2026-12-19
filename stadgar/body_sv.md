@@ -384,7 +384,7 @@ I brådskande fall äger Ordförande rätt att utöva D-rektoratets befogenheter
 
 ## §6.5 Beslutsrätt gällande mindre summor
 
-D-rektoratet äger rätt ta beslut gällande summor under 30 000 SEK vilket belastar budgetposten "Styrelsens dispositionsfond". Vid summor över 10 000 SEK ska revisorerna informeras. Om beslutet inte är brådskande och måste tas innan nästa SM föredras beslut på nästa SM istället.
+D-rektoratet äger att rätt ta beslut gällande summor under 30 000 SEK vilket belastar budgetposten "Styrelsens dispositionsfond". Vid summor över 10 000 SEK ska revisorerna informeras. Om beslutet inte är brådskande och måste tas innan nästa SM föredras beslut på nästa SM istället.
 
 ## §6.6 Ställföreträdande Ordförande
 

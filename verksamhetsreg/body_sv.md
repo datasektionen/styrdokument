@@ -152,11 +152,11 @@ Datas Art Director ska:
 
 * synliggöra sektionens funktionärer i sektionslokalen
 
-* administrera sektionens konstnärliga licenser och kunna låna ut dessa till övriga sektionen vid behov
+* administrera sektionens konstnärliga licenser och kunna låna ut dessa till övriga i sektionen vid behov
 
 * samarbeta med övriga sektionen där det finns behov eller önskemål av design och grafisk utveckling
 
-* administrera över sektionens video- och fotoutrustning.
+* administrera sektionens video- och fotoutrustning.
 
 #### §1.2.1.3 Mandatperiod
 
@@ -398,7 +398,7 @@ DEMON ska:
 
 ### §2.3.1 Ändamål
 
-Datasektionens E-Sports Community, DESC, syfte är att släcka sektionens datorspels- och e-sportstörst.
+Syftet med Datasektionens E-Sports Community, DESC, är att släcka sektionens datorspels- och e-sportstörst.
 
 ### §2.3.2 Organisation
 
@@ -490,7 +490,7 @@ dJulkalendern ska:
 
 ### §2.7.1 Ändamål
 
-Grodas syfte att bistå sektionen och dess medlemmar med arbetet kring ekologisk hållbarhet, samt att öka engagemang och medvetenhet för klimatet bland sektionsmedlemmarna.
+Grodas syfte är att bistå sektionen och dess medlemmar med arbetet kring ekologisk hållbarhet, samt att öka engagemang och medvetenhet för klimatet bland sektionsmedlemmarna.
 
 ### §2.7.2 Organisation
 
@@ -664,7 +664,7 @@ Kommunikationsgruppen ska:
 
 ## §2.14 Medias klubbmästeri
 
-Medias klubbmästeri, MKM, dess medlemmar utses av D-rektoratet.
+Medias klubbmästeri, MKM. Dess medlemmar utses av D-rektoratet.
 
 MKM regleras vidare i Sektionen för Medietekniks styrdokument.
 
@@ -740,7 +740,7 @@ Qulturnämnden leds av Qulturattaché tillsammans med motsvarande ansvarig funkt
 
 Övriga medlemmar utses av Qulturattaché och motsvarande ansvarig funktionär från Sektionen för Medieteknik.
 
-### §2.17.3 Verksmahet
+### §2.17.3 Verksamhet
 
 Qulturnämnden ska:
 
@@ -780,7 +780,7 @@ Sektionslokalsgruppens syfte är att sköta, underhålla och utveckla sektionslo
 
 Sektionslokalsgruppen leds av Konglig Lokalchef tillsammans med motsvarande ansvarig på Sektionen för Medieteknik och kallas för METAdorerna.
 
-Övriga medlemmar utses av nämndansvariga efter ansökningar samt efter att de ansökande en gång har lagat middag åt nämndens medlemmar, sig själva inkluderade. Ljud- och ljusansvarig tilldeles medlemskap i sektionslokalgruppen och arbetar med sektionslokalgruppen för att säkerställa koordinering mellan tekniken och resten av lokalen.
+Övriga medlemmar utses av nämndansvariga efter ansökningar samt efter att de ansökande en gång har lagat middag åt nämndens medlemmar, sig själva inkluderade. Ljud- och ljusansvarig tilldelas medlemskap i sektionslokalsgruppen och arbetar med sektionslokalsgruppen för att säkerställa koordinering mellan tekniken och resten av lokalen.
 
 I det fall att Konglig Lokalchef är vakantsatt är styrelsens Ledamot för studiemiljö och likabehandling ställföreträdande nämndordförande.
 
@@ -951,7 +951,7 @@ blådÅren ansvarar för att rekrytera samt leda dÅres projektgrupp.
 
 * Att organisera en skidsemester för Konglig Datasektionens medlemmar.
 
-* Att uppmuntra medlemmar oberoende av tidigare erfarenhet att delta i alpint idrottsengagemanget.
+* Att uppmuntra medlemmar oberoende av tidigare erfarenhet att delta i alpint idrottsengagemang.
 
 ### §3.2.4 Period
 
@@ -1001,7 +1001,7 @@ Projektledare för Project Pride ansvarar för att rekrytera samt leda projektgr
 
 * Att arbeta för att uppmärksamma och främja Konglig Datasektionens JML-arbete, främst mot HBTQIA+, både internt och externt.
 
-* Att anordna ett bidrag till Stockholm Pride Parade för Konglig Datasektionen, samt arbeta för att anordna fler evenemang relaterat till nämndens ändamål.
+* Att anordna ett bidrag till Stockholm Pride Parade för Konglig Datasektionen, samt arbeta för att anordna fler evenemang relaterat till projektets ändamål.
 
 * Att möjliggöra att så många av Konglig Datasektionens medlemmar som möjligt ska kunna delta under evenemangen.
 
@@ -1009,8 +1009,7 @@ Projektledare för Project Pride ansvarar för att rekrytera samt leda projektgr
 
 ### §3.4.4 Period
 
-Nya Project Pride-projekt öppnas årligen 16 november och bör bedriva verksamhet fram till
-att dess deltagande i Stockholm Pride har skett nästkommande kalenderår.
+Nya Project Pride-projekt öppnas årligen 16 november och bör bedriva verksamhet fram till att dess deltagande i Stockholm Pride har skett nästkommande kalenderår.
 
 Projekttitel för respektive årgång är Project Pride <år>, där <år> är det år Project Prides deltagande i Stockholm Pride Parade planeras hållas.
 
@@ -1052,7 +1051,7 @@ Sektionens ordförande är genom KTH:s och KTHS regler för Mottagningen ytterst
 
 Ordförande äger alltid rätt att fatta de beslut och vidta de åtgärder som denne finner vara nödvändiga för att KTH:s och KTHS regler för Mottagningen ska upprätthållas. I den mån det är möjligt ska dock samråd alltid ske med Presidiet inför ett sådant beslut eller åtgärd.
 
-I det fall att båda posterna Storasyskon och Konglig Öfverdrif är vakantsatta är sektionens Ordförande ställföreträdande nämndordförande för Mottagningen.
+I det fall att båda posterna Storasyskon och Konglig Öfverdrif är vakantsatta är sektionens Ordförande ställföreträdande projektledare för Mottagningen.
 
 Ordförande bör inte inneha något annat uppdrag inom Mottagningen än det som följer av ordförandeskapet.
 
@@ -1084,7 +1083,7 @@ D-Dagen ska:
 
 * se till att sektionen uppfyller avtal framförhandlade av D-Dagen.
 
-### §3.6.4 D-Dagen
+### §3.6.4 Period
 
 Nya D-Dagen-projekt öppnas årligen 1 april och bör bedriva verksamhet fram till att D-Dagen skett nästkommande kalenderår.
 
@@ -1112,4 +1111,4 @@ Jubileumsmarskalk ansvarar för att rekrytera samt leda dJubileets projektgrupp.
 
 Nya dJubileum-projekt öppnas på sektionens födelsedag, den 7 oktober, varje år y där y + 2 ≡ 1983 (mod 5) och bör bedriva verksamhet fram till dess att allt arbete som är kopplat till firandet har slutförts.
 
-Projekttitel för respektive årgång är dJubileet <år>, där <år> är det år då jubileumet som firas sker.
+Projekttitel för respektive årgång är dJubileet <år>, där <år> är det år då jubileet som firas sker.
