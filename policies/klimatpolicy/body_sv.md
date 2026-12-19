@@ -12,17 +12,9 @@ Innan inköp för sektionen görs ska det undersökas om likvärdigt eller ersä
 
 # §2 Engångsartiklar
 
-Flergångsartiklar ska, i största möjliga mån, användas istället för engångsartiklar. Vid inköp av engångsartiklar ska plast undvikas. Sektionslokalsgruppen ansvarar för att det ska finnas ett lager där överblivna engångsartiklar kan förvaras. Dessa ska användas i första hand innan nytt köps in.
+Flergångsartiklar ska, när det är praktiskt och genomförbart, användas istället för engångsartiklar. Vid inköp av engångsartiklar ska plast undvikas. Sektionslokalsgruppen ansvarar för att det ska finnas ett lager där överblivna engångsartiklar kan förvaras. Dessa ska användas i första hand innan nytt köps in.
 
-## §2.1 Flergångsservis
-
-Sektionslokalsgruppen ansvarar för att en komplett flergångsservis finns i sektionslokalen. Servisen ska vara lämplig för pubar och fulsittningar samt ha en kapacitet på minst 60 kuvert.
-
-Vid evenemang med högst 30 deltagare ska flergångsservisen användas istället för engångsartiklar.
-
-Under pubar ska flergångsservisen användas i första hand.
-
-## §2.2 Bärkassar
+## §2.1 Bärkassar
 
 Sektionen betalar ej för inköp av bärkassar om det inte är särskilt motiverat. Sektionslokalsgruppen ansvarar för att flergångskassar som kan användas istället ska finnas tillgängliga i sektionslokalen.
 
@@ -42,7 +34,7 @@ Vid evenemang utanför sektionslokalen ansvarar arrangören för att alla tänkb
 
 ## §4.1 Val av transportmedel
 
-Gång, cykel eller kollektivtrafik ska användas som transportmedel i största möjliga mån.
+Gång, cykel eller kollektivtrafik ska användas som transportmedel när det är praktiskt och genomförbart.
 
 ## §4.2 Drivmedel
 
@@ -77,3 +69,7 @@ Rött kött får endast bekostas vid följande specifika undantag:
 ## §5.2 Aktivt val
 
 Icke-vegetariska alternativ får endast erbjudas om det för deltagaren är ett aktivt val. Vid anmälan till evenemang där sådana alternativ erbjuds ska detta framgå tydligt, och valet ska anges separat, inte via fältet för specialkost.
+
+# §6 Miljöinsatser
+
+Datasektionen ska årligen avsätta 5% av prisbasbeloppet till konkreta miljöinsatser i syfte att främja ekologisk hållbarhet.
