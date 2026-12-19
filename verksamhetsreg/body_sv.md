@@ -124,7 +124,7 @@ Väljs i period 4. Har läsår som mandatperiod.
 
 Nytillträdd Systemansvarig övertar det yttersta ansvaret över Systemgruppens operativa och strategiska arbete när dennas mandatperiod börjar. Tidigare Systemansvarig skall då agera som vice ordförande för Systemgruppen, agera operativt stöd, samt se till att en gedigen kunskapsöverföring sker tills dess mandat går ut.
 
-Väljs i period 4. Har mandatperiod från 1 juli till 30 december nästkommande år.
+Väljs i period 4. Har mandatperiod från 1 juli till 30 december nästkommande år. Detta för att Systemansvarig förtjänar en ledig nyårsafton.
 
 ### §1.1.21 Tomtemor/-far
 
