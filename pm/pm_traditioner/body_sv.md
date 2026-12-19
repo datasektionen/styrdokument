@@ -62,25 +62,75 @@ Sektionens traditioner, vanor, och livsregler lyder:
 
 ## §1.2 D-rektiv
 
-### 2004/2005 - Frej Naimi-Akbar
+### 2025 - Fredrik Blomqvist
 
-"Alla sektionens medlemmar bör under sin sommarledighet passa på att besöka den vackra staden Åbo. Medlemmarna bör samtidigt ta tillfället i akt och promenera längs den fantastiska floden Aura."
+"Gör alltid det som du tror kommer bli bäst, och så länge du kan stå för det så kommer det nog inte bli fel."
 
-### 2006/2007 - D-rektoratet
+### 2024 - Adam Sjöberg
 
-"Det är bättre att vara punsch drunk, än full av skit."
+"Låt inte dina gamla mål låsa dina framtida möjligheter."
 
-### 2007/2008 - Simon Habtemikael
+### 2023 - Douglas Fischer
 
-"Bros before hoes."
+"Låt inte studierna stå i vägen för din utbildning."
 
-### 2009 - Joel Westberg
+### 2022 - David Puustinen
 
-"Don't stop believin', hold on to that feelin'. And do the Safety Dance."
+"Livet kan kännas monotont ibland, våga testa nya saker. Det värsta som kan hända är att du nöjer dig mer med din tidigare tillvaro."
 
-### 2010 - Egil Antonsen
+### 2021 - Johan Hamredal
 
-"Uppåt, framåt, högre, in i dimman!"
+"It's about drive, it's about power, we stay hungry, we devour
+
+Put in the work, put in the hours, and take what's ours"
+
+### 2020 - Niklas Vatn
+
+"Under ett år kan en stöta på många motgångar. Dessa brukar kännas lättare efter en löprunda. Om det inte känns lättare har du förhoppningsvis blivit så snabb att du kan springa ifrån dina problem."
+
+### 2019 - Ävelin Pantigoso
+
+"Det är ingen vidare mening med att uppleva intressanta saker som utmaningar, om man inte får vara två om dem. Det är bra mycket trevligare att vara två!"
+
+### 2018 - Victor Sellstedt
+
+"Gör alltid så mycket du kan. Gå bara inte in i väggen utan var smart, använd en stege och klättra över den."
+
+### 2017 - Alexander Viklund
+
+"Dit händerna pekar, det är riktningen man dabar"
+
+### 2016 - Henrik Johansson
+
+"It's in our hearts to discover
+
+the dreams we share with each other
+
+'Cause we will light a brighter day
+
+we are your tomorrow"
+
+### 2015 - Lovisa Runhem
+
+"There is a truth and it's on our side
+
+Dawn is coming
+
+Open your eyes
+
+Look into the sun as a new days rise"
+
+### 2014 - Jacob Sievers
+
+"Möjligheter dansar med de som redan är på dansgolvet, så dansa!"
+
+### 2013 - Petter Djupfeldt
+
+"Be excellent to eachother."
+
+### 2012 - Andreas Tarandi
+
+"När rytmen måste komma, låt ditt hjärta vara trumma, varje sekund av ditt liv är en del av din sång."
 
 ### 2011 - Andreas Falk
 
@@ -98,68 +148,22 @@ When work piles up, my brain doesn't have any idle cycles. It jumps directly fro
 
 – Daniel Burnham, Chicago architect. (1846-1912)
 
-### 2012 - Andreas Tarandi
+### 2010 - Egil Antonsen
 
-"När rytmen måste komma, låt ditt hjärta vara trumma, varje sekund av ditt liv är en del av din sång."
+"Uppåt, framåt, högre, in i dimman!"
 
-### 2013 - Petter Djupfeldt
+### 2009 - Joel Westberg
 
-"Be excellent to eachother."
+"Don't stop believin', hold on to that feelin'. And do the Safety Dance."
 
-### 2014 - Jacob Sievers
+### 2007/2008 - Simon Habtemikael
 
-"Möjligheter dansar med de som redan är på dansgolvet, så dansa!"
+"Bros before hoes."
 
-### 2015 - Lovisa Runhem
+### 2006/2007 - D-rektoratet
 
-"There is a truth and it's on our side
+"Det är bättre att vara punsch drunk, än full av skit."
 
-Dawn is coming
+### 2004/2005 - Frej Naimi-Akbar
 
-Open your eyes
-
-Look into the sun as a new days rise"
-
-### 2016 - Henrik Johansson
-
-"It's in our hearts to discover
-
-the dreams we share with each other
-
-'Cause we will light a brighter day
-
-we are your tomorrow"
-
-### 2017 - Alexander Viklund
-
-"Dit händerna pekar, det är riktningen man dabar"
-
-### 2018 - Victor Sellstedt
-
-"Gör alltid så mycket du kan. Gå bara inte in i väggen utan var smart, använd en stege och klättra över den."
-
-### 2019 - Ävelin Pantigoso
-
-"Det är ingen vidare mening med att uppleva intressanta saker som utmaningar, om man inte får vara två om dem. Det är bra mycket trevligare att vara två!"
-
-### 2020 - Niklas Vatn
-
-"Under ett år kan en stöta på många motgångar. Dessa brukar kännas lättare efter en löprunda. Om det inte känns lättare har du förhoppningsvis blivit så snabb att du kan springa ifrån dina problem."
-
-### 2021 - Johan Hamredal
-
-"It's about drive, it's about power, we stay hungry, we devour
-
-Put in the work, put in the hours, and take what's ours"
-
-### 2022 - David Puustinen
-
-"Livet kan kännas monotont ibland, våga testa nya saker. Det värsta som kan hända är att du nöjer dig mer med din tidigare tillvaro."
-
-### 2023 - Douglas Fischer
-
-"Låt inte studierna stå i vägen för din utbildning."
-
-### 2024 - Adam Sjöberg
-
-"Låt inte dina gamla mål låsa dina framtida möjligheter."
+"Alla sektionens medlemmar bör under sin sommarledighet passa på att besöka den vackra staden Åbo. Medlemmarna bör samtidigt ta tillfället i akt och promenera längs den fantastiska floden Aura."
