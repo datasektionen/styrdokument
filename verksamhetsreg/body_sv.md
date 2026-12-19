@@ -943,9 +943,9 @@ dÅre ska främja idrottsengagemanget inom sektionen genom att organisera en ski
 
 ### §3.2.2 Organisation
 
-dÅre leds av projektledare.
+dÅre leds av projektledare, benämnd blådÅren.
 
-Projektledare för dÅre ansvarar för att rekrytera samt leda dÅres projektgrupp.
+blådÅren ansvarar för att rekrytera samt leda dÅres projektgrupp.
 
 ### §3.2.3 Verksamhet
 
