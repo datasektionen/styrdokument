@@ -188,7 +188,7 @@ Inköp av arbetskläder bokförs under 5480 Arbetskläder och skyddsmaterial.
 
 # $7 Fonder
 
-Datasektionen har utöver de fonder som regleras i stadgarna två andra fonder, lokalfonden och jubileumsfonden. Hur fonderna får användas regleras nedan, övrigt nyttjande av fondernas medel får beslutas av SM.
+Datasektionen har utöver de fonder som regleras i övriga styrdokument fyra andra fonder: lokalfonden, jubileumsfonden, 50-år jubileumsfonden, och källarfonden. Hur fonderna får användas regleras nedan, övrigt nyttjande av fondernas medel får beslutas av SM.
 
 ## $7.1 Lokalfonden
 
