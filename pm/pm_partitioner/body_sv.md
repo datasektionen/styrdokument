@@ -4,20 +4,6 @@
 
 Detta dokument definierar sektionens aktiva partitioner och beskriver vad som gäller för partitioner som slutar vara aktiva.
 
-# §1 Uppstart
-
-Nya partitioner startas genom DM-beslut. Förslaget för att starta en ny partition ska innehålla partitionens namn, ändamål och en kort verksamhetsbeskrivning. Det ska även finnas ett tydligt intresse på sektionen för partitionens verksamhet.
-
-# §2 Löpande verksamhet
-
-Aktiva partitioner bedrivs utan tidsgräns. Inför varje ordinarie sektionsmöte förväntas varje partitionsledare lämna in en skriftlig rapport till D-rektoratet. Rapporten ska behandla hur partitionen har fört sin verksamhet sedan det senaste ordinarie sektionsmötet. D-rektoratet har som plikt att inför varje sektionsmöte berätta för partiledarna hur de vill få rapporten inlämnad.
-
-Om en partitionsledare inte lämnat in en rapport inför sektionsmötet kan de istället föra rapporten under mötet.
-
-# §3 Stängning
-
-Om en partition saknar partitionsledare, rapporterar utebliven verksamhet eller underlåter att rapportera vid två på varandra följande SM kan D-rektoratet stänga partitionen. Den klassas då som inaktiv och förs in i en offentlig [förteckning över inaktiva partitioner](https://dsekt.se/inaktivapartitioner). En inaktiv partition kan återstartas genom samma process som beskrivs i §[1].
-
 # §4 Aktiva partitioner
 
 ## §4.1 Bakverket
@@ -131,5 +117,3 @@ Tech-i-takas verksamhet består av att
 * arrangera fotbollsträningar
 
 * delta på korpenmatcher både inom och utanför KTH.
-
-[1]: #1-uppstart

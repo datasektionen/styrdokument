@@ -2,9 +2,9 @@
 
 # Syfte
 
-Denna policy är en utökning av [THS Policy för Klimat och Miljö](https://dsekt.se/thsklimatpolicy). Om Datasektionens Klimatpolicy strider mot THS Policy för klimat och miljö gäller THS Policy i första hand.
+Denna policy är en utökning av [KTHS Policy för Klimat och Miljö](https://dsekt.se/thsklimatpolicy). Om Datasektionens Klimatpolicy strider mot KTHS Policy för klimat och miljö gäller KTHS Policy i första hand.
 
-Syftet med sektionens Klimatpolicy är att etablera ett tydligt ramverk för funktionärer och sektionsaktiva för att säkerställa att sektionens verksamhet kan ske på ett hållbart sätt.
+Syftet med sektionens Klimatpolicy är att etablera ett tydligt ramverk för att säkerställa att sektionens verksamhet kan ske på ett hållbart sätt.
 
 # §1 Nykonsumtion
 

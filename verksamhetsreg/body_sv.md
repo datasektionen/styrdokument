@@ -146,23 +146,19 @@ Väljs i period 2. Har kalenderår som mandatperiod.
 
 Ansvarar för sektionens grafiska utveckling och arbete.
 
-#### §1.2.1.2 Organisation
-
-Tillhör Informationsorganet.
-
-#### §1.2.1.3 Verksamhet
+#### §1.2.1.2 Verksamhet
 
 Datas Art Director ska:
 
 * synliggöra sektionens funktionärer i sektionslokalen
 
-* administrera sektionens konstnärliga licenser och kunna låna ut dessa till övriga sektionen vid behov
+* administrera sektionens konstnärliga licenser och kunna låna ut dessa till övriga i sektionen vid behov
 
 * samarbeta med övriga sektionen där det finns behov eller önskemål av design och grafisk utveckling
 
-* administrera över sektionens video- och fotoutrustning.
+* administrera sektionens video- och fotoutrustning.
 
-#### §1.2.1.4 Mandatperiod
+#### §1.2.1.3 Mandatperiod
 
 Väljs i period 4. Har läsår som mandatperiod.
 
@@ -182,7 +178,7 @@ Ordförande är ställföreträdande Vice fanbärare. Vid arrangemang med begrä
 
 Fanbärare ska:
 
-* närvara på så många som möjligt av de tillställningar till vilka de inbjuds av THS eller SSCO, samt i andra sammanhang efter beslut av D-rektoratet
+* närvara på så många som möjligt av de tillställningar till vilka de inbjuds av KTHS eller SSCO, samt i andra sammanhang efter beslut av D-rektoratet
 
 * hålla sektionens fana i gott skick
 
@@ -202,8 +198,6 @@ Fanbärare och Vice fanbärare väljs i period 2 och har kalenderår som mandatp
 
 I det fall att posten är vakantsatt är Ledamot för studiemiljö och likabehandling ställföreträdande Jämlikhets-, mångfalds- och likabehandlingsansvarig.
 
-Tillhör Påverkansorganet.
-
 #### §1.2.3.3 Verksamhet
 
 Jämlikhets-, mångfalds- och likabehandlingsansvarig ska
@@ -212,7 +206,7 @@ Jämlikhets-, mångfalds- och likabehandlingsansvarig ska
 
 * arbeta för att öka jämlikheten och mångfalden på sektionen, i dess verksamhet och bland dess funktionärer
 
-* agera informationskanal mellan sektionsmedlemmarna och THS i frågor gällande psykosocial studiemiljö
+* agera informationskanal mellan sektionsmedlemmarna och KTHS i frågor gällande psykosocial studiemiljö
 
 * närvara på skyddsronder i lokaler där sektionsmedlemmarna ofta vistas
 
@@ -224,7 +218,7 @@ Jämlikhets-, mångfalds- och likabehandlingsansvarig ska
 
 * anordna minst en JML-utbildning per termin för sektionens funktionärer
 
-* ha löpande samarbete med KTH, EECS och THS om JML-arbeten
+* ha löpande samarbete med KTH, EECS och KTHS om JML-arbeten
 
 * synliggöra sitt arbete för resten av sektionen
 
@@ -238,15 +232,15 @@ Väljs i period 4. Har läsår som mandatperiod.
 
 #### §1.2.4.1 Ändamål
 
-Kårfullmäktigeledamöterna och -suppleanterna representerar sektionens medlemmar i THS Kårfullmäktige. Såväl ledamöter som suppleanter är valda på personligt mandat.
+Kårfullmäktigeledamöterna och -suppleanterna representerar sektionens medlemmar i KTHS Kårfullmäktige. Såväl ledamöter som suppleanter är valda på personligt mandat.
 
 #### §1.2.4.2 Organisation
 
-Sektionen ska välja ett antal kårfullmäktigeledamöter samt suppleanter enligt THS styrdokument. Valet ska ske genom rangordning av samtliga kandidater, där de som rangordnas högst i den sammanställda rangordningen blir kårfullmäktigeledamöter, och de som rankas högst efter de tidigare valda blir kårfullmäktigesuppleanter. Om flera kandidater skulle vara lika rangordnade avgörs deras ordning genom slump.
+Sektionen ska välja ett antal kårfullmäktigeledamöter samt suppleanter enligt KTHS styrdokument. Valet ska ske genom rangordning av samtliga kandidater, där de som rangordnas högst i den sammanställda rangordningen blir kårfullmäktigeledamöter, och de som rankas högst efter de tidigare valda blir kårfullmäktigesuppleanter. Om flera kandidater skulle vara lika rangordnade avgörs deras ordning genom slump.
 
 #### §1.2.4.3 Verksamhet
 
-Såväl Kårfullmäktigeledamöter som -suppleanter skall delta på så många sammanträden av THS Kårfullmäktige som möjligt. De är solidariskt ansvariga för att sektionen är fulltalig vid samtliga Kårfullmäktigesammanträden. En ledamot, suppleant eller injusterad har inget ansvar att följa samma linje utan röstar som de personligen finner lämpligast. I egenskap av funktionärer har dessa även ett ansvar att förmedla information från THS Kårfullmäktige till sektionens medlemmar.
+Såväl Kårfullmäktigeledamöter som -suppleanter skall delta på så många sammanträden av KTHS Kårfullmäktige som möjligt. De är solidariskt ansvariga för att sektionen är fulltalig vid samtliga Kårfullmäktigesammanträden. En ledamot, suppleant eller injusterad har inget ansvar att följa samma linje utan röstar som de personligen finner lämpligast. I egenskap av funktionärer har dessa även ett ansvar att förmedla information från KTHS Kårfullmäktige till sektionens medlemmar.
 
 #### §1.2.4.4 Mandatperiod
 
@@ -258,11 +252,7 @@ Alla mandat tilldelade sektionen väljs i period 4 och har läsår som mandatper
 
 Ljud- och ljusansvarig har till uppgift att underhålla sektionens ljud- och ljusutrustning.
 
-#### §1.2.5.2 Organisation
-
-Tillhör Förvaltningsorganet.
-
-#### §1.2.5.3 Verksamhet
+#### §1.2.5.2 Verksamhet
 
 Ljud- och ljusansvarig ska
 
@@ -270,7 +260,7 @@ Ljud- och ljusansvarig ska
 
 * administrera bokningar av sektionens ljud- och ljusutrustning.
 
-#### §1.2.5.4 Mandatperiod
+#### §1.2.5.3 Mandatperiod
 
 Väljs i period 2. Har kalenderår som mandatperiod.
 
@@ -280,11 +270,7 @@ Väljs i period 2. Har kalenderår som mandatperiod.
 
 Mulle/Mullerina Schmeck har till uppgift att underhålla sektionens fordon samt administrera över bokningar av dessa.
 
-#### §1.2.6.2 Organisation
-
-Tillhör Förvaltningsorganet.
-
-#### §1.2.6.3 Verksamhet
+#### §1.2.6.2 Verksamhet
 
 Mulle/Mullerina Schmeck ska
 
@@ -296,7 +282,7 @@ Mulle/Mullerina Schmeck ska
 
 * arbeta för att en körjournal används.
 
-#### §1.2.6.4 Mandatperiod
+#### §1.2.6.3 Mandatperiod
 
 Väljs i Period 2. Har kalenderår som mandatperiod.
 
@@ -309,8 +295,6 @@ Programansvarig student ansvarar för sektionens utbildningspåverkan på progra
 #### §1.2.7.2 Organisation
 
 I det fall att posten är vakantsatt är Ledamot för utbildningsfrågor ställföreträdande Programansvarig student.
-
-Tillhör Påverkansorganet.
 
 #### §1.2.7.3 Verksamhet
 
@@ -342,15 +326,13 @@ Ska pro- och reaktivt verka för att sektionsmedlemmarnas studiemiljö är så b
 
 I det fall att posten är vakantsatt är Ledamot för studiemiljö och likabehandling ställföreträdande Studiemiljöansvarig.
 
-Tillhör Påverkansorganet.
-
 #### §1.2.8.3 Verksamhet
 
 Studiemiljöansvarig ska
 
 * ta emot och behandla anmälningar rörande studiemiljön för sektionsmedlemmar
 
-* agera som informationskanal mellan sektionsmedlemmarna och KTH samt THS i arbetsmiljöfrågor
+* agera som informationskanal mellan sektionsmedlemmarna och KTH samt KTHS i arbetsmiljöfrågor
 
 * närvara på skyddsronder i lokaler där sektionsmedlemmarna ofta vistas
 
@@ -380,17 +362,15 @@ Ada leds av Adas ordförande.
 
 Övriga medlemmar utses av Adas ordförande.
 
-Tillhör Eventorganet.
-
 ### §2.1.3 Verksamhet
 
 Ada ska:
 
 * verka för att ge tjejer och icke-binära på Datasektionen en möjlighet att nätverka med varandra
 
-* anordna flertalet event av olika slag där möjlighet till nätverkande finns. Minst två gånger per läsår ska event anordnas som endast är ämnade för tjejer och icke-binära. Exempel på sådana är sittningar, middagar eller myskvällar
+* anordna flertalet event av olika slag där möjlighet till nätverkande finns. Exempel på sådana är sittningar, middagar eller myskvällar
 
-* arbeta för att synliggöra behovet av nämnden och liknande satsningar inom sektionen, inom THS och på ingenjörsutbildningar över lag.
+* arbeta för att synliggöra behovet av nämnden och liknande satsningar inom sektionen, inom KTHS och på ingenjörsutbildningar över lag.
 
 ## §2.2 Data Et Medias OrquesterNämnd
 
@@ -403,8 +383,6 @@ Data Et Medias OrquesterNämnd, DEMON, har som syfte att främja musikintresset 
 DEMON leds av Ärkedemon tillsammans med motsvarande funktionär på Sektionen för Medieteknik.
 
 Övriga medlemmar utses av Ärkedemon och motsvarande funktionär på Sektionen för Medieteknik.
-
-Tillhör Studiesociala organet.
 
 ### §2.2.3 Verksamhet
 
@@ -420,15 +398,13 @@ DEMON ska:
 
 ### §2.3.1 Ändamål
 
-Datasektionens E-Sports Community, DESC, syfte är att släcka sektionens datorspels- och e-sportstörst.
+Syftet med Datasektionens E-Sports Community, DESC, är att släcka sektionens datorspels- och e-sportstörst.
 
 ### §2.3.2 Organisation
 
 DESC leds av DESCtop.
 
 Övriga medlemmar utses av DESCtop.
-
-Tillhör Studiesociala organet.
 
 ### §2.3.3 Verksamhet
 
@@ -450,15 +426,13 @@ D-festeriet leds av D-fest.
 
 Övriga medlemmar utses av D-fest.
 
-Tillhör Eventorganet.
-
 ### §2.4.3 Verksamhet
 
 D-festeriet ska:
 
 * anordna gasquer och andra evenemang för sektionsmedlemmar
 
-* anordna teambuilding samt Skiftes för funktionärer en gång per termin där D-rektoratet ska bistå med arbetskraft vid behov
+* anordna teambuilding samt Skiftes för funktionärer en gång per termin
 
 * anordna evenemang i samarbete med andra studentföreningar
 
@@ -475,8 +449,6 @@ Dive har som syfte att på lång sikt främja mångfald och jämlikhet på sekti
 Dive leds av Dives ordförande.
 
 Övriga medlemmar utses av Dives ordförande.
-
-Tillhör Påverkansorganet.
 
 ### §2.5.3 Verksamhet
 
@@ -506,8 +478,6 @@ dJulkalendern leds av Tomtemor/-far.
 
 Övriga medlemmar utses av Tomtemor/-far.
 
-Tillhör Informationsorganet.
-
 ### §2.6.3 Verksamhet
 
 dJulkalendern ska:
@@ -520,15 +490,13 @@ dJulkalendern ska:
 
 ### §2.7.1 Ändamål
 
-Grodas syfte att bistå sektionen och dess medlemmar med arbetet kring ekologisk hållbarhet, samt att öka engagemang och medvetenhet för klimatet bland sektionsmedlemmarna.
+Grodas syfte är att bistå sektionen och dess medlemmar med arbetet kring ekologisk hållbarhet, samt att öka engagemang och medvetenhet för klimatet bland sektionsmedlemmarna.
 
 ### §2.7.2 Organisation
 
 Groda leds av Grodförande.
 
 Övriga medlemmar utses av Grodförande.
-
-Tillhör Påverkansorganet.
 
 ### §2.7.3 Verksamhet
 
@@ -553,8 +521,6 @@ Historiegruppen, GUDAR, har till uppgift att se till att sektionens ärorika his
 GUDAR leds av Sektionshistoriker.
 
 Övriga medlemmar utses av Sektionshistoriker.
-
-Tillhör Informationsorganet.
 
 ### §2.8.3 Verksamhet
 
@@ -584,15 +550,13 @@ Idrottsnämnden leds av Sektionsidrottsledaren.
 
 Övriga medlemmar väljs av Sektionsidrottsledare.
 
-Tillhör Studiesociala organet.
-
 ### §2.9.3 Verksamhet
 
 Idrottsnämnden ska:
 
 * anordna olika typer av idrottsaktiviteter för sektionens medlemmar
 
-* sammanställa information för och ansöka om THS friskvårdsbidrag.
+* sammanställa information för och ansöka om KTHS friskvårdsbidrag.
 
 ## §2.10 Internationella nämnden
 
@@ -606,15 +570,13 @@ Internationella nämnden leds tillsammans av Internationell studentkoordinator o
 
 Övriga medlemmar utses av Internationell studentkoordinator och motsvarande funktionär på Sektionen för Medieteknik i samråd.
 
-Tillhör Eventorganet.
-
 ### §2.10.3 Verksamhet
 
 Internationella nämnden ska:
 
 * samordna sektionens internationella verksamhet
 
-* hålla kontakten med huvudansvarig för sociala och internationella relationer på THS och de ansvariga för utbytesstudier på EECS:s kansli och institutionerna
+* hålla kontakten med huvudansvarig för sociala och internationella relationer på KTHS och de ansvariga för utbytesstudier på EECS:s kansli och institutionerna
 
 * hålla sektionsmedlemmarna informerade om den internationella verksamheten på sektionerna
 
@@ -622,7 +584,7 @@ Internationella nämnden ska:
 
 * fungera som kontaktpersoner för utländska studenter på sektionerna
 
-* genomföra minst två event per termin speciellt för internationella studenter, varav ett ska vara ett välkomstevent direkt efter THS internationella mottagning
+* genomföra minst två event per termin speciellt för internationella studenter, varav ett ska vara ett välkomstevent direkt efter KTHS internationella mottagning
 
 * främja informationsspridning på engelska inom sektionen
 
@@ -639,8 +601,6 @@ Jämlikhetsnämnden ska värna om jämlikhet och mångfald på sektionen och arb
 Jämlikhetsnämnden leds av Jämlikhetsnämndens ordförande. Ledamot för studiemiljö och likabehandling, samt Jämlikhets-, mångfalds- och likabehandlingsansvarig ska också ingå i nämnden.
 
 Övriga medlemmar utses av Jämlikhetsnämndens ordförande.
-
-Tillhör Påverkansorganet.
 
 ### §2.11.3 Verksamhet
 
@@ -670,8 +630,6 @@ DKM leds av Klubbmästare.
 
 Övriga medlemmar utses av Klubbmästare.
 
-Tillhör Eventorganet.
-
 ### §2.12.3 Verksamhet
 
 Datas klubbmästeri (DKM) ska:
@@ -696,8 +654,6 @@ Kommunikationsgruppen leds av Kommunikatör.
 
 Övriga medlemmar utses av Kommunikatör.
 
-Tillhör Informationsorganet.
-
 ### §2.13.3 Verksamhet
 
 Kommunikationsgruppen ska:
@@ -708,7 +664,7 @@ Kommunikationsgruppen ska:
 
 ## §2.14 Medias klubbmästeri
 
-Medias klubbmästeri, MKM, dess medlemmar utses av D-rektoratet.
+Medias klubbmästeri, MKM. Dess medlemmar utses av D-rektoratet.
 
 MKM regleras vidare i Sektionen för Medietekniks styrdokument.
 
@@ -726,8 +682,6 @@ Näringslivsgruppen leds av Näringslivsansvarig.
 
 Medlemmar utses av Näringslivsansvarig.
 
-Tillhör Näringslivsorganet.
-
 ### §2.15.3 Verksamhet
 
 Näringslivsgruppen ska:
@@ -739,6 +693,8 @@ Näringslivsgruppen ska:
 * tillsammans med D-rektoratet samordna prissättning för alla näringslivssamarbeten utanför STUDS och D-Dagens verksamhet
 
 * hålla och ständigt förbättra kontakten med näringslivet
+
+* bistå annan sektionsverksamhet med näringslivsstöd
 
 * se till att sektionen uppfyller avtal framförhandlade av Näringslivsgruppen.
 
@@ -753,8 +709,6 @@ Prylmångleriets ändamål är att förse sektionens medlemmar med balla prylar,
 Prylmångleriet leds av Prylmånglaren.
 
 Övriga medlemmar utses av Prylmånglaren.
-
-Tillhör Studiesociala organet.
 
 ### §2.16.3 Verksamhet
 
@@ -786,17 +740,13 @@ Qulturnämnden leds av Qulturattaché tillsammans med motsvarande ansvarig funkt
 
 Övriga medlemmar utses av Qulturattaché och motsvarande ansvarig funktionär från Sektionen för Medieteknik.
 
-Tillhör Studiesociala organet.
-
-### §2.17.3 Verksmahet
+### §2.17.3 Verksamhet
 
 Qulturnämnden ska:
 
 * anordna regelbundna aktiviteter som höjer den qulturella nivån på sektionen, såsom spelkvällar, filmvisningar och andra qulturella aktiviteter
 
-* ansvara för inköp och underhåll av qultur i sektionslokalen och digitalt
-
-* årligen utse och Q-märka en person, ett ting, en företeelse eller något annat som man anser är ett gott exempel på god qultur. Q-märkningen ska lämpligen förevigas i form av ett tygmärke.
+* ansvara för inköp och underhåll av qultur i sektionslokalen och digitalt.
 
 ## §2.18 Redaqtionen
 
@@ -806,11 +756,9 @@ Redaqtionen ansvarar för att ge ut sektionstidningen dbuggen.
 
 ### §2.18.2 Organisation
 
-Redaqtionen leds av Chefredaqtören, internt benämnd Chefred. 
+Redaqtionen leds av Chefredaqtören. 
 
 Övriga medlemmar utses av Chefredaqtören.
-
-Tillhör Informationsorganet.
 
 ### §2.18.3 Verksamhet
 
@@ -832,11 +780,9 @@ Sektionslokalsgruppens syfte är att sköta, underhålla och utveckla sektionslo
 
 Sektionslokalsgruppen leds av Konglig Lokalchef tillsammans med motsvarande ansvarig på Sektionen för Medieteknik och kallas för METAdorerna.
 
-Övriga medlemmar utses av nämndansvariga efter ansökningar samt efter att de ansökande en gång har lagat middag åt nämndens medlemmar, sig själva inkluderade. Ljud- och ljusansvarig tilldeles medlemskap i sektionslokalgruppen och arbetar med sektionslokalgruppen för att säkerställa koordinering mellan tekniken och resten av lokalen.
+Övriga medlemmar utses av nämndansvariga efter ansökningar samt efter att de ansökande en gång har lagat middag åt nämndens medlemmar, sig själva inkluderade. Ljud- och ljusansvarig tilldelas medlemskap i sektionslokalsgruppen och arbetar med sektionslokalsgruppen för att säkerställa koordinering mellan tekniken och resten av lokalen.
 
 I det fall att Konglig Lokalchef är vakantsatt är styrelsens Ledamot för studiemiljö och likabehandling ställföreträdande nämndordförande.
-
-Tillhör Förvaltningsorganet.
 
 ### §2.19.3 Verksamhet
 
@@ -878,35 +824,31 @@ Studienämnden leds av Studienämndens ordförande.
 
 * Kursnämndsrepresentanter för alla aktuella kurser
 
-* övriga intresserade THS-medlemmar.
+* övriga intresserade KTHS-medlemmar.
 
 I det fall att posten Studienämndens ordförande är vakantsatt är styrelsens Ledamot för utbildningsfrågor ställföreträdande nämndordförande.
 
-Tillhör Påverkansorganet.
-
 #### §2.20.2.1 Årskursrepresentant
 
-Årskursrepresentanter väljs av Studienämndens ordförande varje läsår. Årskursrepresentanterna är årskursernas representanter och kontakter i Studienämnden. Årskursrepresentanterna ansvarar för att det finns Kursansvarig student för kurserna årskursen läser och ska samordna och stötta dem i sitt arbete.
+Årskursrepresentanter väljs av Studienämndens ordförande varje läsår. 
 
-Årskursrepresentanterna ska dokumentera synpunkter och kritik för uppföljning på länkmöten och framtida kursomgångar samt bilda sig en uppfattning om hur kursen sett ut tidigare och uppfölja om eventuell tidigare kritik på kursen åtgärdats.
+De agerar som representanter för sin årskurs och ansvarar för att det finns minst en kursnämndsrepresentant i varje kurs som årskursen läser. 
+
+Årskursrepresentanter ska dokumentera synpunkter och kritik för uppföljning på länkmöten och framtida kursomgångar samt bilda sig en uppfattning om huruvida tidigare kritik har åtgärdats.
 
 #### §2.20.2.2 Masterrepresentant
 
-Masterrepresentanter väljs av Studienämndens ordförande för varje årsgång av masterprogrammet.
+Masterrepresentanter väljs av Studienämndens ordförande för varje årgång av masterprogrammen kopplade till datateknikprogrammet.
 
-Masterrepresentanterna är masterprogrammets representanter och kontakter för deras specifika årsgång i Studienämnden. Masterrepresentanterna ansvarar för att det finns Kursnämndsrepresentanter för kurserna deras årsgång i masterprogrammet läser och ska samordna och stötta dem i sitt arbete.
-
-Masterrepresentanterna ska dokumentera synpunkter och kritik för uppföljning på Masterlänkmöten och framtida kursomgångar samt bilda sig en uppfattning om hur kursen sett ut tidigare och uppfölja om eventuell tidigare kritik på kursen åtgärdats.
+Masterrepresentanter ska dokumentera synpunkter och kritik för uppföljning på masterlänkmöten och framtida kursomgångar samt bilda sig en uppfattning om huruvida tidigare kritik har åtgärdats.
 
 #### §2.20.2.3 Kursnämndsrepresentant
 
-På varje kurs som ingår i sektionens utbildning ska det finnas en eller flera kursnämndsrepresentanter. En kursnämndsrepresentant är en student som går kursen och väljs för en kursomgång i samband med kursstart av Kursansvarig. Om inga kursnämndrepresentanter tillsätts är det Årskursrepresentantens alternativt Masterrepresentantens ansvar att se till att kursnämndsrepresentanter blir tillsatta.
-
-Kursnämndsrepresentanten ska fungera som kontakten mellan Årskursrepresentanter, Kursansvarig och studenterna som läser kursen och därigenom framföra synpunkter och lösa problem som kan dyka upp under kursens gång.
+På varje kurs som ingår i sektionens utbildning ska det finnas en eller flera kursnämndsrepresentanter. De tillsätts i samband med kursstart av kursansvarig. Om kursnämndsrepresentanter saknas ansvarar Studienämnden för att sådana tillsätts. Deras uppgift är att framföra synpunkter och lösa problem som kan dyka upp under kursens gång.
 
 ### §2.20.3 Verksamhet
 
-Studienämnden ska hålla möte minst en gång per månad under terminstid. Mötena ska vara öppna för alla THS-medlemmar. Den huvudsakliga verksamheten ska vara att
+Studienämnden ska hålla möte minst en gång per månad under terminstid. Mötena ska vara öppna för alla KTHS-medlemmar. Den huvudsakliga verksamheten ska vara att
 
 * både proaktivt och reaktivt inhämta studenternas åsikter om studiesituationen och med dessa som utgångspunkt arbeta för att förbättra kvaliteten på utbildningen
 
@@ -932,8 +874,6 @@ Ordförande för STUDS är STUDS-ansvarig.
 
 Övriga medlemmar utses av STUDS-ansvarig.
 
-Tillhör Näringslivsorganet.
-
 ### §2.21.3 Verksamhet
 
 STUDS ska:
@@ -956,8 +896,6 @@ Systemgruppen leds av Systemansvarig och kallas Crash & Bränn.
 
 Övriga medlemmar utses av Systemansvarig.
 
-Tillhör Informationsorganet.
-
 ### §2.22.3 Verksamhet
 
 Systemgruppen ska:
@@ -974,14 +912,13 @@ Systemgruppen ska:
 
 ### §3.1.1 Ändamål
 
-METAspexet är ett återkommande projekt som har delad verksamhet med motsvarande nämnd på Sektionen för Medieteknik.
+METAspexet har delad verksamhet med motsvarande nämnd på Sektionen för Medieteknik.
 
 METAspexet skall verka för att ge sektionsmedlemmar av Konglig Datasektionen och Sektionen för Medieteknik chans att utveckla flertalet färdigheter relaterad till teaterproduktion samt för att förstärka relationen mellan Konglig Datasektionen och Sektionen för Medieteknik.
 
 ### §3.1.2 Organisation
 
-METAspexet leds av projektledare, benämnd Direqteur, för Konglig Datasektionen samt motsvarande nämndordförande för Sektionen för Medieteknik. Dessa projektledare och nämndordförande benämns METAspexets direqteurer. 
-
+METAspexet leds av projektledare, benämnd Direqteur, för Konglig Datasektionen samt motsvarande nämndordförande för Sektionen för Medieteknik.
 METAspexets direqteurer ansvarar för att rekrytera samt leda METAspexets projektgrupp.
 
 ### §3.1.3 Verksamhet
@@ -1002,19 +939,19 @@ Projekttitel för respektive årgång är METAspexet <år>, där <år> är det �
 
 ### §3.2.1 Ändamål
 
-dÅre är ett återkommande projekt som syftar att främja idrottsengagemanget inom sektionen samt främja gemenskap mellan studenter från olika årgångar genom att organisera en skidsemester.
+dÅre ska främja idrottsengagemanget inom sektionen genom att organisera en skidsemester.
 
 ### §3.2.2 Organisation
 
-dÅre leds av projektledare.
+dÅre leds av projektledare, benämnd blådÅren.
 
-Projektledare för dÅre ansvarar för att rekrytera samt leda dÅres projektgrupp.
+blådÅren ansvarar för att rekrytera samt leda dÅres projektgrupp.
 
 ### §3.2.3 Verksamhet
 
 * Att organisera en skidsemester för Konglig Datasektionens medlemmar.
 
-* Att uppmuntra medlemmar oberoende av tidigare erfarenhet att delta i alpint idrottsengagemanget.
+* Att uppmuntra medlemmar oberoende av tidigare erfarenhet att delta i alpint idrottsengagemang.
 
 ### §3.2.4 Period
 
@@ -1026,7 +963,7 @@ Projekttitel för respektive årgång är dÅre <år>, där <år> är det år d�
 
 ### §3.3.1 Ändamål
 
-Vårbalen är ett återkommande projekt med syfte att anordna en finsittning under våren.
+Vårbalen ska anordna en finsittning under våren.
 
 ### §3.3.2 Organisation
 
@@ -1038,7 +975,7 @@ Vårbalsgeneral ansvarar för att rekrytera samt leda Vårbalens projektgrupp.
 
 * Att anordna en finsittning med tillhörande efterkör under våren.
 
-* Att bjuda in externa representanter från exempelvis andra sektioner inom THS till Vårbalen.
+* Att bjuda in externa representanter till Vårbalen.
 
 * Att bjuda in Ordförande Emeriti till Vårbalen.
 
@@ -1052,7 +989,7 @@ Projekttitel för respektive årgång är Vårbalen <år>, där <år> är det å
 
 ### §3.4.1 Ändamål
 
-Project Pride är ett återkommande projekt som ämnar organisera deltagande i Stockholm Pride Parade, samt planera event under våren. Project Pride verkar för att uppmärksamma och främja HBTQIA+.
+Project Pride ska organisera deltagande i Stockholm Pride Parade, samt planera event under våren. Project Pride verkar för att uppmärksamma och främja HBTQIA+.
 
 ### §3.4.2 Organisation
 
@@ -1064,7 +1001,7 @@ Projektledare för Project Pride ansvarar för att rekrytera samt leda projektgr
 
 * Att arbeta för att uppmärksamma och främja Konglig Datasektionens JML-arbete, främst mot HBTQIA+, både internt och externt.
 
-* Att anordna ett bidrag till Stockholm Pride Parade för Konglig Datasektionen, samt arbeta för att anordna fler evenemang relaterat till nämndens ändamål.
+* Att anordna ett bidrag till Stockholm Pride Parade för Konglig Datasektionen, samt arbeta för att anordna fler evenemang relaterat till projektets ändamål.
 
 * Att möjliggöra att så många av Konglig Datasektionens medlemmar som möjligt ska kunna delta under evenemangen.
 
@@ -1072,8 +1009,7 @@ Projektledare för Project Pride ansvarar för att rekrytera samt leda projektgr
 
 ### §3.4.4 Period
 
-Nya Project Pride-projekt öppnas årligen 16 november och bör bedriva verksamhet fram till
-att dess deltagande i Stockholm Pride har skett nästkommande kalenderår.
+Nya Project Pride-projekt öppnas årligen 16 november och bör bedriva verksamhet fram till att dess deltagande i Stockholm Pride har skett nästkommande kalenderår.
 
 Projekttitel för respektive årgång är Project Pride <år>, där <år> är det år Project Prides deltagande i Stockholm Pride Parade planeras hållas.
 
@@ -1081,7 +1017,7 @@ Projekttitel för respektive årgång är Project Pride <år>, där <år> är de
 
 ### §3.5.1 Ändamål
 
-Mottagningen har som syfte att ta hand om och roa de nyantagna till sektionens tillhörande program, främst på grundnivå men i tillämplig utsträckning även på avancerad nivå, och få dem att lära känna varandra och äldre sektionsmedlemmar. Vidare syftar Mottagningen till att lära nØllan hur KTH, THS och sektionen fungerar och är uppbyggda utifrån ett studentperspektiv. Mottagningen ska även sträva efter att ge nØllan bästa möjliga introduktion till deras studier, till sektionen och till studentliv i allmänhet.
+Mottagningen har som syfte att ta hand om och roa de nyantagna till sektionens tillhörande program, främst på grundnivå men i tillämplig utsträckning även på avancerad nivå, och få dem att lära känna varandra och äldre sektionsmedlemmar. Vidare syftar Mottagningen till att lära nØllan hur KTH, KTHS och sektionen fungerar och är uppbyggda utifrån ett studentperspektiv. Mottagningen ska även sträva efter att ge nØllan bästa möjliga introduktion till deras studier, till sektionen och till studentliv i allmänhet.
 
 ### §3.5.2 Organisation
 
@@ -1090,8 +1026,6 @@ Mottagningen som helhet leds gemensamt av Konglig Öfverdrif och Storasyskon, h�
 Presidiet väljer ut resten av mottagningens ledningsgrupp, Titel. Presidiet är en del av Titel och ansvariga för att sammankalla och leda Titels arbete. Titel arbetar både strategiskt och operativt. Under mottagningens gång fungerar Titel som gruppchefer för respektive gren.
 
 Mottagningens sammansättning beslutas gemensamt av hela Titel.
-
-Tillhör Mottagningsorganet.
 
 ### §3.5.3 Verksamhet
 
@@ -1113,11 +1047,11 @@ Mottagningen ska:
 
 ### §3.5.4 Ordförandes roll
 
-Sektionens ordförande är genom KTH:s och THS regler för Mottagningen ytterst ansvarig för denna. Presidiet ska därför löpande hålla Ordförande informerad om verksamheten och samråda med denne i frågor av principiell vikt. Ordförande ska å sin sida fungera som stöd åt Presidiet och bistå dem i deras ledningsfunktion.
+Sektionens ordförande är genom KTH:s och KTHS regler för Mottagningen ytterst ansvarig för denna. Presidiet ska därför löpande hålla Ordförande informerad om verksamheten och samråda med denne i frågor av principiell vikt. Ordförande ska å sin sida fungera som stöd åt Presidiet och bistå dem i deras ledningsfunktion.
 
-Ordförande äger alltid rätt att fatta de beslut och vidta de åtgärder som denne finner vara nödvändiga för att KTH:s och THS regler för Mottagningen ska upprätthållas. I den mån det är möjligt ska dock samråd alltid ske med Presidiet inför ett sådant beslut eller åtgärd.
+Ordförande äger alltid rätt att fatta de beslut och vidta de åtgärder som denne finner vara nödvändiga för att KTH:s och KTHS regler för Mottagningen ska upprätthållas. I den mån det är möjligt ska dock samråd alltid ske med Presidiet inför ett sådant beslut eller åtgärd.
 
-I det fall att båda posterna Storasyskon och Konglig Öfverdrif är vakantsatta är sektionens Ordförande ställföreträdande nämndordförande för Mottagningen.
+I det fall att båda posterna Storasyskon och Konglig Öfverdrif är vakantsatta är sektionens Ordförande ställföreträdande projektledare för Mottagningen.
 
 Ordförande bör inte inneha något annat uppdrag inom Mottagningen än det som följer av ordförandeskapet.
 
@@ -1137,8 +1071,6 @@ D-Dagen har till uppgift att informera näringslivet om sektionen och datateknik
 
 D-Dagen leds av D-Dagenansvarig. D-Dagens medlemmar utses av D-Dagenansvarig.
 
-Tillhör Näringslivsorganet.
-
 ### §3.6.3 Verksamhet
 
 D-Dagen ska:
@@ -1151,7 +1083,7 @@ D-Dagen ska:
 
 * se till att sektionen uppfyller avtal framförhandlade av D-Dagen.
 
-### §3.6.4 D-Dagen
+### §3.6.4 Period
 
 Nya D-Dagen-projekt öppnas årligen 1 april och bör bedriva verksamhet fram till att D-Dagen skett nästkommande kalenderår.
 
@@ -1179,38 +1111,4 @@ Jubileumsmarskalk ansvarar för att rekrytera samt leda dJubileets projektgrupp.
 
 Nya dJubileum-projekt öppnas på sektionens födelsedag, den 7 oktober, varje år y där y + 2 ≡ 1983 (mod 5) och bör bedriva verksamhet fram till dess att allt arbete som är kopplat till firandet har slutförts.
 
-Projekttitel för respektive årgång är dJubileet <år>, där <år> är det år då jubileumet som firas sker.
-
-# §4 Organ
-
-Ett organ är en samling av funktionärer, nämnder och projekt som har ett delat ansvar för en snarlik verksamhet inom sektionen.
-
-## §4.1 Organ i sektionen
-
-### §4.1.1 Mottagningsorganet
-
-Ansvarar för mottagningen av nya studenter.
-
-### §4.1.2 Informationsorganet
-
-Ansvarar för sektionens kommunikation inåt och utåt.
-
-### §4.1.3 Studiesociala organet
-
-Ansvarar för all öppen studiesocial verksamhet.
-
-### §4.1.4 Eventorganet
-
-Ansvarar för all studiesocial verksamhet i formen av större evenemang.
-
-### §4.1.5 Näringslivsorganet
-
-Ansvarar för att samordna sektionens näringslivsverksamhet.
-
-### §4.1.6 Förvaltningsorganet
-
-Ansvarar för att förvalta och utveckla sektionens faciliteter.
-
-### §4.1.7 Påverkansorganet
-
-Ansvarar för sektionens påverkansarbete inom studiefrågor gentemot THS och KTH.
+Projekttitel för respektive årgång är dJubileet <år>, där <år> är det år då jubileet som firas sker.

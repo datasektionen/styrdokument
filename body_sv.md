@@ -2,7 +2,7 @@
 
 ## Om Konglig Datasektionen
 
-Konglig Datasektionen är en ideell förening som verkar för våra medlemmars nytta. Vi har stadgar och ett reglemente – samt en massa andra dokument. I första hand följer vi dock som ideell förening Sveriges lag. Efter det även Tekniska Högskolan Studentkårs (THS) stadgar, reglemente och policydokument.
+Konglig Datasektionen är en ideell förening som verkar för våra medlemmars nytta. Vi har stadgar och ett reglemente – samt en massa andra dokument. I första hand följer vi dock som ideell förening Sveriges lag. Efter det även Tekniska Högskolan Studentkårs (KTHS) stadgar, reglemente och policydokument.
 
 ## Sektionens dokument
 

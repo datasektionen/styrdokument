@@ -64,11 +64,7 @@ Endast sektionsmedlem som valts till ett förtroendeuppdrag av SM, VM eller via 
 
 ## §3.1 Skyldigheter
 
-Funktionär ansvarar för sitt verksamhetsområde samt för att funktionärens del av styrdokumenten hålls aktuellt. 
-
-Funktionär är skyldig att löpande hålla D-rektoratet informerad om sitt verksamhetsområde. 
-
-Funktionär skall även på anmodan från D-rektoratet eller SM fullständigt redovisa sin verksamhet för densamme.
+Funktionärer ansvarar för sitt verksamhetsområde samt för att funktionärens del av styrdokumenten hålls aktuella. Funktionärer är skyldiga att löpande hålla D-rektoratet informerad om sitt verksamhetsområde och på anmodan från D-rektoratet eller SM fullständigt redovisa sin verksamhet. Funktionärers övriga skyldigheter och rättigheter regleras i [PM för dFunk](https://styrdokument.datasektionen.se/pm/pm_dfunk).
 
 ## §3.2 Verkställande funktionärer
 
@@ -80,7 +76,7 @@ D-rektoratets ledamöter har ett gemensamt ansvar att
 
 * se till att samtliga utav sektionens funktionärer har en kontaktperson i styrelsen och att de blir informerade om vem deras kontaktperson är
 
-* upplysa en vald funktionär om vilka råd inom THS som berör den
+* upplysa en vald funktionär om vilka råd inom KTHS som berör den
 
 * efter ett DM publicera ett beslutsprotokoll inom 48 timmar från mötets avslutande
 
@@ -89,6 +85,8 @@ D-rektoratets ledamöter har ett gemensamt ansvar att
 * hålla sektionens posthantering fungerande
 
 * upprätthålla och vidareutveckla kontakter med sektioner vid andra universitet utanför Stockholm i syfte att främja kulturellt utbyte och nätverkande.
+
+Samtliga ledamöter väljs i period 2 och har kalenderår som mandatperiod.
 
 #### §3.2.1.1 Ordförande
 
@@ -102,13 +100,11 @@ Arbetsleder D-rektoratet och företräder organisationen utåt. Är firmatecknar
 
 * ha en god överblick av sektionens ekonomi.
 
-Väljs i period 2. Har kalenderår som mandatperiod.
-
 #### §3.2.1.2 Vice ordförande
 
 Fungerar som stöd för resterande styrelseledamöter och arbetar speciellt nära Ordförande. Dessa ansvarsområden inkluderar att
 
-* arbetsleda ledamöterna i deras arbete och kommunikation med funktionärerna eller organen
+* arbetsleda ledamöterna i deras arbete
 
 * delegera och följa upp på beslutsuppföljning inom styrelsen
 
@@ -119,8 +115,6 @@ Fungerar som stöd för resterande styrelseledamöter och arbetar speciellt när
 * säkerställa att det skickas ut välkomstmejl innehållande relevant information till nyvalda funktionärer
 
 * verka för goda överlämningsrutiner i sektionens verksamhet.
-
-Väljs i period 2. Har kalenderår som mandatperiod.
 
 #### §3.2.1.3 Sekreterare
 
@@ -135,8 +129,6 @@ Sekreteraren arbetar med formalia och styrdokument som huvudsakliga ansvarsområ
 * tidigt vara med i arbetet att ta fram utkast till verksamhetsplan och verksamhetsberättelse för sektionen
 
 * efter ett SM, VM eller DM publicera ett beslutsprotokoll inom 48 timmar från mötets avslutande.
-
-Väljs i period 2. Har kalenderår som mandatperiod.
 
 #### §3.2.1.4 Kassör
 
@@ -160,11 +152,9 @@ Väljs i period 2. Har kalenderår som mandatperiod.
 
 * ha ett nära samarbete med Vice kassör.
 
-Väljs i period 2. Har kalenderår som mandatperiod.
-
 #### §3.2.1.5 Vice kassör
 
-Är tillsammans med Kassör ansvarig för sektionens ekonomi. Vice kassör ansvarar för det operativa arbetet med sektionens ekonomi. Detta innebär ansvar för den löpande bokföringen samt ut* och inbetalningar. Dessa ansvarsområden inkluderar även att
+Är tillsammans med Kassör ansvarig för sektionens ekonomi. Vice kassör ansvarar för det operativa arbetet med sektionens ekonomi. Detta innebär ansvar för den löpande bokföringen samt ut- och inbetalningar. Dessa ansvarsområden inkluderar även att
 
 * arbetsleda nämnder och projekt i bokföringsarbetet
 
@@ -175,8 +165,6 @@ Väljs i period 2. Har kalenderår som mandatperiod.
 * ansvara för att attesterade utlägg betalas och bokförs
 
 * ha ett nära samarbete med Kassör.
-
-Väljs i period 2. Har kalenderår som mandatperiod.
 
 #### §3.2.1.6 Ledamot för näringsliv och kommunikation
 
@@ -190,8 +178,6 @@ Arbetar med och för i styrelsen de frågor som rör näringsliv och kommunikati
 
 * bistå i samordnandet av näringslivsfrågor på sektionen.
 
-Väljs i period 2. Har kalenderår som mandatperiod.
-
 #### §3.2.1.7 Ledamot för studiesociala frågor
 
 Har frågor som rör medlemmarnas rekreationella sektionsaktivitet som ansvar. Arbetar med att utveckla medlemmarnas studentliv. Dessa ansvarsområden inkluderar att
@@ -202,21 +188,17 @@ Har frågor som rör medlemmarnas rekreationella sektionsaktivitet som ansvar. A
 
 * verka för en god sammanhållning mellan sektionens engagerade medlemmar.
 
-Väljs i period 2. Har kalenderår som mandatperiod.
-
 #### §3.2.1.8 Ledamot för utbildningsfrågor
 
 Har det övergripande ansvaret för sektionens studentinflytande gentemot EECS och för sektionens utbildningspåverkan. Är styrelsens kontakt för frågor som rör dessa områden. Dessa ansvarsområden inkluderar att
 
 * verka för att upprätthålla en god kontakt med ansvariga på andra sektioner om hur dessa arbetar med studentinflytande och utbildningspåverkan
 
-* ha en samordnade roll för de som arbetar med studentinflytande gentemot EECS på sektionen
+* ha en samordnande roll för de som arbetar med studentinflytande gentemot EECS på sektionen
 
 * strategiskt arbeta med utvecklingen av sektionens utbildningspåverkan
 
 * från styrelsen samordna sektionen i frågor som rör utbildningspåverkan.
-
-Väljs i period 2. Har kalenderår som mandatperiod.
 
 #### §3.2.1.9 Ledamot för studiemiljö och likabehandling
 
@@ -224,19 +206,17 @@ Har det övergripande ansvaret för alla frågor kopplade till den fysiska och p
 
 * verka för en god studiemiljö
 
-* ha en samordnade roll för de som arbetar med studiemiljöfrågor gentemot EECS på sektionen
+* ha en samordnande roll för de som arbetar med studiemiljöfrågor gentemot EECS på sektionen
 
 * hantera JML-incidenter och leda kontakten med externa resurser
 
 * från styrelsen arbeta med frågor som berör jämlikhet, mångfald, likabehandling, miljö och hållbarhet på sektionen.
 
-Väljs i period 2. Har kalenderår som mandatperiod.
-
 ### §3.2.2 Valberedningen
 
 #### §3.2.2.1 Ändamål
 
-Valberedningen har till uppgift att opartiskt administrera och bereda de val som genomförs vid sektionen samt göra bedömningar av kandidaters lämplighet. Valberedningens ordförande ansvarar för att valberedningens uppdrag utförs i enlighet med sektionens och THS stadgar samt reglemente.
+Valberedningen har till uppgift att opartiskt administrera och bereda de val som genomförs vid sektionen samt göra bedömningar av kandidaters lämplighet. Valberedningens ordförande ansvarar för att valberedningens uppdrag utförs i enlighet med sektionens och KTHS stadgar samt reglemente.
 
 #### §3.2.2.2 Organisation
 
@@ -294,7 +274,7 @@ Revisorernas uppgift är att övervaka D-rektoratet och övriga sektionens arbet
 
 #### §3.2.4.2 Organisation
 
-Revisorerna ska vara skiljemän vid tvister inom sektionen där parterna inte behöver använda sig av SM eller THS styrelse, revisorsgrupp eller Kårfullmäktige.
+Revisorerna ska vara skiljemän vid tvister inom sektionen där parterna inte behöver använda sig av SM eller KTHS styrelse, revisorsgrupp eller Kårfullmäktige.
 
 Tvister där sektionens revisorer inte kan vara skiljemän inkluderar, men är inte begränsat till, tvister där revisorerna kan anses jäviga.
 
@@ -428,7 +408,7 @@ Nya projekt startas genom SM-beslut. I förslag till beslut ska projektnamn, syf
 
 ## §6.2 Återkommande projekt
 
-Återkommande projekt är projekt som öppnas årligen under bestämt datum.
+Återkommande projekt är projekt som öppnas enligt en fastställd periodicitet.
 
 Projektledare för återkommande projekt väljs på samma sätt som övriga projektledare nästkommande SM eller VM efter projektets öppnande.
 
@@ -444,7 +424,7 @@ Efter att projektets verksamhet är genomförd ska projektledare snarast möjlig
 
 ## §6.4 Projektledare
 
-För varje projekt ska det finnas en eller flera personer som är projektledare. Endast sektionsmedlem som tillsatts av SM, VM eller via tillförordning kan räknas som projektledare. Projektledare kan formellt ha en annan titel såsom direqteur, marskalk, general eller liknande om denna titel har godkänts av SM eller DM.
+För varje projekt ska det finnas en eller flera personer som är projektledare. Endast sektionsmedlem som tillsatts av SM, VM eller via tillförordning kan räknas som projektledare. Projektledare kan formellt ha en annan titel om denna titel har godkänts av SM eller DM.
 
 ### §6.4.1 Skyldigheter
 
@@ -458,7 +438,21 @@ Projektledare för aktivt projekt anses vara funktionär. D-rektoratet äger rä
 
 En partition är en sammanslutning inom sektionen som bedriver verksamhet utifrån ett gemensamt intresseområde. Partitioner kan antingen benämnas som aktiva eller som inaktiva.
 
-Sektionens partitioner defineras i PM för partitioner.
+Sektionens partitioner definieras i PM för partitioner.
+
+## §7.1 Uppstart
+
+Nya partitioner startas genom DM-beslut. Förslaget för att starta en ny partition ska innehålla partitionens namn, ändamål och en kort verksamhetsbeskrivning. Det ska även finnas ett tydligt intresse på sektionen för partitionens verksamhet.
+
+## §7.2 Löpande verksamhet
+
+Aktiva partitioner bedrivs utan tidsgräns. Inför varje ordinarie sektionsmöte förväntas varje partitionsledare lämna in en skriftlig rapport till D-rektoratet. Rapporten ska behandla hur partitionen har fört sin verksamhet sedan det senaste ordinarie sektionsmötet. D-rektoratet har som plikt att inför varje sektionsmöte berätta för partiledarna hur de vill få rapporten inlämnad.
+
+Om en partitionsledare inte lämnat in en rapport inför sektionsmötet kan de istället föra rapporten under mötet.
+
+## §7.3 Stängning
+
+Om en partition saknar partitionsledare, rapporterar utebliven verksamhet eller underlåter att rapportera vid två på varandra följande SM kan D-rektoratet stänga partitionen. Den klassas då som inaktiv och förs in i en offentlig [förteckning över inaktiva partitioner](https://dsekt.se/inaktivapartitioner). En inaktiv partition kan återstartas genom samma process som beskrivs i §[7.1].
 
 ## §7.1 Partitionsledare
 
@@ -470,7 +464,7 @@ DM tilldelar en partition medel ur sektionens partitionfond upp till 2000 kronor
 
 # §8 Delad verksamhet
 
-Delad verksamhet är ett samlingsord för alla nämnder och projekt som delar verksamhet med en annan organisation. De som är ansvariga för delad verksamhet ska ta ansvar för att respektera och följa de interna regler och praxis som finns i andra parters organisation i den mån som är möjlig. Detta kan exempelvis innebära att inte publicera bilder eller information som anses vara hemliga för den andra organisationer, att respektera traditioner vid tillställningar eller att följa regler vid lån av utrustning från en av parterna.
+Delad verksamhet är ett samlingsord för alla nämnder och projekt som delar verksamhet med en annan organisation. De som är ansvariga för delad verksamhet ska ta ansvar för att respektera och följa de interna regler och praxis som finns i andra parters organisation i den mån som är möjlig. Detta kan exempelvis innebära att inte publicera bilder eller information som anses vara hemliga för den andra organisationen, att respektera traditioner vid tillställningar eller att följa regler vid lån av utrustning från en av parterna.
 
 För all delad verksamhet ska det finnas ett avtal som avgör hur verksamheten ska fungera. Detta dokument ska specificera hur eventuella konflikter i styrdokument ska hanteras, hur rekrytering ska gå till och hur ekonomin ska hanteras.
 
@@ -490,7 +484,7 @@ Mötesordföranden ska på Glögg-SM bära cerise tomteluva. Detta för att för
 
 ### §9.1.3 Revisions-SM
 
-Ett SM ska hållas på våren senast 31 mars och benämnas Revisions-SM. Revisions-SM ska speciellt granska D-rektoratets, nämndernas och funktionärernas berättelser samt frågan om ansvarsfrihet för D-rektoratet och nämnder med bokföringsplikt.
+Ett SM ska hållas på våren senast 31 mars och benämnas Revisions-SM. Revisions-SM ska granska föregående verksamhetsår samt behandla frågan om ansvarsfrihet för D-rektoratet.
 
 ### §9.1.4 Glass-SM
 
@@ -540,55 +534,29 @@ Kassör Emeritus tilldelas de Kassörer som förtjänstfullt arbetat under en he
 
 Ordenstecknet för Kassör Emeritus består av en störtad femuddig stjärna i grönt med ett fält i svart bestrött med ett cerise delta omgivet av en gyllene lagerkrans.
 
-# §11 Förtjänsttecken
+# §11 Förtjänsttecken 
+
+Sektionsmedlemmar kan när som helst inlämna förslag på mottagare av förtjänsttecken, med motivering, till D-rektoratet. 
+
+D-rektoratet utnämner mottagare av förtjänsttecken på DM, vilka presenteras vid Revisions-SM. Utdelning sker på Vårbalen eller motsvarande högtidligt tillfälle samma år.
 
 ## §11.1 Hedersdeltat
 
-Sektionens finaste förtjänsttecken heter Hedersdeltat och utgörs av en nål eller motsvarande med ett litet delta inramat av en eklövskrans.
-
-### §11.1.1 Syfte
+Sektionens finaste förtjänsttecken heter Hedersdeltat och utgörs av en nål eller motsvarande med ett litet delta inramat av en eklövskrans. 
 
 Hedersdeltat utdelas till de sektionsmedlemmar som synnerligen förtjänstfullt verkat ideellt för sektionen.
 
-### §11.1.2 Förslagslämning
-
-Sektionsmedlem kan när som helst inlämna förslag på mottagare av Hedersdeltat, med motivering, till D-rektoratet.
-
-### §11.1.3 Utdelning
-
-D-rektoratet utnämner mottagare av Hedersdeltat, vilka presenteras vid Revisions-SM. Utdelning av förtjänsttecknen sker på Vårbalen eller motsvarande högtidligt tillfälle samma år.
-
 ## §11.2 Stora deltat
 
-Stora deltat utgörs av en nål eller motsvarande med ett litet delta på ett ekblad inramat av ett stort delta.
-
-### §11.2.1 Syfte
+Stora deltat utgörs av en nål eller motsvarande med ett litet delta på ett ekblad inramat av ett stort delta. 
 
 Stora deltat utdelas till de sektionsmedlemmar som ideellt begått en stor bragd för sektionen.
-
-### §11.2.2 Förslagslämning
-
-Sektionsmedlem kan när som helst inlämna förslag på mottagare av Stora deltat, med motivering, till D-rektoratet.
-
-### §11.2.3 Utdelning
-
-D-rektoratet utnämner mottagare av Stora deltat, vilka presenteras vid Revisions-SM. Utdelning av förtjänsttecknen sker på Vårbalen eller motsvarande högtidligt tillfälle samma år.
 
 ## §11.3 Hedersugglan
 
 Hedersugglan utgörs av en nål eller motsvarande med ett cerise delta inramat av en guldig Hornuggla.
 
-### §11.3.1 Syfte
-
-Hedersugglan utdelas varje år till de sektionsmedlemmar som synnerligen förtjänstfullt verkat för datateknikprogrammet på KTHs studiebevakning.
-
-### §11.3.2 Förslagslämning
-
-Sektionsmedlem kan när som helst inlämna förslag på mottagare av Hedersugglan, med motivering, till Studienämndens ordförande.
-
-### §11.3.3 Utdelning
-
-D-rektoratet utnämner mottagare av Hedersugglan utifrån de nominationer och motiveringar som Studienämndens ordförande sammanställt, vilka presenteras vid Revisions-SM. Utdelning av förtjänsttecknen sker på Vårbalen eller motsvarande högtidligt tillfälle samma år.
+Hedersugglan utdelas varje år till de sektionsmedlemmar som synnerligen förtjänstfullt verkat för datateknikprogrammet på KTH:s studiebevakning.
 
 # §12 Övrigt
 
@@ -599,3 +567,5 @@ Det var bättre förr.
 ### §12.1.1 Mer visdomsord
 
 Och ju förr desto bättre.
+
+[7.1]: #7.1-uppstart

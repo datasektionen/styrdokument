@@ -8,11 +8,11 @@ Denna policy syftar till att klargöra de förväntningar och skyldigheter som s
 
 Målet med Uppförandepolicyn är att förebygga oacceptabelt beteende och hantera situationer då dessa beteenden uppstår. Detta sker genom existensen av regler och utdelningar av tillsägelser och varningar, samt genom att Trygghetsrådet granskar rapporterade händelser och för diskussion med de inblandade parterna.
 
-Vid lagbrott rekommenderar Trygghetsrådet målsägande att göra polisanmälan, och kan bidra med stöd under en sådan process. Trygghetsrådet rapporterar allvarliga händelser till THS, men inte till KTH. Trygghetsrådet kan även i dessa frågor rekommendera målsägande att göra det.
+Vid lagbrott rekommenderar Trygghetsrådet målsägande att göra polisanmälan, och kan bidra med stöd under en sådan process. Trygghetsrådet rapporterar allvarliga händelser till KTHS, men inte till KTH. Trygghetsrådet kan även i dessa frågor rekommendera målsägande att göra det.
 
 # §1 Regler
 
-Som sektionsmedlem ska man sträva efter att följa sektionens [Jämlikhetspolicy](../policies/jamlikhetspolicy), KTH:s uppförandekod för studenter och THS JML-policy.
+Som sektionsmedlem ska man sträva efter att följa sektionens [Jämlikhetspolicy](../policies/jamlikhetspolicy), KTH:s uppförandekod för studenter och KTHS JML-policy.
 Exempel på brott mot dessa riktlinjer är:
 
 * överträda personliga gränser som, med god grund, kan sägas markerades eller om personen i fråga på annat sätt var märkbart obekväm
@@ -53,7 +53,7 @@ Policyn berör inte händelser som inträffat innan Uppförandepolicyn röstades
 
 Trygghetsrådet består av studerandeskyddsombud, dvs Studiemiljöansvarig (SMA) och Jämlikhets-, mångfalds- och likabehandlingsansvarig (JMLA), samt Ledamot för studiemiljö och likabehandling (D-SOL) i styrelsen.
 
-Om Trygghetsrådet vänder sig till andra instanser på KTH eller THS för rådgivning om en inkommen anmälan ska alla inblandade hållas anonyma inför dessa.  Det bör observeras att detta gäller Trygghetsrådet som helhet endast efter det att inkommen anmälan till SSO tagits vidare till Trygghetsrådet.
+Om Trygghetsrådet vänder sig till andra instanser på KTH eller KTHS för rådgivning om en inkommen anmälan ska alla inblandade hållas anonyma inför dessa.  Det bör observeras att detta gäller Trygghetsrådet som helhet endast efter det att inkommen anmälan till SSO tagits vidare till Trygghetsrådet.
 
 ## §3.2 Skyldigheter
 
@@ -67,7 +67,7 @@ Trygghetsrådet ska:
 
 * vid situation där en eller flera medlemmar i Trygghetsrådet ej kan agera objektivt skall denne eller dessa entledigas från ärendet och ersättas enligt §[3.7] Vakanta poster i Trygghetsrådet
 
-	* I de fall där det inte är möjligt att tillsätta tillräckligt många objektiva styrelseledamöter ska utredningen istället lämnas över till högre instans inom KTH eller THS.
+	* I de fall där det inte är möjligt att tillsätta tillräckligt många objektiva styrelseledamöter ska utredningen istället lämnas över till högre instans inom KTH eller KTHS.
 
 * dokumentera de incidenter som anmäls till Trygghetsrådet.
 
@@ -99,9 +99,9 @@ För att lättast upprätta en anmälan mot någon i Trygghetsrådet kontaktar m
 
 Om det finns en eller två vakanta poster i Trygghetsrådet ska samma antal styrelseledamoter tillförordnas av styrelsen. Detta beslutas bakom lyckta dörrar.
 
-Om båda skyddsombuden i Trygghetsrådet, dvs JMLA och SMA, är vakanta, eller behöver entledigas från Trygghetsrådet i ett enskilt ärende, ska även Studiemiljöansvarig på THS ingå i Trygghetsrådet.
+Om båda skyddsombuden i Trygghetsrådet, dvs JMLA och SMA, är vakanta, eller behöver entledigas från Trygghetsrådet i ett enskilt ärende, ska även Studiemiljöansvarig på KTHS ingå i Trygghetsrådet.
 
-Om samtliga poster i Trygghetsrådet är vakanta agerar hela styrelsen Trygghetsråd, tillsammans med THS SMA, tills dess att posterna är tillsatta genom val på SM.
+Om samtliga poster i Trygghetsrådet är vakanta agerar hela styrelsen Trygghetsråd, tillsammans med KTHS SMA, tills dess att posterna är tillsatta genom val på SM.
 
 Om en medlem i Trygghetsrådet blir avstängd blir denne automatiskt entledigad från Trygghetsrådet och ska uppmanas att entlediga sig själv från sin funktionärspost. Den vakanta posten i Trygghetsrådet tillförordnas därefter av styrelsen. Detta beslutas bakom lyckta dörrar.
 
@@ -187,7 +187,7 @@ Vid varning eller avstängning kan Trygghetsrådet informera Valberedningens ord
 
 Överklagan görs till styrelsen. Styrelsen ges 14 dagar att svara på en överklagan, annars hävs beslutet. Trygghetsrådet ska då motivera sitt beslut och redogöra för vad det grundas i. Den överklagande får också motivera varför denne anser att beslutet är felaktigt.
 
-Vill man överklaga styrelsens beslut görs detta till THS Studiemiljöansvarig.
+Vill man överklaga styrelsens beslut görs detta till KTHS Studiemiljöansvarig.
 
 [3.6]: #3-6-vid-utredning-av-medlem-i-trygghetsrådet
 [3.7]: #3-7-vakanta-poster-i-trygghetsrådet
