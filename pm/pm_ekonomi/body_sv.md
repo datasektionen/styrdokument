@@ -15,7 +15,7 @@ Följande nämnder är bokföringspliktiga:
 * Sektionslokalsgruppen
 * DKM
 * Näringslivsgruppen
-* Medias Klubbmästeri
+* Medias klubbmästeri
 
 ## $1.2 Bokföringsplikt för projekt
 
@@ -26,6 +26,7 @@ Följande återkommande projekt är bokföringspliktiga:
 * METAspexet
 * Mottagningen
 * D-Dagen
+* dJubileet
 
 ## $1.3 Alkohol
 
@@ -33,7 +34,7 @@ Inköp av alkohol ska alltid bokföras så det är tydligt hur mycket som spende
 
 # $2 Skulder till engagerade
 
-Utlägg för inköp åt sektionen ska senast registreras 30 dagar efter att inköpet gjordes för att skulden ska betalas tillbaka, därefter kan de nekas. Skulder ska betalas tillbaka till engagerade inom 5 veckor (ej under ferie) under förutsättning att utlägget är giltigt.
+Utlägg för inköp åt sektionen ska senast registreras 30 dagar efter att inköpet gjordes för att skulden ska betalas tillbaka, därefter kan de nekas. Skulder ska betalas tillbaka till engagerade inom 5 veckor (ej under ferie) under förutsättning att utlägget är giltigt och att den engagerade inte står i skuld till sektionen.
 
 Ett utlägg är inte giltigt om det överskrider budgeten, strider mot något av sektionens styrdokument eller inte innehåller ett komplett kvitto.
 
@@ -41,15 +42,15 @@ Utlägg som inte attesterats eller saknar nödvändig information och inte utbet
 
 ## $2.1 Kvittostopp
 
-Kassör har rätt att i samband med verksamhetsårets slut utlysa kvittostopp, inför vilket samtliga utlägg skall vara registrerade. Utlägg som inte attesterats eller som saknar nödvändig information kan raderas som tidigast 7 dagar efter utlyst datum för kvittostopp.
+Kassör har rätt att i samband med verksamhetsårets slut utlysa kvittostopp, inför vilket samtliga utlägg ska vara registrerade. Utlägg som inte attesterats eller som saknar nödvändig information kan raderas som tidigast 7 dagar efter utlyst datum för kvittostopp.
 
-Planerad verksamhet skall tas i beaktning vid val av datum för kvittostopp. Det valda datumet får vara som tidigast 14 dagar innan verksamhetsårets slut och skal lysas åtminstone 10 dagar innan.
+Planerad verksamhet ska tas i beaktning vid val av datum för kvittostopp. Det valda datumet får vara som tidigast 14 dagar innan verksamhetsårets slut och ska lysas åtminstone 10 dagar innan.
 
 # $3 Lager
 
 ## $3.1 Förvaltning av dryckeslager
 
-DKM och MKM förvaltar var sitt dryckeslager, utom under mottagningsperioden då Mottagningen tar över DKM:s dryckeslager. Det innebär att det i huvudsak är de som fyller på lagren och bokför påfyllning. Sprit, vin, cider och öl som serveras vid pub-, klubb- och sittningsverksamhet ska lagerföras
+DKM och MKM förvaltar var sitt dryckeslager, utom under mottagningsperioden då Mottagningen tar över DKM:s dryckeslager. Det innebär att det i huvudsak är de som fyller på lagren och bokför påfyllning. Sprit, vin, cider och öl som serveras vid pub-, klubb- och sittningsverksamhet ska lagerföras.
 
 Dryckeslagren ska inventeras minst en gång per period samt innan och efter mottagningsperioden. Bokföringens lagervärden ska korrigeras efter genomförd inventering. Schablonbeloppen nämnda i $[3.2] ska anpassas med hänsyn till att minimera differenserna i lagerföringen.
 
@@ -59,7 +60,7 @@ När en nämnd eller ett projekt har fest och använder sektionens dryckeslager 
 
 ## $3.3 Andra lager
 
-Andra lager av betydande värde (till exempel ovvelager) ska inventeras minst en gång per år. Sådan inventering ska komma Kassör till handa så snart som möjligt efter att den skett.
+Andra lager av betydande värde (till exempel ovvelager) ska inventeras minst en gång per år. Sådan inventering ska komma Kassör tillhanda så snart som möjligt efter att den skett.
 
 # $4 Kvitton
 
@@ -83,7 +84,7 @@ Fakturor utställda av sektionen ska skapas genom av Kassör anvisad metod. Näm
 
 # $6 Budget
 
-Budgeten är ett instrument för att försöka planera och förutspå hur verksamhetsårets ekonomi kommer se ut. Budgeten ska följas i den mån som går, men om verkligheten inte tillåter detta så kan man behöva bortse från budgeten. Om en budgetöverträdelse behöver göras måste Kassör informeras och godkänna denna innan överträdelsen har skett. Inför varje kommande verksamhetsår ska styrelsen i samråd med berörda funktionärer lägga en detaljbudget för sektionen till Budget-SM. Funktionärer som har en detaljbudget kan i samråd med styrelse revidera denna under eller inför ett verksamhetsår. Sådana ändringar ska redovisas på DM.
+Budgeten är ett instrument för att försöka planera och förutspå hur verksamhetsårets ekonomi kommer se ut. Budgeten ska följas i den mån som går, men om verkligheten inte tillåter detta så kan man behöva bortse från budgeten. Om en budgetöverträdelse behöver göras måste Kassör informeras och godkänna denna innan överträdelsen har skett. Inför varje kommande verksamhetsår ska styrelsen i samråd med berörda funktionärer lägga en detaljbudget för sektionen till Budget-SM. Funktionärer som har en detaljbudget kan i samråd med styrelse revidera denna under eller inför ett verksamhetsår. Budgetöverträdelser och detaljbudgetändringar ska redovisas på DM.
 
 ## $6.1 Skyldighet
 
@@ -95,7 +96,7 @@ Styrelsen ska arbeta för att fika till interna grupper, fika till event, teambu
 
 ### $6.2.1 Teambuildingbudget
 
-Teambuldingbudget ska gå till inköp inför eller under interna gruppers teambuildingaktiviteter. Inköpen ska ha en klar koppling till teambuildingen.
+Teambuildingbudget ska gå till inköp inför eller under interna gruppers teambuildingaktiviteter. Inköpen ska ha en klar koppling till teambuildingen.
 
 Teambuildingbudget ska i största möjliga mån fördelas jämnt mellan medlemmarna i nämnden eller projektet.
 
@@ -104,6 +105,10 @@ En teambuilding för en intern grupp ska annonseras i förväg så att hela grup
 Minst 2 personer måste förväntas närvara för att man ska kunna spendera teambuildingbudget.
 
 Det ska dokumenteras vad som gjordes under ett TB-tillfälle, vilka som var där samt hur mycket pengar som spenderades.
+
+#### $6.2.1.1 Mat intern grupp
+
+Mat till en interngrupp får endast köpas som del av teambuilding eller i samband med utbildning.
 
 ### $6.2.2 Fikabudget
 
@@ -135,17 +140,11 @@ För att spendera budgeten för eventfika måste det närvara andra personer än
 
 Personalvård ska vara tydligt kopplat till ett tillfälle och ett arbetspass.
 
-Budgeten för personalvård ska i största möjliga mån fördelas jämnt mellan de som
-deltar under passet och alla som arbetar ska ha möjlighet att ta del av personalvården.
+Budgeten för personalvård ska i största möjliga mån fördelas jämnt mellan de som deltar under passet och alla som arbetar ska ha möjlighet att ta del av personalvården.
 
-Budgeten för personalvård får endast spenderas på de som jobbar under
-arbetstillfället.
+Budgeten för personalvård får endast spenderas på de som jobbar under arbetstillfället.
 
-Med personalvård avses enklare förtäring av mindre värde som ej ersätter måltid. Personalvårdsbudget får ej bekosta alkohol
-
-#### $6.2.2.4 Mat intern grupp
-
-Mat till en interngrupp får endast köpas som del av teambuilding eller i samband med utbildning.
+Med personalvård avses enklare förtäring av mindre värde som ej ersätter måltid. Personalvårdsbudget får ej bekosta alkohol.
 
 ## $6.3 Bokföringskonton för teambuilding, personalvård och fika
 
@@ -187,19 +186,17 @@ Inköp av arbetskläder bokförs under 5480 Arbetskläder och skyddsmaterial.
 
 # $7 Fonder
 
-Datasektionen har utöver de fonder som regleras i stadgarna två andra fonder, lokalfonden och jubileumsfonden. Hur fonderna får användas regleras nedan, övrigt nyttjande av fondernas medel får beslutas av SM.
+Datasektionen har utöver de fonder som regleras i övriga styrdokument fyra andra fonder: lokalfonden, jubileumsfonden, 50-år jubileumsfonden, och källarfonden. Hur fonderna får användas regleras nedan, övrigt nyttjande av fondernas medel får beslutas av SM.
 
 ## $7.1 Lokalfonden
 
-Lokalfondens medel är avsedda för att köpa in större inventarier till lokalen och att se till att sektionen har en buffert utifall att vi plötsligt skulle behöva flytta.
-
-Ianspråktagande av lokalfondens medel beslutas av D-rektoratet på DM. Fondens medel får endast användas för att bekosta inventarier och ombyggnationer i sektionslokalen.
+Lokalfonden är avsedd för att köpa in större inventarier eller bekosta ombyggnationer till sektionslokalen.
 
 Lokalfonden bör vara av sådan storlek att sektionen kan bekosta en lokalflytt med fondens medel.
 
 ## $7.2 Jubileumsfonden
 
-Jubileumsfondens syfte är undvika att ett enskilt års budget belastas onödigt hårt de år då Datasektionen firar ett jubileum. Dessa pengar får tas i anspråk till jubileumsfirande efter Styrelsebeslut. Då fondens pengar inte är ämnade att användas varje år är det lämpligt att pengarna placeras med detta i åtanke.
+Jubileumsfondens syfte är att undvika att ett enskilt års budget belastas onödigt hårt de år då Datasektionen firar ett jubileum. Dessa pengar får tas i anspråk till jubileumsfirande efter Styrelsebeslut. Då fondens pengar inte är ämnade att användas varje år är det lämpligt att pengarna placeras med detta i åtanke.
 
 Avsättningar till Jubileumsfonden bör vara av sådan storlek så att fonden uppnår en summa på 10 prisbasbelopp när ett jubileum infaller.
 

@@ -6,7 +6,7 @@ Syftet med Konglig Datasektionens Jämlikhetspolicy är att klargöra och skapa 
 
 Genom att omfamna dessa riktlinjer kan Datasektionen bli en plats där så många medlemmar som möjligt kan växa och trivas.
 
-Mer information och definitioner av viktiga begrepp finns på https://datasektionen.se/jml. Där finns även information om hur du anmäler om du upplevt ett brott mot denna policy.
+Mer information och definitioner av viktiga begrepp finns på [https://datasektionen.se/jml](https://datasektionen.se/jml). Där finns även information om hur du anmäler om du upplevt ett brott mot denna policy.
 
 # §1 Inkludering och mångfald
 
@@ -32,7 +32,7 @@ Konglig Datasektionen ska vara en transparent organisation som kommunicerar på 
 
 Vi strävar efter att alla lokaler som Konglig Datasektionen använder vid sina tillställningar ska vara tillgängliga fysiskt för alla potentiella deltagare. 
 
-Funktionärer samt styrelse ska sträva efter att ta hänsyn till medlemmarnas arbetsbelastning och vara lyhörda kring potentiellt överarbete, och om sådant uppkommer göra förändringar för att avlasta. Arbetet i sektionen är frivilligt och kan inte förväntas ske på bekostnad av medlemmars hälsa eller studier
+Funktionärer samt styrelse ska sträva efter att ta hänsyn till medlemmarnas arbetsbelastning och vara lyhörda kring potentiellt överarbete, och om sådant uppkommer göra förändringar för att avlasta. Arbetet i sektionen är frivilligt och kan inte förväntas ske på bekostnad av medlemmars hälsa eller studier.
 
 De tillställningar som Konglig Datasektionen anordnar ska arbeta för att alla deltagare ska kunna delta under samma villkor, oavsett förutsättningar för enskild deltagare.
 

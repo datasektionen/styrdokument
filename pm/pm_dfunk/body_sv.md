@@ -2,13 +2,13 @@
 
 # Syfte
 
-Detta dokument beskriver vad som allmänt gäller för sektionens förtroendevalda funktionärer. Varje funktionärspost regleras individuellt i Verksamhetsregistret.
+Detta dokument beskriver vad som allmänt gäller för sektionens förtroendevalda funktionärer. Funktionärsposter regleras i [reglementet](https://styrdokument.datasektionen.se/reglemente) och [Verksamhetsregistret](https://styrdokument.datasektionen.se/verksamhetsreg).
 
 # §1 Skyldigheter
 
 ## §1.1 Mail
 
-Varje funktionär får en personlig datasektionenmailadress som är kopplat till dennes mandat. Det är en funktionärs ansvar att bevaka sin funktionärsmail och hantera det som kommer in åtminstone var tredje dag.
+Varje funktionär får en mailadress som är kopplad till dennes mandat. Det är en funktionärs ansvar att bevaka sin funktionärsmail och hantera det som kommer in åtminstone var tredje dag.
 
 ## §1.2 Överlämning
 
@@ -26,7 +26,7 @@ Samtliga funktionärer, förutom projektledare för icke-återkommande projekt, 
 
 Inför varje ordinarie Sektionsmöte förväntas varje funktionär lämna in en skriftlig rapport till D-rektoratet. Rapporten ska behandla hur funktionären, samt den eventuella nämnden som funktionären är ordförande för har fört sin verksamhet, sedan det senaste ordinarie Sektionsmötet. D-rektoratet har som plikt att inför varje SM berätta för funktionärerna hur de vill få rapporten inlämnad.
 
-Om en funktionär inte lämnat in en rapport inför Sektionsmötet så kan de istället föra rapporten under mötet.
+Om en funktionär inte lämnat in en rapport inför sektionsmötet så kan de istället avge rapporten under mötet.
 
 ## §1.6 Verksamhetsberättelse
 
@@ -34,15 +34,17 @@ Funktionärer som är nämndordförande är skyldiga att i slutet av varje halvt
 
 ## §1.7 Information på officiella informationskanaler
 
-Funktionärer som är nämndordförande eller projektledare för återkommande projekt ansvarar för att aktuell information om deras nämnd eller projekt ska finnas tillgänglig på sektionens hemsida. Övriga funktionärer som inte är projektledare ansvarar för att aktuell information om deras arbete, som är relevant för gemene sektionsmedlem, finns tillgänglig på sektionens hemsida.
+Funktionärer som är nämndordförande eller projektledare för återkommande projekt ansvarar för att aktuell information om deras nämnd eller projekt finns tillgänglig på sektionens hemsida. Övriga funktionärer som inte är projektledare ansvarar för att aktuell information om deras arbete, som är relevant för gemene sektionsmedlem, finns tillgänglig på sektionens hemsida.
 
 ## §1.8 Utbildningar
 
-Varje termin anordnas en funktionärsutbildning och en JML-workshop. Varje funktionär som inte redan gått på en funktionärsutbildning under en av sina tidigare mandatperioder är skyldig att göra det någon gång under sin nuvarande mandatperiod. D-rektoratet har alltid rätt att begära att en funktionär går på en funktionärsutbildning under sin nuvarande mandatperiod. Funktionärer är skyldiga delta på en JML-workshop under varje mandatperiod. Styrelsen har rätt att låta funktionärer tillgodoräkna likvärdiga utbildningsmoment.
+Varje termin anordnas en funktionärsutbildning och en JML-workshop. Varje funktionär som inte redan gått på en funktionärsutbildning under en av sina tidigare mandatperioder är skyldig att göra det någon gång under sin nuvarande mandatperiod. D-rektoratet har alltid rätt att begära att en funktionär går på en funktionärsutbildning under sin nuvarande mandatperiod. 
+
+Funktionärer är skyldiga att delta på en JML-workshop under varje mandatperiod. Styrelsen har rätt att låta funktionärer tillgodoräkna likvärdiga utbildningsmoment.
 
 ## §1.9 Råd och möten
 
-THS och D-rektoratets ledamöter kan anordna ämnesspecifika råd. Det är en funktionärs skyldighet att i största möjliga mån delta i de råd som D-rektoratet anser att de ska ingå i. Samma princip gäller för möten med andra funktionär och med D-rektoratet.
+THS och D-rektoratets ledamöter kan anordna ämnesspecifika råd. Det är en funktionärs skyldighet att i största möjliga mån delta i de råd som D-rektoratet anser att de ska ingå i. Samma princip gäller för möten med andra funktionärer och med D-rektoratet.
 
 ## §1.10 Representant
 
@@ -59,60 +61,32 @@ D-rektoratet är skyldiga att göra för att visa sin uppskattning.
 
 ## §2.1 Skiftes
 
-Två gånger per år, en gång på hösten och en gång på våren, ska D-festeriet å D-rektoratets vägnar anordna en skiftesgasque som alla avgående och nyvalda funktionärer kommer att bli bjudna till. D-rektoratet ska assistera D-festeriet med detta arbete och utföra skiftesgasquen på egen hand om det inte finns en D-festeriet.
+Två gånger per år, en gång på hösten och en gång på våren, ska D-festeriet å D-rektoratets vägnar anordna en skiftesgasque som alla avgående och nyvalda funktionärer kommer att bli bjudna till. D-rektoratet ska utföra skiftesgasquen på egen hand om D-Festeriet inte finns. Sittande funktionärer får biljetter subventionerade.
 
 ## §2.2 Teambuilding
 
-Flera gånger per år ska D-festeriet å D-rektoratet vägnar bjuda alla funktionärer på ett teambuildingtillfälle. Det är starkt rekommenderat att gå på dessa då de är både roliga och givande.
+Flera gånger per år ska D-festeriet å D-rektoratets vägnar bjuda alla funktionärer på ett teambuildingtillfälle. Det är starkt rekommenderat att gå på dessa då de är både roliga och givande.
 
 ## §2.3 Medaljer
 
-Om D-rektoratet anser att en funktionär gjort ett bra jobb och och gjort sitt bästa för att uppfylla kraven i §[1] så belönas de av D-rektoratet med en funktionärsmedalj.
+Om D-rektoratet anser att en funktionär gjort ett bra jobb och gjort sitt bästa för att uppfylla kraven i §1 så belönas de av D-rektoratet med en medalj.
+
+Medaljer tilldelas de sektionsmedlemmar som förtjänstfullt under en hel mandatperiod tjänstgjort som funktionär på sektionen.
+
+Endast en medalj per funktionärspost och mandatperiod utdelas. D-rektoratet ansvarar för att medaljen delas ut. Detta görs främst under Vårbalen eller nästa möjliga högtidliga tillfälle.
 
 ### §2.3.1 Funktionärsmedalj
 
-#### §2.3.1.1 Syfte
-
-Funktionärsmedaljen utdelas till de sektionsmedlemmar som förtjänstfullt under en hel mandatperiod tjänstgjort som funktionär på sektionen.
-
-#### §2.3.1.2 Utformning
-
 Funktionärsmedaljen består av ett gyllene delta med ett cerise-gul-cerise band med vita skiljelinjer mellan.
-
-#### §2.3.1.3 Utdelning
-
-Endast en medalj per funktionärspost och mandatperiod. D-rektoratet ansvarar för att medaljen utdelas på Vårbalen eller motsvarande högtidligt tillfälle samma år.
 
 ### §2.3.2 Projektledarmedalj
 
-#### §2.3.2.1 Syfte
-
-Projektledarmedaljen utdelas till de sektionsmedlemmar som förtjänstfullt planerat och genomfört ett projekt vid sektionen i egenskap av projektledare samt i förekommande fall fullständigt avslutat den ekonomiska bokföringen.
-
-#### §2.3.2.2 Utformning
-
 Projektledarmedaljen består av ett gyllene delta med ett gul-cerise-gult band med vita skiljelinjer mellan.
 
-#### §2.3.2.3 Urval
-
-För bedömning av huruvida en projektledare arbetat förtjänstfullt ansvarar D-rektoratet. Vid denna bedömning bör särskild vikt läggas vid att projektet tillfört något för sektionens medlemmar samt att det ekonomiska resultatet inte med marginal understiger av sektionen godkänd budget.
-
-#### §2.3.2.4 Utdelning
-
-En medalj per person och projekt utdelas. D-rektoratet ansvarar för att utdelning sker på Vårbalen eller motsvarande högtidligt tillfälle.
+D-rektoratet ansvarar för en bedömning av huruvida en projektledare arbetat förtjänstfullt. Vid denna bedömning bör särskild vikt läggas vid att projektet tillfört något för sektionens medlemmar samt att det ekonomiska resultatet inte med marginal understiger av sektionen godkänd budget.
 
 ### §2.3.3 Styrelsemedalj
 
-#### §2.3.3.1 Syfte
-
-Styrelsemedaljen utdelas till de sektionsmedlemmar som förtjänstfullt under en hel mandatperiod tjänstgjort som styrelseledamot på sektionen.
-
-#### §2.3.3.2 Utformning
-
 Styrelsemedaljen består av ett gyllene delta med ett cerise-gul-cerise band med svarta skiljelinjer mellan.
-
-#### §2.3.3.3 Utdelning
-
-Endast en medalj per ledamotspost och mandatperiod. D-rektoratet ansvarar för att medaljen utdelas på Vårbalen eller motsvarande högtidligt tillfälle samma år.
 
 [1]: #1-skyldigheter

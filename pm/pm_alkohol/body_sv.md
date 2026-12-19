@@ -2,7 +2,7 @@
 
 # Syfte
 
-THS har en alkohol- och drogpolicy som fastställs av Kårfullmäktige och gäller inom hela THS organisation, Datasektionen inkluderad. Detta dokument ska ses som ett tillägg till THS alkohol- och drogpolicy.
+THS har en alkohol- och drogpolicy som fastställs av Kårfullmäktige och gäller inom hela THS organisation, Datasektionen inkluderad. Detta dokument ska ses som ett tillägg till [THS alkohol- och drogpolicy](https://dsekt.se/thsdrogpolicy).
 
 I de fall detta dokument står i konflikt med Sveriges rikes lag, THS alkohol- och drogpolicy, eller andra av KTH eller THS uppsatta regler är detta dokument underordnat.
 
@@ -28,11 +28,11 @@ Personal som arbetar på sektionens arrangemang ska alltid vara nykter, oavsett 
 
 # §6 Alkohol under sittningar
 
-Vid sittningar som nyttjar sektionens alkoholtillstånd ansvarar serveringsansvarig för att notera och rapportera serverad sittningsdricka enligt de rutiner som anvisas av Kassör.
+Vid sittningar som nyttjar sektionens serveringstillstånd ansvarar serveringsansvarig för att notera och rapportera serverad sittningsdricka enligt de rutiner som anvisas av Kassör.
 
 # §7 Arrangemang utanför det permanenta serveringstillståndet
 
-Vid arrangemang utanför sektionens permanenta serveringstillstånd ska nödvändiga tillstånd skaffas. Om tillfälligt alkoholtillstånd ej erhållits ska alkoholservering likväl endast ske i enlighet med alkohollagen. Detta innebär exempelvis att alkoholförsäljning på Osqvik endast får ske om tillstånd erhållits. All alkohol som serveras utanför sektionens alkoholtillstånd måste köpas från Systembolaget och får inte tas från sektionens alkohollager.
+Vid arrangemang utanför sektionens permanenta serveringstillstånd ska nödvändiga tillstånd skaffas. Om tillfälligt serveringstillstånd ej erhållits ska alkoholservering likväl endast ske i enlighet med alkohollagen. Detta innebär exempelvis att alkoholförsäljning på Osqvik endast får ske om tillstånd erhållits. All alkohol som serveras utanför sektionens serveringstillstånd måste köpas från Systembolaget och får inte tas från sektionens alkohollager.
 
 # §8 Alkohol bakom bardisk
 
@@ -40,18 +40,14 @@ Alkohol får inte förtäras bakom baren.
 
 # §9 Självservering
 
-Ingen får sälja och servera alkohol till sig själv.
+Ingen får sälja eller servera alkohol till sig själv.
 
 # §10 Alkohol bekostad av sektionen
 
 Högst 1/3 av pengarna spenderade på förtäring per person får vid ett tillfälle med en intern grupp användas för att bekosta alkohol. Det är inte tillåtet att ge personer som dricker alkohol större budget än de som inte gör det för att kunna bekosta mer alkohol.
 
-Alkohol ska bara köpas poster tydligt avsett för detta. Dessa inkluderar Teambuilding och Inköp Dryck men inte Mat, Ingrediens eller liknande. 
+Alkohol ska enbart bekostas genom budgetposter tydligt avsedda för detta. Dessa inkluderar Teambuilding och Inköp Dryck men inte Mat, Ingrediens eller liknande. 
 
 # §11 Serveringstillstånd
 
 Ordförande ansvarar över sektionens serveringstillstånd. Tillståndsinnehavare ska innefatta Ordförande, Kassör och Klubbmästare.
-
-# THS Alkohol- och drogpolicy
-
-Datasektionen följer THS Alkohol- och drogpolicy. Policyn kan hittas [här](https://dsekt.se/thsdrogpolicy).
