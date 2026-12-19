@@ -40,7 +40,7 @@ Alkohol får inte förtäras bakom baren.
 
 # §9 Självservering
 
-Ingen får sälja och servera alkohol till sig själv.
+Ingen får sälja eller servera alkohol till sig själv.
 
 # §10 Alkohol bekostad av sektionen
 
