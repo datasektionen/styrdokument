@@ -694,6 +694,8 @@ Näringslivsgruppen ska:
 
 * hålla och ständigt förbättra kontakten med näringslivet
 
+* bistå annan sektionsverksamhet med näringslivsstöd
+
 * se till att sektionen uppfyller avtal framförhandlade av Näringslivsgruppen.
 
 ## §2.16 Prylmångleriet
