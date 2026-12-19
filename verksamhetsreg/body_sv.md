@@ -830,9 +830,11 @@ I det fall att posten Studienämndens ordförande är vakantsatt är styrelsens 
 
 #### §2.20.2.1 Årskursrepresentant
 
-Årskursrepresentanter väljs av Studienämndens ordförande varje läsår. Årskursrepresentanterna är årskursernas representanter och kontakter i Studienämnden. Årskursrepresentanterna ansvarar för att det finns Kursansvarig student för kurserna årskursen läser och ska samordna och stötta dem i sitt arbete.
+Årskursrepresentanter väljs av Studienämndens ordförande varje läsår. 
 
-Årskursrepresentanterna ska dokumentera synpunkter och kritik för uppföljning på länkmöten och framtida kursomgångar samt bilda sig en uppfattning om hur kursen sett ut tidigare och uppfölja om eventuell tidigare kritik på kursen åtgärdats.
+De agerar som representanter för sin årskurs och ansvarar för att det finns minst en kursnämndsrepresentant i varje kurs som årskursen läser. 
+
+Årskursrepresentanter ska dokumentera synpunkter och kritik för uppföljning på länkmöten och framtida kursomgångar samt bilda sig en uppfattning om huruvida tidigare kritik har åtgärdats.
 
 #### §2.20.2.2 Masterrepresentant
 
