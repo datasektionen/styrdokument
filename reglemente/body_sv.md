@@ -64,11 +64,7 @@ Endast sektionsmedlem som valts till ett förtroendeuppdrag av SM, VM eller via 
 
 ## §3.1 Skyldigheter
 
-Funktionär ansvarar för sitt verksamhetsområde samt för att funktionärens del av styrdokumenten hålls aktuellt. 
-
-Funktionär är skyldig att löpande hålla D-rektoratet informerad om sitt verksamhetsområde. 
-
-Funktionär skall även på anmodan från D-rektoratet eller SM fullständigt redovisa sin verksamhet för densamme.
+Funktionärer ansvarar för sitt verksamhetsområde samt för att funktionärens del av styrdokumenten hålls aktuella. Funktionärer är skyldiga att löpande hålla D-rektoratet informerad om sitt verksamhetsområde och på anmodan från D-rektoratet eller SM fullständigt redovisa sin verksamhet. Funktionärers övriga skyldigheter och rättigheter regleras i [PM för dFunk](https://styrdokument.datasektionen.se/pm/pm_dfunk).
 
 ## §3.2 Verkställande funktionärer
 
