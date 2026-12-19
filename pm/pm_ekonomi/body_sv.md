@@ -26,6 +26,7 @@ Följande återkommande projekt är bokföringspliktiga:
 * METAspexet
 * Mottagningen
 * D-Dagen
+* dJubileet
 
 ## $1.3 Alkohol
 
