@@ -2,7 +2,7 @@
 
 # Syfte
 
-THS har en alkohol- och drogpolicy som fastställs av Kårfullmäktige och gäller inom hela THS organisation, Datasektionen inkluderad. Detta dokument ska ses som ett tillägg till THS alkohol- och drogpolicy.
+THS har en alkohol- och drogpolicy som fastställs av Kårfullmäktige och gäller inom hela THS organisation, Datasektionen inkluderad. Detta dokument ska ses som ett tillägg till [THS alkohol- och drogpolicy](https://dsekt.se/thsdrogpolicy).
 
 I de fall detta dokument står i konflikt med Sveriges rikes lag, THS alkohol- och drogpolicy, eller andra av KTH eller THS uppsatta regler är detta dokument underordnat.
 
@@ -51,7 +51,3 @@ Alkohol ska bara köpas poster tydligt avsett för detta. Dessa inkluderar Teamb
 # §11 Serveringstillstånd
 
 Ordförande ansvarar över sektionens serveringstillstånd. Tillståndsinnehavare ska innefatta Ordförande, Kassör och Klubbmästare.
-
-# THS Alkohol- och drogpolicy
-
-Datasektionen följer THS Alkohol- och drogpolicy. Policyn kan hittas [här](https://dsekt.se/thsdrogpolicy).
