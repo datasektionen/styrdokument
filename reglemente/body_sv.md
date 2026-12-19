@@ -104,7 +104,7 @@ Arbetsleder D-rektoratet och företräder organisationen utåt. Är firmatecknar
 
 Fungerar som stöd för resterande styrelseledamöter och arbetar speciellt nära Ordförande. Dessa ansvarsområden inkluderar att
 
-* arbetsleda ledamöterna i deras arbete och kommunikation med funktionärerna eller organen
+* arbetsleda ledamöterna i deras arbete
 
 * delegera och följa upp på beslutsuppföljning inom styrelsen
 
